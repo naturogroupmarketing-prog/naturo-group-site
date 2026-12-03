@@ -10610,6 +10610,173 @@ export const suburbs: Suburb[] = [
       },
     ],
   },
+
+  // ── Tarneit and Wyndham Vale, 3 Dec 2026: covered by the Werribee cleaners
+  // (owner). Facts checked against Wikipedia; no client counts yet.
+  {
+    slug: "house-cleaning-tarneit",
+    name: "Tarneit",
+    state: "Victoria",
+    stateCode: "VIC",
+    region: "City of Wyndham",
+    heroImage: "/images/experience-staff.webp",
+    heroImageAlt: "A cleaner in a NATURO GROUP shirt wiping a bathroom benchtop",
+    ogImage: "/images/experience-staff.webp",
+    hero: {
+      h1Lines: ["Eco-Friendly", "House Cleaning", "Tarneit"],
+      tagline: "Whole-house cleaning for Tarneit family homes, from cleaners based in Werribee",
+    },
+    intro: {
+      kicker: "House cleaning in Tarneit",
+      h2: "Whole-house cleaning in Tarneit",
+      paragraphs: [
+        "Tarneit, 25 kilometres west of Melbourne and 7 kilometres from Werribee, stayed rural until large-scale subdivision began in the early 2000s. By the 2021 census it had about 56,400 residents, and almost nine in ten of its homes are separate houses, well above the national figure. New estates are still going up, from Davis Creek and Verdant Hill to Westbrook and Riverdale Village.",
+        "A suburb of detached family houses means most cleans here are whole-house cleans: several bedrooms, more than one bathroom, a family kitchen and living areas that see a lot of use. We plan the visit around the whole home, not a set number of rooms, and agree a checklist with you that we can change as the household changes.",
+      ],
+    },
+    trust: {
+      h2: "Moving into a new Tarneit home",
+      paragraphs: [
+        "If you are about to move into a newly built house, a deep clean before the furniture arrives clears the builders' dust from cupboards, window tracks, vents and floors while the rooms are still empty. It is much harder to do properly once everything is in.",
+        "After that, most households settle into a fortnightly clean. Our cleaners live in Werribee and cover Tarneit on weekdays, between 8:30 am and 5 pm, and we keep the same cleaner on your home wherever the roster allows.",
+      ],
+      points: [
+        {
+          icon: "sparkle",
+          title: "Move-in deep cleans",
+          body: "A full clean of a new or empty house before you move your things in.",
+        },
+        {
+          icon: "shield",
+          title: "Police-checked and insured",
+          body: "Every cleaner is police-checked and covered by our $20m public liability insurance.",
+        },
+        {
+          icon: "clock",
+          title: "Fortnightly upkeep",
+          body: "Regular weekday cleans that keep a busy family house under control.",
+        },
+      ],
+    },
+    founderBody: [
+      "NATURO GROUP was founded by Anna Biram, a registered nurse, and we bring that same care into every home we clean.",
+      "We support NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people on a Home Care Package.",
+      "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
+    ],
+    finalCta: {
+      h2Pre: "Ready for a",
+      h2Highlight: "cleaner home",
+      h2Post: "in Tarneit?",
+      sub: "Tell us the size of your home and how often you would like us. The quote form takes about a minute.",
+      trust: "Weekday house cleaning in Tarneit from cleaners based in Werribee.",
+    },
+    seo: {
+      title: "House Cleaning Tarneit | 1300 876 472",
+      description: "House cleaning in Tarneit from NATURO GROUP cleaners based in Werribee. Whole-house and move-in deep cleans, police-checked cleaners, plant-based products.",
+    },
+    nearbySuburbs: ["Werribee", "Hoppers Crossing", "Wyndham Vale", "Truganina"],
+    contentUpdated: "2026-12-03",
+    localFaqs: [
+      {
+        q: "Do you clean in Tarneit?",
+        a: "Yes. Our cleaners live in Werribee, about 7 kilometres away, and cover Tarneit along with Hoppers Crossing, Wyndham Vale, Point Cook and the surrounding area up to about 35 kilometres. We clean on weekdays only.",
+      },
+      {
+        q: "Can you clean our new house before we move in?",
+        a: "Yes. A move-in deep clean is easiest while the house is empty: inside every cupboard and drawer, window tracks, vents, skirting and floors, with the builders' dust taken out before your furniture goes in.",
+      },
+      {
+        q: "Our house has several bathrooms. Does that change the quote?",
+        a: "It does, because the price follows the size of the home and how often we come. Tell us the number of bedrooms and bathrooms in the quote form and you will see the price before anything is booked.",
+      },
+      {
+        q: "Which Tarneit estates do you cover?",
+        a: "All of Tarneit is inside the area our Werribee cleaners cover, including the newer estates still being built. If your street is very new and not yet on the maps, mention the estate name when you book.",
+      },
+    ],
+  },
+  {
+    slug: "house-cleaning-wyndham-vale",
+    name: "Wyndham Vale",
+    state: "Victoria",
+    stateCode: "VIC",
+    region: "City of Wyndham",
+    heroImage: "/images/hero-bathroom-wide.webp",
+    heroImageAlt: "A cleaner in a NATURO GROUP shirt cleaning a bathroom vanity",
+    ogImage: "/images/hero-bathroom-wide.webp",
+    hero: {
+      h1Lines: ["Eco-Friendly", "House Cleaning", "Wyndham Vale"],
+      tagline: "Regular cleans for Wyndham Vale and Manor Lakes, from cleaners five kilometres away in Werribee",
+    },
+    intro: {
+      kicker: "House cleaning in Wyndham Vale",
+      h2: "House cleaning in Wyndham Vale and Manor Lakes",
+      paragraphs: [
+        "Wyndham Vale sits 5 kilometres from Werribee and 31 kilometres south-west of Melbourne, on flat volcanic plains crossed by Lollipop Creek and Cherry Creek. It was pastoral land until the late 1990s and early 2000s, and its growth took off after Melbourne's growth boundary was extended in 2012. By the 2021 census about 20,500 people lived here. Manor Lakes, which was part of Wyndham Vale until 2016, is next door.",
+        "Because so much of the suburb is recent, most of the homes we are asked about are young houses that still look new. The aim of a regular clean here is to keep them that way: floors, wet areas, kitchen surfaces and glass looked after every visit, so they never reach the point of needing a heavy clean.",
+      ],
+    },
+    trust: {
+      h2: "Five minutes from our Werribee cleaners",
+      paragraphs: [
+        "Our cleaners live in Werribee, so Wyndham Vale and Manor Lakes sit right on their weekday roster. We clean Monday to Friday, between 8:30 am and 5 pm, and we keep the same cleaner on your home wherever the roster allows.",
+        "If you share your home with a dog, tell us when you book. Pet hair in carpets, on couches and along the edges of hard floors takes its own time, and we would rather allow for it in the quote than rush it on the day.",
+      ],
+      points: [
+        {
+          icon: "clock",
+          title: "Regular upkeep",
+          body: "Weekly or fortnightly cleans that keep a newer home looking the way it did when you moved in.",
+        },
+        {
+          icon: "sparkle",
+          title: "Pet-friendly products",
+          body: "Plant-based, biodegradable products, brought by us, safe around dogs, cats and children.",
+        },
+        {
+          icon: "shield",
+          title: "Police-checked and insured",
+          body: "Every cleaner is police-checked and covered by our $20m public liability insurance.",
+        },
+      ],
+    },
+    founderBody: [
+      "NATURO GROUP was founded by Anna Biram, a registered nurse, and the way we treat people in their own homes comes from that.",
+      "We support NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people on a Home Care Package.",
+      "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
+    ],
+    finalCta: {
+      h2Pre: "Ready for a",
+      h2Highlight: "cleaner home",
+      h2Post: "in Wyndham Vale?",
+      sub: "Tell us the size of your home and how often you would like us. The quote form takes about a minute.",
+      trust: "Weekday house cleaning in Wyndham Vale and Manor Lakes from cleaners based in Werribee.",
+    },
+    seo: {
+      title: "House Cleaning Wyndham Vale | 1300 876 472",
+      description: "House cleaning in Wyndham Vale and Manor Lakes from NATURO GROUP cleaners based in Werribee. Regular weekday cleans, pet-friendly, plant-based products.",
+    },
+    nearbySuburbs: ["Werribee", "Manor Lakes", "Tarneit", "Hoppers Crossing"],
+    contentUpdated: "2026-12-03",
+    localFaqs: [
+      {
+        q: "Do you clean in Wyndham Vale and Manor Lakes?",
+        a: "Yes. Our cleaners live in Werribee, about 5 kilometres away, and cover Wyndham Vale and Manor Lakes along with Tarneit, Hoppers Crossing, Point Cook and the surrounding area up to about 35 kilometres. We clean on weekdays only.",
+      },
+      {
+        q: "We have a dog. Is that a problem?",
+        a: "Not at all. Tell us about pets when you book so we allow time for hair on carpets and furniture, and let us know if your dog needs to be kept in a particular room while we clean.",
+      },
+      {
+        q: "Our house is only a few years old. Is a regular clean worth it?",
+        a: "For most households, yes. A newer home is easiest to keep in good condition with a fortnightly clean, before grime builds up in the grout, on the shower glass and along the floors.",
+      },
+      {
+        q: "How much does a clean in Wyndham Vale cost?",
+        a: "It depends on the size and condition of the home and how often you book. Ask for a quote and you will see the price before anything is booked. There is no lock-in contract.",
+      },
+    ],
+  },
 ];
 
 export const suburbBySlug = (slug: string): Suburb | undefined =>

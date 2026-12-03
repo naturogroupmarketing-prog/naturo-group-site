@@ -10443,6 +10443,173 @@ export const suburbs: Suburb[] = [
       },
     ],
   },
+
+  // ── Point Cook and Hoppers Crossing, 3 Dec 2026: covered by the Werribee
+  // cleaners (owner). Facts checked against Wikipedia; no client counts yet.
+  {
+    slug: "house-cleaning-point-cook",
+    name: "Point Cook",
+    state: "Victoria",
+    stateCode: "VIC",
+    region: "City of Wyndham",
+    heroImage: "/images/hero-kitchen.webp",
+    heroImageAlt: "A clean, bright kitchen after a NATURO GROUP house clean",
+    ogImage: "/images/hero-kitchen.webp",
+    hero: {
+      h1Lines: ["Eco-Friendly", "House Cleaning", "Point Cook"],
+      tagline: "Weekday house cleaning from local cleaners based in nearby Werribee",
+    },
+    intro: {
+      kicker: "House cleaning in Point Cook",
+      h2: "House cleaning for Point Cook homes and families",
+      paragraphs: [
+        "Point Cook, 22 kilometres south-west of Melbourne, has grown faster than almost anywhere in the country: from about 1,700 residents in 2001 to about 66,800 at the 2021 census. Nearly the whole suburb has been built since major development began in the late 1990s, in estates such as Sanctuary Lakes, Featherbrook and Saltwater Coast, and most households here are families.",
+        "Our cleaners live in Werribee, a short drive away, and cover Point Cook on their weekday roster. Most homes here have a lot of hard surface for their size: open-plan living, tiled wet areas, stone benchtops, big windows and sliding doors. We clean those properly on every visit instead of working down a room count, and you can change the checklist whenever you like.",
+      ],
+    },
+    trust: {
+      h2: "Built around family weeks",
+      paragraphs: [
+        "With school runs, sport and two working parents in many Point Cook homes, the clean that helps most is the one that happens without anyone at home. Plenty of our clients give us a key or a lockbox code and come home to it done.",
+        "We clean Monday to Friday, between 8:30 am and 5 pm, weekly, fortnightly or monthly, and we keep the same cleaner on your home wherever the roster allows. If a week is going to be chaotic, move the booking online instead of cancelling it.",
+      ],
+      points: [
+        {
+          icon: "clock",
+          title: "Clean while you are out",
+          body: "Key or lockbox access, and a message when we have finished.",
+        },
+        {
+          icon: "shield",
+          title: "Police-checked and insured",
+          body: "Every cleaner is police-checked and covered by our $20m public liability insurance.",
+        },
+        {
+          icon: "sparkle",
+          title: "Safe around children and pets",
+          body: "Plant-based, biodegradable products, brought by us along with our own equipment.",
+        },
+      ],
+    },
+    founderBody: [
+      "NATURO GROUP was founded by Anna Biram, a registered nurse, and the people we clean for come first in how we work.",
+      "We support NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people with a Home Care Package.",
+      "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
+    ],
+    finalCta: {
+      h2Pre: "Ready for a",
+      h2Highlight: "cleaner home",
+      h2Post: "in Point Cook?",
+      sub: "Tell us the size of your home and how often you would like us. The quote form takes about a minute.",
+      trust: "Weekday house cleaning in Point Cook from cleaners based in Werribee.",
+    },
+    seo: {
+      title: "House Cleaning Point Cook | 1300 876 472",
+      description: "House cleaning in Point Cook from local NATURO GROUP cleaners based in Werribee. Weekly or fortnightly, police-checked, plant-based products. Free quote.",
+    },
+    nearbySuburbs: ["Werribee", "Hoppers Crossing", "Williams Landing", "Werribee South"],
+    contentUpdated: "2026-12-03",
+    localFaqs: [
+      {
+        q: "Do you clean in Point Cook?",
+        a: "Yes. Our cleaners live in Werribee and cover Point Cook, along with Hoppers Crossing, Wyndham Vale and the surrounding area up to about 35 kilometres from Werribee. We clean on weekdays only.",
+      },
+      {
+        q: "Can you clean while we are at work and the children are at school?",
+        a: "Yes, and most families here prefer it. Give us a key or a lockbox code when you book, tell us anything to know about pets or alarms, and we will message you when the clean is done.",
+      },
+      {
+        q: "Do you clean homes in Sanctuary Lakes and Saltwater Coast?",
+        a: "Yes. Those estates are part of Point Cook and inside the area our Werribee cleaners cover. If your home is in an estate with its own gate or access rules, mention it when you book.",
+      },
+      {
+        q: "How much does a clean in Point Cook cost?",
+        a: "It depends on the size of the home, its condition and how often you book. Ask for a quote and you will see the price before anything is booked. There is no lock-in contract.",
+      },
+    ],
+  },
+  {
+    slug: "house-cleaning-hoppers-crossing",
+    name: "Hoppers Crossing",
+    state: "Victoria",
+    stateCode: "VIC",
+    region: "City of Wyndham",
+    heroImage: "/images/hero-bathroom.webp",
+    heroImageAlt: "A freshly cleaned bathroom after a NATURO GROUP house clean",
+    ogImage: "/images/hero-bathroom.webp",
+    hero: {
+      h1Lines: ["Eco-Friendly", "House Cleaning", "Hoppers Crossing"],
+      tagline: "Local cleaners from Werribee, five minutes up the road",
+    },
+    intro: {
+      kicker: "House cleaning in Hoppers Crossing",
+      h2: "House cleaning in Hoppers Crossing",
+      paragraphs: [
+        "Hoppers Crossing was mostly farmland until 1963, when its first housing estate was laid out, and it grew quickly from the 1970s. Today it is home to about 37,000 people (2021 census), 24 kilometres south-west of Melbourne and less than five kilometres from Werribee. It is also where Pacific Werribee, the area's big regional shopping centre, actually sits.",
+        "That history means many homes here have stood for 40 or 50 years, alongside newer streets stretching north towards Tarneit and Truganina. An established home asks for a different clean from a new one: grout and tiles with decades of wear, older window tracks and sliding doors, and more corners and skirting than a modern open-plan build. Our cleaners work through those properly instead of skimming them.",
+      ],
+    },
+    trust: {
+      h2: "Cleaners from just up the road",
+      paragraphs: [
+        "Our cleaners live in Werribee, less than five kilometres away, so Hoppers Crossing is right on their weekday roster. We clean Monday to Friday, between 8:30 am and 5 pm, and keep the same cleaner on your home wherever the roster allows.",
+        "For a home that has not had a professional clean in a while, we usually suggest starting with a deep clean, then moving to fortnightly visits. We will tell you plainly if we think a regular clean is all you need.",
+      ],
+      points: [
+        {
+          icon: "sparkle",
+          title: "Deep clean, then regular",
+          body: "A thorough first clean to reset an established home, then weekly or fortnightly upkeep.",
+        },
+        {
+          icon: "shield",
+          title: "Police-checked and insured",
+          body: "Every cleaner is police-checked and covered by our $20m public liability insurance.",
+        },
+        {
+          icon: "clock",
+          title: "Weekday mornings and afternoons",
+          body: "Monday to Friday, 8:30 am to 5 pm, booked around your week.",
+        },
+      ],
+    },
+    founderBody: [
+      "NATURO GROUP was founded by Anna Biram, a registered nurse, and care for the people in each home shapes the way we clean it.",
+      "In Hoppers Crossing we also work with NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people on a Home Care Package.",
+      "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
+    ],
+    finalCta: {
+      h2Pre: "Ready for a",
+      h2Highlight: "cleaner home",
+      h2Post: "in Hoppers Crossing?",
+      sub: "Tell us the size of your home and how often you would like us. The quote form takes about a minute.",
+      trust: "Weekday house cleaning in Hoppers Crossing from cleaners based in Werribee.",
+    },
+    seo: {
+      title: "House Cleaning Hoppers Crossing | 1300 876 472",
+      description: "House cleaning in Hoppers Crossing from NATURO GROUP cleaners based in Werribee. Deep cleans and regular visits, police-checked, plant-based products.",
+    },
+    nearbySuburbs: ["Werribee", "Point Cook", "Tarneit", "Truganina", "Williams Landing", "Wyndham Vale"],
+    contentUpdated: "2026-12-03",
+    localFaqs: [
+      {
+        q: "Do you clean in Hoppers Crossing?",
+        a: "Yes. Our cleaners live in Werribee, less than five kilometres away, and cover Hoppers Crossing along with Point Cook, Wyndham Vale and the surrounding area up to about 35 kilometres. We clean on weekdays only.",
+      },
+      {
+        q: "Our house is older. Do we need a deep clean first?",
+        a: "Often, yes. If a home has not had a professional clean for a while, a deep clean first resets the grout, tracks, skirting and appliances, and regular visits then keep it there. If a regular clean is enough, we will say so.",
+      },
+      {
+        q: "Do you clean in the newer streets towards Tarneit and Truganina?",
+        a: "Yes. Hoppers Crossing stretches north towards Tarneit and Truganina, and those streets are inside the area our Werribee cleaners cover.",
+      },
+      {
+        q: "How much does a clean in Hoppers Crossing cost?",
+        a: "It depends on the size and condition of the home and how often you book. Ask for a quote and you will see the price before anything is booked. There is no lock-in contract.",
+      },
+    ],
+  },
 ];
 
 export const suburbBySlug = (slug: string): Suburb | undefined =>

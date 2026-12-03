@@ -677,6 +677,7 @@ const allLocations = {
   Victoria: [
     { label: 'Melbourne', href: '/cleaners-melbourne/' },
     { label: 'Geelong', href: '/house-cleaning-geelong/' },
+    { label: 'Werribee', href: '/cleaners-werribee/' },
     { label: 'Ballarat', href: '/cleaners-ballarat/' },
     { label: 'Dandenong', href: '/cleaners-dandenong/' },
     { label: 'Mornington', href: '/cleaners-mornington/' },

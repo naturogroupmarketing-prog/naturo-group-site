@@ -10351,6 +10351,97 @@ export const suburbs: Suburb[] = [
       },
     ],
   },
+
+  // ── Werribee, 3 Dec 2026: cleaners now live locally (owner). Comes back at
+  // the old /cleaners-werribee/ address Google still showed for Werribee
+  // searches. Local facts checked against Wikipedia (Werribee, Werribee South);
+  // no client counts, because the area is new.
+  {
+    slug: "cleaners-werribee",
+    name: "Werribee",
+    state: "Victoria",
+    stateCode: "VIC",
+    region: "City of Wyndham",
+    heroImage: "/images/hero-staff-bathroom.webp",
+    heroImageAlt: "A NATURO GROUP cleaner at work in a bathroom",
+    ogImage: "/images/hero-staff-bathroom.webp",
+    hero: {
+      h1Lines: ["Eco-Friendly", "House Cleaning", "Werribee"],
+      tagline: "Local cleaners now taking new clients in Werribee and the City of Wyndham",
+    },
+    intro: {
+      kicker: "House cleaning in Werribee",
+      h2: "House cleaning in Werribee and Wyndham",
+      paragraphs: [
+        "Werribee sits on the Werribee River, 32 kilometres south-west of Melbourne and about 45 kilometres from Geelong, roughly halfway between the two. It is the centre of the City of Wyndham, had about 50,000 residents at the 2021 census, and has grown quickly since the 1990s as part of the Melbourne to Geelong growth corridor. NATURO GROUP now has cleaners living in Werribee, and we are taking on new clients here.",
+        "That growth shows in the homes we are asked to clean: established streets in the original township, newer houses in the estates around it, and apartments in the taller buildings now going up in the town centre. There is no flat rate. We quote on the home in front of us, so an apartment and a four-bedroom family house are each priced for what they are.",
+      ],
+    },
+    trust: {
+      h2: "Cleaners who live in Werribee",
+      paragraphs: [
+        "Our Werribee cleaners live locally, so new clients here are not waiting on someone driving up from Geelong. We clean Monday to Friday, between 8:30 am and 5 pm, and we put the same cleaner on the same home wherever the roster allows.",
+        "If you are just outside Werribee, in Hoppers Crossing, Point Cook, Wyndham Vale, Tarneit or Werribee South, ask us. Those suburbs border Werribee, and we will tell you before you book whether your street fits the Werribee roster.",
+      ],
+      points: [
+        {
+          icon: "shield",
+          title: "Police-checked and insured",
+          body: "Every cleaner is police-checked and covered by our $20m public liability insurance.",
+        },
+        {
+          icon: "clock",
+          title: "Weekday bookings",
+          body: "Weekly, fortnightly, monthly or one-off cleans, Monday to Friday.",
+        },
+        {
+          icon: "sparkle",
+          title: "Plant-based products",
+          body: "We bring plant-based, biodegradable products and our own equipment, so you do not need to supply anything.",
+        },
+      ],
+    },
+    founderBody: [
+      "NATURO GROUP was founded by Anna Biram, a registered nurse, and that background shapes how we work in other people's homes.",
+      "Werribee is our newest area. We work with NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people with a Home Care Package.",
+      "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
+    ],
+    finalCta: {
+      h2Pre: "Ready for a",
+      h2Highlight: "cleaner home",
+      h2Post: "in Werribee?",
+      sub: "Tell us the size of your home and how often you would like us. The quote form takes about a minute.",
+      trust: "Weekday house cleaning in Werribee from cleaners who live locally.",
+    },
+    seo: {
+      title: "House Cleaning Werribee | 1300 876 472",
+      description: "House cleaning in Werribee from NATURO GROUP. Local, police-checked cleaners, plant-based products and weekday bookings. Free quote in about a minute.",
+    },
+    nearbySuburbs: [],
+    contentUpdated: "2026-12-03",
+    localFaqs: [
+      {
+        q: "Do you have cleaners in Werribee now?",
+        a: "Yes. NATURO GROUP has cleaners living in Werribee and we are taking on new clients. We clean on weekdays only, Monday to Friday.",
+      },
+      {
+        q: "Do you clean in Hoppers Crossing, Point Cook or Wyndham Vale?",
+        a: "Ask us in the quote form. Those suburbs border Werribee, and we will tell you whether your home fits the Werribee roster before anything is booked.",
+      },
+      {
+        q: "Do you clean apartments in the Werribee town centre?",
+        a: "Yes. Apartments are quoted on their size like any other home. Tell us about building access, lifts and parking when you book and we will plan around them.",
+      },
+      {
+        q: "Is Werribee looked after by your Geelong team?",
+        a: "No. Geelong is about 45 kilometres away, so Werribee has its own cleaners who live locally. That makes it easier to keep the same cleaner on your home.",
+      },
+      {
+        q: "How much does a clean in Werribee cost?",
+        a: "There is no set rate: the price depends on the size and condition of the home and how often you book. The quote form takes about a minute, there is no lock-in contract, and you see the price before anything is booked.",
+      },
+    ],
+  },
 ];
 
 export const suburbBySlug = (slug: string): Suburb | undefined =>

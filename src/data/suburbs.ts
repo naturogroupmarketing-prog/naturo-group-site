@@ -10355,7 +10355,8 @@ export const suburbs: Suburb[] = [
   // ── Werribee, 3 Dec 2026: cleaners now live locally (owner). Comes back at
   // the old /cleaners-werribee/ address Google still showed for Werribee
   // searches. Local facts checked against Wikipedia (Werribee, Werribee South);
-  // no client counts, because the area is new.
+  // no client counts, because the area is new. Coverage (owner, 3 Dec): Hoppers
+  // Crossing, Point Cook, Wyndham Vale and surrounding areas within ~35 km.
   {
     slug: "cleaners-werribee",
     name: "Werribee",
@@ -10367,7 +10368,7 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/hero-staff-bathroom.webp",
     hero: {
       h1Lines: ["Eco-Friendly", "House Cleaning", "Werribee"],
-      tagline: "Local cleaners now taking new clients in Werribee and the City of Wyndham",
+      tagline: "Local cleaners now taking new clients in Werribee, Hoppers Crossing, Point Cook and Wyndham Vale",
     },
     intro: {
       kicker: "House cleaning in Werribee",
@@ -10381,7 +10382,7 @@ export const suburbs: Suburb[] = [
       h2: "Cleaners who live in Werribee",
       paragraphs: [
         "Our Werribee cleaners live locally, so new clients here are not waiting on someone driving up from Geelong. We clean Monday to Friday, between 8:30 am and 5 pm, and we put the same cleaner on the same home wherever the roster allows.",
-        "If you are just outside Werribee, in Hoppers Crossing, Point Cook, Wyndham Vale, Tarneit or Werribee South, ask us. Those suburbs border Werribee, and we will tell you before you book whether your street fits the Werribee roster.",
+        "The same cleaners cover Hoppers Crossing, Point Cook and Wyndham Vale, and the surrounding area up to about 35 kilometres from Werribee. If you are not sure whether that takes in your street, ask in the quote form and we will tell you before anything is booked.",
       ],
       points: [
         {
@@ -10415,9 +10416,9 @@ export const suburbs: Suburb[] = [
     },
     seo: {
       title: "House Cleaning Werribee | 1300 876 472",
-      description: "House cleaning in Werribee from NATURO GROUP. Local, police-checked cleaners, plant-based products and weekday bookings. Free quote in about a minute.",
+      description: "House cleaning in Werribee, Hoppers Crossing, Point Cook and Wyndham Vale. Local, police-checked cleaners, plant-based products, weekday bookings.",
     },
-    nearbySuburbs: [],
+    nearbySuburbs: ["Hoppers Crossing", "Point Cook", "Wyndham Vale", "Tarneit", "Werribee South"],
     contentUpdated: "2026-12-03",
     localFaqs: [
       {
@@ -10426,7 +10427,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: "Do you clean in Hoppers Crossing, Point Cook or Wyndham Vale?",
-        a: "Ask us in the quote form. Those suburbs border Werribee, and we will tell you whether your home fits the Werribee roster before anything is booked.",
+        a: "Yes. Our Werribee cleaners cover Hoppers Crossing, Point Cook and Wyndham Vale, and the surrounding area up to about 35 kilometres from Werribee. If you are near the edge of that, ask and we will tell you before anything is booked.",
       },
       {
         q: "Do you clean apartments in the Werribee town centre?",

@@ -10403,7 +10403,7 @@ export const suburbs: Suburb[] = [
       ],
     },
     founderBody: [
-      "NATURO GROUP was founded by Anna Biram, a registered nurse, and that background shapes how we work in other people's homes.",
+      "NATURO GROUP was founded by Anna Biram, who worked as a nurse, and that background shapes how we work in other people's homes.",
       "Werribee is our newest area. We work with NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people with a Home Care Package.",
       "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
     ],
@@ -10492,7 +10492,7 @@ export const suburbs: Suburb[] = [
       ],
     },
     founderBody: [
-      "NATURO GROUP was founded by Anna Biram, a registered nurse, and the people we clean for come first in how we work.",
+      "NATURO GROUP was founded by Anna Biram, who worked as a nurse, and the people we clean for come first in how we work.",
       "We support NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people with a Home Care Package.",
       "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
     ],
@@ -10574,7 +10574,7 @@ export const suburbs: Suburb[] = [
       ],
     },
     founderBody: [
-      "NATURO GROUP was founded by Anna Biram, a registered nurse, and care for the people in each home shapes the way we clean it.",
+      "NATURO GROUP was founded by Anna Biram, who worked as a nurse, and care for the people in each home shapes the way we clean it.",
       "In Hoppers Crossing we also work with NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people on a Home Care Package.",
       "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
     ],
@@ -10659,7 +10659,7 @@ export const suburbs: Suburb[] = [
       ],
     },
     founderBody: [
-      "NATURO GROUP was founded by Anna Biram, a registered nurse, and we bring that same care into every home we clean.",
+      "NATURO GROUP was founded by Anna Biram, who worked as a nurse, and we bring that same care into every home we clean.",
       "We support NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people on a Home Care Package.",
       "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
     ],
@@ -10741,7 +10741,7 @@ export const suburbs: Suburb[] = [
       ],
     },
     founderBody: [
-      "NATURO GROUP was founded by Anna Biram, a registered nurse, and the way we treat people in their own homes comes from that.",
+      "NATURO GROUP was founded by Anna Biram, who worked as a nurse, and the way we treat people in their own homes comes from that.",
       "We support NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people on a Home Care Package.",
       "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
     ],

@@ -48,7 +48,7 @@ const schema = [
       name: site.name,
       url: site.url,
     },
-    description: 'Registered nurse and founder of Naturo Group, bringing a nurse\'s care and attention to detail to eco-friendly residential cleaning.',
+    description: 'Founder of Naturo Group, a former nurse who brings that care and attention to detail to eco-friendly residential cleaning.',
     image: { '@type': 'ImageObject', url: `${site.url}${founder.image}`, creator: { '@type': 'Organization', name: site.name }, creditText: site.name, copyrightNotice: `© ${new Date().getFullYear()} ${site.name}`, license: `${site.url}/terms-of-service`, acquireLicensePage: `${site.url}/privacy-policies` },
   },
 ];
@@ -65,7 +65,7 @@ const schema = [
     <div class="container-site ph-inner">
       <div class="ph-content">
         <h1 class="ph-h1"><span class="ph-h1-kicker">Our team</span>Real people who care<br />for your home.</h1>
-        <p class="ph-tagline">Trained, police-checked and led by a registered nurse.</p>
+        <p class="ph-tagline">Trained, police-checked and led by a former nurse.</p>
         <div class="ph-ctas">
           <a href={ctaPrimary.href} data-quote-cta class="ph-btn-primary">
             <span>{ctaPrimary.text}</span>
@@ -91,7 +91,7 @@ const schema = [
       </div>
       <div class="space-y-5 text-[var(--color-slate)] leading-relaxed text-lg">
         <h2 class="text-3xl text-[var(--color-navy)] font-light leading-tight">
-          A nurse with a passion for genuinely clean homes.
+          A former nurse with a passion for genuinely clean homes.
         </h2>
         {founder.body.map((p) => <p>{p}</p>)}
       </div>

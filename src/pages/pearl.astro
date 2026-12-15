@@ -1,0 +1,65 @@
+---
+// Landing page for the "Comment PEARL" Instagram reel. People reach it from
+// the automatic DM; it trades their name and email for Pearl's cleaning
+// guide. Not linked from the site nav, so it stays out of search.
+import Layout from '../layouts/Layout.astro';
+import LeadMagnet from '../components/LeadMagnet.astro';
+---
+
+<Layout
+  title="Pearl's Cleaning Guide | NATURO GROUP"
+  description="Get Pearl's free cleaning guide: a room-by-room checklist, the 10 spots she always checks, eco-friendly tips and a simple cleaning rhythm."
+  noindex
+>
+  <section class="pearl-hero">
+    <div class="container-site pearl-hero-inner">
+      <p class="pearl-eyebrow">From the reel</p>
+      <h1 class="pearl-h1">She notices everything.</h1>
+      <p class="pearl-sub">
+        Pearl's cleaning guide is yours, free. Five pages of the details that make a home feel truly clean.
+      </p>
+    </div>
+  </section>
+
+  <LeadMagnet
+    title="Pearl's cleaning guide"
+    body="Enter your name and email and the guide downloads straight away."
+    downloadUrl="/downloads/pearls-cleaning-guide.pdf"
+    downloadName="pearls-cleaning-guide.pdf"
+    filename="pearl-guide"
+    checks={["Room-by-room checklist", "The 10 spots she always checks", "Eco-friendly cleaning tips", "A daily to seasonal cleaning rhythm"]}
+    buttonText="Get the guide"
+    emailCopy={false}
+  />
+</Layout>
+
+<style>
+  .pearl-hero {
+    background: var(--color-navy, #1C244B);
+    color: #fff;
+    padding: clamp(56px, 8vw, 96px) 0 clamp(40px, 6vw, 64px);
+    text-align: center;
+  }
+  .pearl-hero-inner { max-width: 720px; }
+  .pearl-eyebrow {
+    margin: 0 0 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #24D2F2;
+  }
+  .pearl-h1 {
+    margin: 0;
+    color: #fff;
+    font-size: clamp(2.2rem, 6vw, 3.6rem);
+    line-height: 1.05;
+  }
+  .pearl-sub {
+    margin: 16px auto 0;
+    max-width: 560px;
+    color: #C8D5DC;
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+</style>

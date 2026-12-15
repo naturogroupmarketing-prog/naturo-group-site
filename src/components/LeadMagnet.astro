@@ -23,6 +23,13 @@ interface Props {
   downloadName?: string;
   /** Short identifier (kebab-case) used in event tracking. */
   filename?: string;
+  /** Bullet points beside the form. */
+  checks?: string[];
+  /** Button label. */
+  buttonText?: string;
+  /** Whether the thank-you note says a copy was emailed. Only true where
+   *  something actually emails it. */
+  emailCopy?: boolean;
 }
 
 const {
@@ -31,6 +38,9 @@ const {
   downloadUrl = '/downloads/naturo-bond-back-checklist.pdf',
   downloadName = 'naturo-bond-back-checklist.pdf',
   filename = 'bond-back-checklist',
+  checks = ['Room-by-room checklist', 'Common bond-deduction triggers', 'Photo evidence template'],
+  buttonText = 'Download checklist',
+  emailCopy = true,
 } = Astro.props;
 
 const lc = leadCapture;
@@ -45,13 +55,11 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
           <h2 class="lm-title">{title}</h2>
           <p class="lm-body">{body}</p>
           <ul class="lm-checks">
-            <li>Room-by-room checklist</li>
-            <li>Common bond-deduction triggers</li>
-            <li>Photo evidence template</li>
+            {checks.map((c) => <li>{c}</li>)}
           </ul>
         </div>
 
-        <form class="lm-form" novalidate data-form-id={formId} data-download={downloadUrl} data-download-name={downloadName} data-filename={filename}>
+        <form class="lm-form" novalidate data-form-id={formId} data-download={downloadUrl} data-download-name={downloadName} data-filename={filename} data-email-copy={emailCopy ? "yes" : "no"}>
       <!-- Spam trap; see .nl-hp in global.css. -->
       <div class="nl-hp" aria-hidden="true">
         <label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
@@ -70,7 +78,7 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
               Yes, send me cleaning tips and special offers (optional, opt out any time).
             </span>
           </label>
-          <button type="submit" class="lm-submit">Download checklist</button>
+          <button type="submit" class="lm-submit">{buttonText}</button>
           <p class="lm-fineprint">
             We use your email to send the download link and occasional updates.
             See our <a href="/privacy-policies/">Privacy Policy</a>.
@@ -102,6 +110,7 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
         const downloadUrl = form.dataset.download;
         const downloadName = form.dataset.downloadName;
         const fname = form.dataset.filename || 'lead-magnet';
+        const emailCopy = form.dataset.emailCopy !== 'no';
 
         const naLm = window.naturoAnalytics;
         const lmCtx = naLm ? naLm.pageContext() : {};
@@ -164,14 +173,14 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
             thanks.className = 'lm-form lm-thanks';
             thanks.innerHTML =
               '<h3 class="lm-title">Your download is ready</h3>' +
-              '<p class="lm-body">Check your downloads folder. We\u2019ve also emailed a copy to ' + values.email + '.</p>' +
+              '<p class="lm-body">' + (emailCopy ? 'Check your downloads folder. We\u2019ve also emailed a copy to ' + values.email + '.' : 'Check your downloads folder.') + '</p>' +
               (downloadUrl ? '<a class="lm-submit" href="' + downloadUrl + '" download="' + (downloadName || '') + '">Download again</a>' : '');
             right.replaceWith(thanks);
             // The emailed-copy line is a promise made on the CRM's behalf. If
             // the CRM never got the lead, no email is coming \u2014 so drop the
             // claim rather than leave someone waiting on it. The download
             // itself already happened and is untouched.
-            if (delivery && delivery.then) {
+            if (emailCopy && delivery && delivery.then) {
               delivery.then(function (r) {
                 if (!r || r.delivered !== false) return;
                 const body = thanks.querySelector('.lm-body');

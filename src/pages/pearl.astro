@@ -1,8 +1,11 @@
 ---
 // Landing page for the "Comment PEARL" Instagram reel. People reach it from
 // the automatic DM; it trades their name and email for Pearl's cleaning
-// guide. Not linked from the site nav, so it stays out of search.
+// guide. Not linked from the site nav, and noindex, so it stays out of search.
+// Built from the same pieces as the Resources page: ServiceHero, the two-column
+// intro, and LeadMagnet.
 import Layout from '../layouts/Layout.astro';
+import ServiceHero from '../components/ServiceHero.astro';
 import LeadMagnet from '../components/LeadMagnet.astro';
 ---
 
@@ -11,55 +14,130 @@ import LeadMagnet from '../components/LeadMagnet.astro';
   description="Get Pearl's free cleaning guide: a room-by-room checklist, the 10 spots she always checks, eco-friendly tips and a simple cleaning rhythm."
   noindex
 >
-  <section class="pearl-hero">
-    <div class="container-site pearl-hero-inner">
-      <p class="pearl-eyebrow">From the reel</p>
-      <h1 class="pearl-h1">She notices everything.</h1>
-      <p class="pearl-sub">
-        Pearl's cleaning guide is yours, free. Five pages of the details that make a home feel truly clean.
-      </p>
+  <ServiceHero
+    eyebrow="From the reel"
+    heading="She notices<br />everything."
+    primaryCta={{ href: '#get-guide', text: 'Get the free guide' }}
+  />
+
+  <section class="pg-intro-section">
+    <div class="container-site pg-intro-inner">
+      <div class="pg-intro-col">
+        <p class="pg-intro-eyebrow">Free download</p>
+        <h2 class="pg-intro-h2">Everything Pearl checks, in one guide.</h2>
+        <img
+          class="pg-intro-cover"
+          src="/images/pearl/pearl-guide-cover.webp"
+          alt="The cover of Pearl's cleaning guide"
+          width="560"
+          height="792"
+          loading="lazy"
+        />
+      </div>
+      <div class="pg-intro-col">
+        <p class="pg-intro-body">
+          Five pages of the details that make a home feel truly clean, the same things our cleaners
+          look for on every job.
+        </p>
+        <p class="pg-intro-body">
+          Enter your name and email below and the guide downloads straight away.
+        </p>
+        <div class="pg-intro-stats">
+          <div class="pg-intro-stat">
+            <span class="pg-intro-stat-num">5 pages</span>
+            <span class="pg-intro-stat-label">Room by room</span>
+          </div>
+          <div class="pg-intro-stat">
+            <span class="pg-intro-stat-num">10 spots</span>
+            <span class="pg-intro-stat-label">She always checks</span>
+          </div>
+          <div class="pg-intro-stat">
+            <span class="pg-intro-stat-num">Free</span>
+            <span class="pg-intro-stat-label">Instant download</span>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <LeadMagnet
-    title="Pearl's cleaning guide"
-    body="Enter your name and email and the guide downloads straight away."
-    downloadUrl="/downloads/pearls-cleaning-guide.pdf"
-    downloadName="pearls-cleaning-guide.pdf"
-    filename="pearl-guide"
-    checks={["Room-by-room checklist", "The 10 spots she always checks", "Eco-friendly cleaning tips", "A daily to seasonal cleaning rhythm"]}
-    buttonText="Get the guide"
-    emailCopy={false}
-  />
+  <div id="get-guide">
+    <LeadMagnet
+      title="Pearl's cleaning guide"
+      body="Enter your name and email and the guide downloads straight away."
+      downloadUrl="/downloads/pearls-cleaning-guide.pdf"
+      downloadName="pearls-cleaning-guide.pdf"
+      filename="pearl-guide"
+      checks={["Room-by-room checklist", "The 10 spots she always checks", "Eco-friendly cleaning tips", "A daily to seasonal cleaning rhythm"]}
+      buttonText="Get the guide"
+      emailCopy={false}
+    />
+  </div>
 </Layout>
 
 <style>
-  .pearl-hero {
-    background: var(--color-navy, #1C244B);
-    color: #fff;
-    padding: clamp(56px, 8vw, 96px) 0 clamp(40px, 6vw, 64px);
-    text-align: center;
+  .pg-intro-section {
+    background-color: #ffffff;
+    padding: clamp(88px, 10vw, 128px) 0;
   }
-  .pearl-hero-inner { max-width: 720px; }
-  .pearl-eyebrow {
-    margin: 0 0 12px;
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: #24D2F2;
+  .pg-intro-inner {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: clamp(32px, 6vw, 80px);
+    align-items: start;
   }
-  .pearl-h1 {
+  .pg-intro-col { display: flex; flex-direction: column; gap: 20px; }
+  .pg-intro-eyebrow {
     margin: 0;
-    color: #fff;
-    font-size: clamp(2.2rem, 6vw, 3.6rem);
-    line-height: 1.05;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #1932FC;
   }
-  .pearl-sub {
-    margin: 16px auto 0;
-    max-width: 560px;
-    color: #C8D5DC;
-    font-size: 1.05rem;
-    line-height: 1.6;
+  .pg-intro-h2 {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(32px, 4.5vw, 52px);
+    font-weight: 300;
+    line-height: 1.15;
+    color: #0f172a;
+  }
+  .pg-intro-cover {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    box-shadow: 0 18px 40px rgba(28, 36, 75, 0.18);
+  }
+  .pg-intro-body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(16px, 1.3vw, 18px);
+    font-weight: 400;
+    line-height: 1.7;
+    color: rgb(91, 94, 102);
+  }
+  .pg-intro-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding-top: 24px;
+    border-top: 1px solid #e2e8f0;
+  }
+  .pg-intro-stat { display: flex; flex-direction: column; gap: 4px; }
+  .pg-intro-stat-num {
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(24px, 2.4vw, 30px);
+    font-weight: 500;
+    color: #0f172a;
+  }
+  .pg-intro-stat-label {
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    color: rgb(71, 85, 105);
+  }
+  @media (max-width: 768px) {
+    .pg-intro-inner { grid-template-columns: 1fr; }
   }
 </style>

@@ -749,7 +749,7 @@ export const serviceFaqs: Record<string, { q: string; a: string }[]> = {
     },
     {
       q: 'How do I get started?',
-      a: 'A quick chat to confirm your card details and what you need, then we arrange the schedule with your case manager. Call 1300 876 472 during business hours, Monday to Friday, 8:30am to 5:00pm.',
+      a: 'A quick chat to confirm your card details and what you need, then we arrange the schedule with your case manager. Call 1300 876 472 during business hours, Monday to Friday, 8:00am to 5:00pm.',
     },
     {
       q: 'Will it be the same cleaner each visit?',

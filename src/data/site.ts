@@ -14,7 +14,7 @@ export const site = {
   phoneHref: 'tel:1300876472',
   email: 'admin@naturogroup.com.au',
   emailHref: 'mailto:admin@naturogroup.com.au',
-  hours: 'Monday – Fridays  8:30am – 5:00pm',
+  hours: 'Monday – Friday  8:00am – 5:00pm',
   bookingUrl: '/contact-us/',
   // Replace with your actual Google Business Profile review link.
   // Get it from: Google Maps → search your business → Share → Copy link,

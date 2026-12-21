@@ -1300,7 +1300,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can you book around mustering and cropping seasons?',
-        a: 'We can. Rural work does not follow office hours, so we schedule Rollands Plains cleans around mustering, cropping and whatever else the season is demanding. Our office is contactable Monday to Friday, 8:30am to 5:00pm on 1300 876 472, and you can also change or pause a booking without penalty because there are no lock-in contracts.',
+        a: 'We can. Rural work does not follow office hours, so we schedule Rollands Plains cleans around mustering, cropping and whatever else the season is demanding. Our office is contactable Monday to Friday, 8:00am to 5:00pm on 1300 876 472, and you can also change or pause a booking without penalty because there are no lock-in contracts.',
       },
       {
         q: 'Do I need to be home while you clean my Rollands Plains farmhouse?',
@@ -1944,7 +1944,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How quickly can you start on the Central Coast?',
-        a: 'Most first bookings happen within two to five business days. You can get a free quote — the form takes about 60 seconds online without a phone call, or reach the office on 1300 876 472 Monday to Friday between 8:30am and 5:00pm. There is no lock-in contract, and every Central Coast clean carries our satisfaction guarantee.',
+        a: 'Most first bookings happen within two to five business days. You can get a free quote — the form takes about 60 seconds online without a phone call, or reach the office on 1300 876 472 Monday to Friday between 8:00am and 5:00pm. There is no lock-in contract, and every Central Coast clean carries our satisfaction guarantee.',
       },
     ],
   },
@@ -3171,7 +3171,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'I work FIFO and my roster changes. Can bookings be scheduled around that?',
-        a: 'They can. A good share of Cairns households are FIFO workers, so we schedule weekly, fortnightly or one-off cleans around shift rotations rather than a fixed weekday. You can change or pause a booking online, there are no lock-in contracts, and our office team is available Monday to Friday, 8:30am to 5:00pm on 1300 876 472.',
+        a: 'They can. A good share of Cairns households are FIFO workers, so we schedule weekly, fortnightly or one-off cleans around shift rotations rather than a fixed weekday. You can change or pause a booking online, there are no lock-in contracts, and our office team is available Monday to Friday, 8:00am to 5:00pm on 1300 876 472.',
       },
       {
         q: 'Which Cairns suburbs do you cover?',
@@ -4270,7 +4270,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can a regular clean be timed around school and work?',
-        a: 'Yes. Many Newtown households book weekly or fortnightly cleans in a set window that fits around school drop-offs, pick-ups and working hours, so the house is done before everyone is home. There are no lock-in contracts and you can change your day online. Our office is available Monday to Friday, 8:30am to 5:00pm.',
+        a: 'Yes. Many Newtown households book weekly or fortnightly cleans in a set window that fits around school drop-offs, pick-ups and working hours, so the house is done before everyone is home. There are no lock-in contracts and you can change your day online. Our office is available Monday to Friday, 8:00am to 5:00pm.',
       },
       {
         q: 'Do you clean nearby inner Geelong suburbs too?',
@@ -4823,7 +4823,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can you clean around professional work-from-home hours?',
-        a: 'Yes. Manifold Heights attracts professionals and young families, and plenty of our clients are on calls during the day. We can work room by room, start with the areas you are not using, or book a time that lands outside your meetings. Office hours are Monday to Friday 8:30am to 5:00pm, and you can set the time yourself when booking online.',
+        a: 'Yes. Manifold Heights attracts professionals and young families, and plenty of our clients are on calls during the day. We can work room by room, start with the areas you are not using, or book a time that lands outside your meetings. Office hours are Monday to Friday 8:00am to 5:00pm, and you can set the time yourself when booking online.',
       },
       {
         q: 'Are your products safe for kids and pets in an older house?',
@@ -5273,7 +5273,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How straightforward is it to book?',
-        a: 'Very. You book online in about 60 seconds, choose the service and time, and get a free quote without a phone call or a sales pitch. Most first bookings in North Shore happen within two to five business days. If you would rather speak to someone, the office is on 1300 876 472, Monday to Friday 8:30am to 5:00pm.',
+        a: 'Very. You book online in about 60 seconds, choose the service and time, and get a free quote without a phone call or a sales pitch. Most first bookings in North Shore happen within two to five business days. If you would rather speak to someone, the office is on 1300 876 472, Monday to Friday 8:00am to 5:00pm.',
       },
       {
         q: 'Do you clean units and smaller established homes?',
@@ -5443,7 +5443,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What happens if we need to move a booking at short notice?',
-        a: 'Just let us know. Commuter schedules shift, and Lara clients change days more often than most, so we build flexibility into the arrangement. There are no lock-in contracts, you can pause or reschedule, and the office is available Monday to Friday 8:30am to 5:00pm on 1300 876 472.',
+        a: 'Just let us know. Commuter schedules shift, and Lara clients change days more often than most, so we build flexibility into the arrangement. There are no lock-in contracts, you can pause or reschedule, and the office is available Monday to Friday 8:00am to 5:00pm on 1300 876 472.',
       },
     ],
   },
@@ -5664,7 +5664,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Do you work around school timetables and work rosters in Grovedale?',
-        a: 'We do. Plenty of our Grovedale bookings are set for mid-morning while the kids are at school, or on a fixed weekday that suits a rotating roster. Tell us the window that works when you book and we will hold that slot for your regular clean. Our office is open Monday to Friday, 8:30am to 5:00pm, on 1300 876 472 if you need to shift a visit.',
+        a: 'We do. Plenty of our Grovedale bookings are set for mid-morning while the kids are at school, or on a fixed weekday that suits a rotating roster. Tell us the window that works when you book and we will hold that slot for your regular clean. Our office is open Monday to Friday, 8:00am to 5:00pm, on 1300 876 472 if you need to shift a visit.',
       },
       {
         q: 'Do you also clean nearby south Geelong suburbs?',
@@ -5909,7 +5909,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can you schedule around a Melbourne commute or weekends away?',
-        a: 'Yes. Plenty of Ballarat households run on V/Line timetables, school runs and weekends in Melbourne, so we offer weekly, fortnightly or one-off cleans on a fixed day that suits you. Many clients choose a weekday clean while the house is empty and come home to it done. Our office takes changes Monday to Friday, 8:30am to 5:00pm.',
+        a: 'Yes. Plenty of Ballarat households run on V/Line timetables, school runs and weekends in Melbourne, so we offer weekly, fortnightly or one-off cleans on a fixed day that suits you. Many clients choose a weekday clean while the house is empty and come home to it done. Our office takes changes Monday to Friday, 8:00am to 5:00pm.',
       },
       {
         q: 'How much does a clean in Ballarat cost?',
@@ -5980,7 +5980,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can you work around shift work in Dandenong?',
-        a: 'Yes. With so many Dandenong residents working in manufacturing, healthcare and retail, shift patterns are normal here. We can book a fixed weekday slot that lands while you are on shift or sleeping off a night, and arrange access so nobody has to be woken. Changes can be made through the office Monday to Friday, 8:30am to 5:00pm.',
+        a: 'Yes. With so many Dandenong residents working in manufacturing, healthcare and retail, shift patterns are normal here. We can book a fixed weekday slot that lands while you are on shift or sleeping off a night, and arrange access so nobody has to be woken. Changes can be made through the office Monday to Friday, 8:00am to 5:00pm.',
       },
       {
         q: 'Which other south-east suburbs do you cover from Dandenong?',
@@ -6142,7 +6142,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can you fit a clean around school runs and shift work?',
-        a: 'We can. Narre Warren households juggle school drop-offs, shift rosters and weekend sport, so we offer weekly, fortnightly or one-off cleans on a set day that fits your routine. Most clients pick a mid-morning weekday slot while the house is empty. Our office handles changes Monday to Friday, 8:30am to 5:00pm on 1300 876 472.',
+        a: 'We can. Narre Warren households juggle school drop-offs, shift rosters and weekend sport, so we offer weekly, fortnightly or one-off cleans on a set day that fits your routine. Most clients pick a mid-morning weekday slot while the house is empty. Our office handles changes Monday to Friday, 8:00am to 5:00pm on 1300 876 472.',
       },
       {
         q: 'Which other City of Casey suburbs do you service?',
@@ -6308,7 +6308,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How soon can you start in Newcomb?',
-        a: 'A first booking in Newcomb is usually two to five business days away. You can book online in about 60 seconds, and our office is available Monday to Friday, 8:30am to 5:00pm on 1300 876 472 if you would rather talk it through. There is no lock-in contract, so you can trial a single clean first.',
+        a: 'A first booking in Newcomb is usually two to five business days away. You can book online in about 60 seconds, and our office is available Monday to Friday, 8:00am to 5:00pm on 1300 876 472 if you would rather talk it through. There is no lock-in contract, so you can trial a single clean first.',
       },
     ],
   },
@@ -6460,7 +6460,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How quickly can a first clean be arranged in St Albans Park?',
-        a: 'Usually two to five business days from booking. You can book online in about 60 seconds, or call 1300 876 472 between 8:30am and 5:00pm Monday to Friday if you would prefer to talk it over first. There is no lock-in contract, so a single St Albans Park clean to see how it goes is completely fine.',
+        a: 'Usually two to five business days from booking. You can book online in about 60 seconds, or call 1300 876 472 between 8:00am and 5:00pm Monday to Friday if you would prefer to talk it over first. There is no lock-in contract, so a single St Albans Park clean to see how it goes is completely fine.',
       },
     ],
   },
@@ -6765,7 +6765,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How soon can you start in North Geelong?',
-        a: 'A first booking in North Geelong is usually two to five business days away, though it can be sooner depending on the week. You can book online in about 60 seconds, and our office hours are Monday to Friday, 8:30am to 5:00pm on 1300 876 472 if you would rather talk it through first. There are no lock-in contracts.',
+        a: 'A first booking in North Geelong is usually two to five business days away, though it can be sooner depending on the week. You can book online in about 60 seconds, and our office hours are Monday to Friday, 8:00am to 5:00pm on 1300 876 472 if you would rather talk it through first. There are no lock-in contracts.',
       },
     ],
   },
@@ -7226,7 +7226,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How soon can you start in Marshall?',
-        a: 'A first booking in Marshall is usually two to five business days out, depending on the day and time you want. Booking online takes about 60 seconds and our office is open Monday to Friday, 8:30am to 5:00pm, on 1300 876 472 if you would rather talk it through before locking anything in.',
+        a: 'A first booking in Marshall is usually two to five business days out, depending on the day and time you want. Booking online takes about 60 seconds and our office is open Monday to Friday, 8:00am to 5:00pm, on 1300 876 472 if you would rather talk it through before locking anything in.',
       },
     ],
   },

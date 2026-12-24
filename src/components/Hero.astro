@@ -23,8 +23,8 @@ const slides = [
             preload="none"
             aria-hidden="true"
             tabindex="-1"
-            data-wide="/videos/hero-octopus-wide.mp4"
-            data-tall="/videos/hero-octopus-tall.mp4"
+            data-wide="/videos/hero-octopus-full-wide.mp4"
+            data-tall="/videos/hero-octopus-full-tall.mp4"
           ></video>
         )}
       </div>
@@ -250,9 +250,9 @@ const slides = [
      3, so the reset is never seen. Coverage stays at exactly 1 for the
      whole loop, which is what makes the fades read as smooth.
 
-     Timings assume the 3 slides above on a 19.5s loop: the two pictures
+     Timings assume the 3 slides above on a 22.3s loop: the two pictures
      hold alone for 6.5s each, every crossfade is 1.5s, and slide 3 starts
-     fading in 3.5s into the 3.8s octopus clip, so the clip never sits
+     fading in 6.3s into the 6.6s octopus clip, so the clip never sits
      frozen on its last frame. If these change, update LOOP and START in
      the script below to match.
      ------------------------------------------------------------------ */
@@ -311,7 +311,7 @@ const slides = [
   }
   .hero-slide:nth-child(2),
   .hero-slide:nth-child(3) {
-    animation-duration: 19.5s;
+    animation-duration: 22.3s;
     animation-iteration-count: infinite;
     animation-timing-function: ease-in-out;
     will-change: opacity;
@@ -320,23 +320,23 @@ const slides = [
   .hero-slide:nth-child(3) { animation-name: heroSlide3; }
 
   @keyframes heroSlide2 {
-    0%, 33.333%  { opacity: 0; }  /* 0-6.5s   slide 1 showing alone */
-    41.026%      { opacity: 1; }  /* 8.0s     faded in over slide 1 */
-    58.974%      { opacity: 1; }  /* 11.5s    slide 3 now covers it */
-    59.744%, 100%{ opacity: 0; }  /* reset while hidden underneath */
+    0%, 29.148%  { opacity: 0; }  /* 0-6.5s   slide 1 showing alone */
+    35.874%      { opacity: 1; }  /* 8.0s     faded in over slide 1 */
+    64.126%      { opacity: 1; }  /* 14.3s    slide 3 now covers it */
+    64.798%, 100%{ opacity: 0; }  /* reset while hidden underneath */
   }
   @keyframes heroSlide3 {
-    0%, 51.282%  { opacity: 0; }  /* 10.0s */
-    58.974%      { opacity: 1; }  /* 11.5s    faded in over slide 2 */
-    92.308%      { opacity: 1; }  /* 18.0s */
-    100%         { opacity: 0; }  /* 19.5s    faded out to slide 1 */
+    0%, 57.399%  { opacity: 0; }  /* 12.8s */
+    64.126%      { opacity: 1; }  /* 14.3s    faded in over slide 2 */
+    93.274%      { opacity: 1; }  /* 20.8s */
+    100%         { opacity: 0; }  /* 22.3s    faded out to slide 1 */
   }
   @media (prefers-reduced-motion: reduce) {
     .hero-slide { animation: none; }
     .hero-slide:nth-child(1) { opacity: 1; }
   }
 
-  /* Slide 2 plays the octopus clip from the end of the reel. The slide's
+  /* Slide 2 plays the octopus opening and ending of the reel, joined. The slide's
      background still shows underneath until the clip is ready (and on
      reduced-motion / data-saver, where the clip is never loaded). */
   .hero-video {
@@ -379,14 +379,14 @@ const slides = [
 
 <script>
   // Plays the octopus clip in slide 2, restarted each time that slide starts
-  // to fade in (6.5s into the 19.5s loop — see the keyframes above).
+  // to fade in (6.5s into the 22.3s loop — see the keyframes above).
   const video = document.querySelector<HTMLVideoElement>('.hero-video');
   const slide = video?.parentElement;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const saveData = (navigator as any).connection?.saveData === true;
 
   if (video && slide && !reduced && !saveData && typeof slide.getAnimations === 'function') {
-    const LOOP = 19500;
+    const LOOP = 22300;
     const START = 6500;
     let timer: number | undefined;
 
@@ -398,7 +398,7 @@ const slides = [
       }).catch(() => {});
     };
 
-    // Where the slideshow is in its 19.5s loop, read from the CSS animation itself
+    // Where the slideshow is in its 22.3s loop, read from the CSS animation itself
     // so the clip can never drift out of step with the crossfade.
     const phase = () => {
       const anim = slide.getAnimations()[0];

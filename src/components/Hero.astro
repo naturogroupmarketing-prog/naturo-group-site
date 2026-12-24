@@ -4,7 +4,7 @@ import { site, ctaPrimary, ctaPhone } from '../data/site';
 const slides = [
   '/images/hero-cleaner-kitchen.webp',
   '/images/hero-octopus.webp',
-  '/images/hero-ocean.webp',
+  '/images/hero-cleaner-bookshelf.webp',
 ];
 ---
 
@@ -260,9 +260,10 @@ const slides = [
      3, so the reset is never seen. Coverage stays at exactly 1 for the
      whole loop, which is what makes the fades read as smooth.
 
-     Timings assume the 3 slides above on a 15s loop: each image holds
-     alone for 3.85s with 1.15s crossfades between, so all three get an
-     equal turn. Percentages are of 15s (1s = 6.667%).
+     Timings assume the 3 slides above on a 22.5s loop: the two pictures
+     hold alone for 6.5s each, the octopus reel gets 6.5s from the start of
+     its fade-in, and every crossfade is 1.5s. If these change, update LOOP,
+     START and LOGO_OUT in the script below to match.
      ------------------------------------------------------------------ */
   .hero-slide {
     position: absolute;
@@ -276,6 +277,27 @@ const slides = [
      and it's what slide 3 fades back to at the end of the loop. Also
      means the correct image is painted on first load, with no flash. */
   .hero-slide:nth-child(1) { opacity: 1; }
+  /* Slide 3, the bookshelf: keep the floor, her shoes and the cat in frame,
+     with a little extra shade behind the text on this slide only (the gold
+     frame, table and books sit right under the headline and tagline). */
+  .hero-slide:nth-child(3) { background-position: center bottom; }
+  .hero-slide:nth-child(3)::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 46% 58% at 22% 46%, rgba(22, 32, 48, 0.62) 0%, rgba(22, 32, 48, 0.42) 55%, rgba(22, 32, 48, 0) 100%);
+  }
+  /* Wide screens crop the height hard, so they get a slightly wider cut:
+     her head and the cat stay in frame, and she stays clear of the headline. */
+  @media (min-width: 1600px) {
+    .hero-slide:nth-child(3) {
+      background-image: url(/images/hero-cleaner-bookshelf-wide.webp) !important;
+      background-position: center 58%;
+    }
+  }
+  @media (min-width: 2100px) {
+    .hero-slide:nth-child(3) { background-position: center 37%; }
+  }
   /* On phones the wide kitchen photo is cropped hard. Nudge the crop right
      so her face, the shirt logo and the oranges all stay in frame, clear of
      the headline. */
@@ -287,10 +309,18 @@ const slides = [
       background-image: url(/images/hero-octopus-tall.webp) !important;
       background-position: 70% center;
     }
+    /* Phones get a tall cut of the bookshelf, so she and the cat both fit. */
+    .hero-slide:nth-child(3) {
+      background-image: url(/images/hero-cleaner-bookshelf-tall.webp) !important;
+      background-position: center bottom;
+    }
+    .hero-slide:nth-child(3)::after {
+      background: radial-gradient(ellipse 82% 26% at 30% 41%, rgba(22, 32, 48, 0.74) 0%, rgba(22, 32, 48, 0.52) 60%, rgba(22, 32, 48, 0) 100%);
+    }
   }
   .hero-slide:nth-child(2),
   .hero-slide:nth-child(3) {
-    animation-duration: 15s;
+    animation-duration: 22.5s;
     animation-iteration-count: infinite;
     animation-timing-function: ease-in-out;
     will-change: opacity;
@@ -299,16 +329,16 @@ const slides = [
   .hero-slide:nth-child(3) { animation-name: heroSlide3; }
 
   @keyframes heroSlide2 {
-    0%, 25.667%  { opacity: 0; }  /* 0-3.85s  slide 1 showing alone */
-    33.333%      { opacity: 1; }  /* 5.0s     faded in over slide 1 */
-    66.667%      { opacity: 1; }  /* 10.0s    slide 3 now covers it */
-    67.333%, 100%{ opacity: 0; }  /* reset while hidden underneath */
+    0%, 28.889%  { opacity: 0; }  /* 0-6.5s   slide 1 showing alone */
+    35.556%      { opacity: 1; }  /* 8.0s     faded in over slide 1 */
+    64.444%      { opacity: 1; }  /* 14.5s    slide 3 now covers it */
+    65.111%, 100%{ opacity: 0; }  /* reset while hidden underneath */
   }
   @keyframes heroSlide3 {
-    0%, 59%      { opacity: 0; }  /* 8.85s */
-    66.667%      { opacity: 1; }  /* 10.0s    faded in over slide 2 */
-    92.333%      { opacity: 1; }  /* 13.85s */
-    100%         { opacity: 0; }  /* 15s      faded out to slide 1 */
+    0%, 57.778%  { opacity: 0; }  /* 13.0s */
+    64.444%      { opacity: 1; }  /* 14.5s    faded in over slide 2 */
+    93.333%      { opacity: 1; }  /* 21.0s */
+    100%         { opacity: 0; }  /* 22.5s    faded out to slide 1 */
   }
   @media (prefers-reduced-motion: reduce) {
     .hero-slide { animation: none; }
@@ -361,7 +391,7 @@ const slides = [
   /* Fades out in step with the next slide fading in. */
   .hero-video-logo.is-off {
     opacity: 0;
-    transition: opacity 1.15s ease-in-out;
+    transition: opacity 1.5s ease-in-out;
   }
   @media (max-width: 640px) {
     .hero-video-logo { width: min(44vw, 200px); }
@@ -369,7 +399,7 @@ const slides = [
   /* The headline, buttons and partner strip step aside as the bubbles
      appear, leaving the logo alone in the middle, and return with the next
      slide. Keyboard focus inside brings them straight back. */
-  .hero-inner.is-fading { transition: opacity 1.15s ease-in-out; }
+  .hero-inner.is-fading { transition: opacity 1.5s ease-in-out; }
   .hero-inner.is-away {
     opacity: 0;
     transition: opacity 0.6s linear;
@@ -404,18 +434,18 @@ const slides = [
 
 <script>
   // Plays the octopus clip in slide 2, restarted each time that slide starts
-  // to fade in (3.85s into the 15s loop — see the keyframes above).
+  // to fade in (6.5s into the 22.5s loop — see the keyframes above).
   const video = document.querySelector<HTMLVideoElement>('.hero-video');
   const slide = video?.parentElement;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const saveData = (navigator as any).connection?.saveData === true;
 
   if (video && slide && !reduced && !saveData && typeof slide.getAnimations === 'function') {
-    const LOOP = 15000;
-    const START = 3850;
+    const LOOP = 22500;
+    const START = 6500;
     const LOGO_AT = 3200;  // ms into the clip when the navy and the logo start fading in
     const TEXT_OUT = 2000; // ms into the clip when the bubbles appear: the hero text fades out
-    const LOGO_OUT = 5000; // ms after the clip starts when the next slide begins to cover it
+    const LOGO_OUT = 6500; // ms after the clip starts when the next slide begins to cover it
     const text = document.querySelector<HTMLElement>('.hero .hero-inner');
     const card = slide.querySelector<HTMLElement>('.hero-video-end');
     const logo = document.querySelector<HTMLElement>('.hero-video-logo');
@@ -451,7 +481,7 @@ const slides = [
       }).catch(() => {});
     };
 
-    // Where the slideshow is in its 15s loop, read from the CSS animation itself
+    // Where the slideshow is in its 22.5s loop, read from the CSS animation itself
     // so the clip can never drift out of step with the crossfade.
     const phase = () => {
       const anim = slide.getAnimations()[0];

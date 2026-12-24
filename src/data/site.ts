@@ -376,7 +376,7 @@ export const chooseYourClean = [
       'Aged Care — Home Care Packages & CHSP',
       'Insurance — claim scopes, photos & reports',
     ],
-    cta: { text: 'Get a free quote', href: '/contact-us/' },
+    cta: { text: 'Get a Free Quote', href: '/contact-us/' },
   },
 ];
 

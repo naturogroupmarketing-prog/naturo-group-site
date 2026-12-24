@@ -13,10 +13,12 @@ interface Props {
 
 const { items, eyebrow = 'FAQ', subheading = 'Frequently&nbsp;Asked<br />Questions' } = Astro.props;
 const faqs = items ?? defaultFaqs;
+// A long heading would run to 6-7 lines in the side column, so it goes on top.
+const longHeading = subheading.replace(/<[^>]+>|&[a-z]+;/g, ' ').trim().length > 40;
 ---
 
 <section class="faq-section">
-  <div class="container-site faq-inner">
+  <div class:list={['container-site', 'faq-inner', { 'faq-stacked': longHeading }]}>
     <div class="faq-head">
       <h2 class="faq-sub" set:html={subheading} />
     </div>
@@ -51,10 +53,12 @@ const faqs = items ?? defaultFaqs;
     max-width: 1100px;
     /* Two-column like nice.com: heading on the left, accordion on the right. */
     display: grid;
-    grid-template-columns: minmax(360px, 0.8fr) 1.5fr;
+    grid-template-columns: minmax(400px, 0.9fr) 1.5fr;
     gap: clamp(32px, 5vw, 72px);
     align-items: start;
   }
+  .faq-stacked { grid-template-columns: 1fr; gap: 40px; }
+  .faq-stacked .faq-head { max-width: 860px; }
   @media (max-width: 860px) {
     .faq-inner { grid-template-columns: 1fr; gap: 28px; }
   }
@@ -108,7 +112,7 @@ const faqs = items ?? defaultFaqs;
   .faq-item:hover .faq-q { color: #6b7280; }
   .faq-item[open] .faq-q {
     color: #0f172a;
-    font-weight: 700;
+    font-weight: 600;
   }
   .faq-icon {
     display: inline-flex;

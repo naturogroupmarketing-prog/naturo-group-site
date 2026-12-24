@@ -1,7 +1,6 @@
 ---
 // The optical-size build: at heading sizes it switches to Inter's Display cut,
 // which is the one that resembles SF Pro Display.
-import '@fontsource-variable/inter/opsz.css';
 import { chooseYourClean } from '../data/site';
 ---
 
@@ -51,12 +50,9 @@ import { chooseYourClean } from '../data/site';
             <p class="pricing-price">Fast, free &amp; no obligation</p>
           )}
         </div>
-        <div class="pricing-footer">
-          <a href={card.cta.href} data-quote-cta class={`pricing-btn ${card.featured ? 'is-primary' : ''}`}>
-            <span>{card.cta.text}</span>
-            <span class="pricing-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-          </a>
-        </div>
+        <a href={card.cta.href} data-quote-cta class="pricing-link" aria-label={`${card.cta.text}: ${card.name}`}>
+          <span class="pricing-go" aria-hidden="true"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 12.5 21.5 18 16 23.5"/></svg></span>
+        </a>
       </div>
     ))}
   </div>
@@ -92,37 +88,18 @@ import { chooseYourClean } from '../data/site';
   /* Left-aligned to the cards it introduces, as Apple does, rather than
      centred over them. */
   .pricing-head {
-    /* The row is three 353px cards with two 20px gaps = 1099px, which centres
-       inside the grid's 1120px with ~10px slack either side. Matching the
-       grid instead would leave the heading hanging 11px left of the first
-       card — close enough to look like a mistake rather than a margin. */
-    max-width: 1099px;
+    /* Three 313px cards and two 20px gaps, so the heading starts on the first
+       card's edge. */
+    max-width: 979px;
     /* Apple's gap under this heading. It also clears the MOST POPULAR badge,
        which stands 16px above its card. */
     margin: 0 auto 40px;
     text-align: left;
   }
+  /* Size and typeface come from the section-heading rule in global.css. */
   .pricing-h2 {
-    /* "Explore the lineup." on apple.com/ipad, measured 24 Dec 2026: 48px on
-       desktop, 40px below 1069px, 32px below 735px. One colour throughout.
-       Typeface: SF Pro cannot be served from a website, but Apple devices
-       have it as their system font, so they show the real one. Everything
-       else gets Inter, the closest open match. Browsers only fetch Inter when
-       they need it. */
-    font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
-    font-size: 48px;
-    font-weight: 600;
-    line-height: 1.0835;
-    letter-spacing: -0.003em;
     color: #1d1d1f;
     margin: 0;
-    text-wrap: balance;
-  }
-  @media (max-width: 1068px) {
-    .pricing-h2 { font-size: 40px; line-height: 1.1; letter-spacing: 0; }
-  }
-  @media (max-width: 734px) {
-    .pricing-h2 { font-size: 32px; line-height: 1.125; letter-spacing: 0.004em; }
   }
   .pricing-grid {
     display: flex;
@@ -130,22 +107,24 @@ import { chooseYourClean } from '../data/site';
     justify-content: center;
     align-items: stretch;
     gap: 20px;
-    max-width: 1120px;
+    max-width: 979px;
     margin: 0 auto;
   }
   .pricing-card {
     position: relative;
     cursor: pointer;
-    width: 353px;
+    /* Apple's product tile: 313 x 500. */
+    width: 313px;
     max-width: 100%;
-    min-height: 480px;
+    min-height: 500px;
     background-color: #ffffff;
     /* Apple's product tile: 28px radius, no border at all, and a shadow that
        is offset rather than centred — 2px right, 4px down — so the card reads
        as lit from above left instead of floating in even glow. */
     border: none;
     border-radius: 28px;
-    padding: 40px 32px 32px;
+    /* 18px at the foot centres the price line on the arrow button. */
+    padding: 28px 28px 18px;
     display: flex;
     flex-direction: column;
     box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
@@ -213,6 +192,8 @@ import { chooseYourClean } from '../data/site';
     display: flex;
     align-items: center;
     justify-content: center;
+    /* Drops the icon to where Apple centres its product shot, 184px down. */
+    padding-top: 20px;
     color: #3a5dff;
   }
   .pricing-card-icon svg {
@@ -223,7 +204,7 @@ import { chooseYourClean } from '../data/site';
   .pricing-card-icon svg [stroke-width] { stroke-width: 1.4; }
   /* Card text measured off the "Love it. Lease it. Upgrade it." tile on
      apple.com/mac, 24 Dec 2026: 28px semibold heading, 12px gap, 17px body.
-     Same typeface rule as .pricing-h2 above. */
+     Same typeface as the section headings in global.css. */
   .pricing-card-name,
   .pricing-card-desc,
   .pricing-price {
@@ -241,23 +222,28 @@ import { chooseYourClean } from '../data/site';
   @media (max-width: 400px) {
     .pricing-card-name { font-size: 24px; }
   }
-  /* Room for two lines so the names and prices stay level across the row
+  /* Room for three lines so the names and prices stay level across the row
      whichever card runs longest. */
   .pricing-card-desc {
     font-size: 17px;
     font-weight: 400;
     line-height: 1.2354;
     letter-spacing: -0.022em;
-    margin: 0 0 18px;
-    min-height: 2.471em;
+    margin: 0 0 16px;
+    min-height: 3.7062em;
   }
   .pricing-price {
     font-size: 17px;
     font-weight: 600;
     line-height: 1.2354;
     letter-spacing: -0.022em;
-    margin: 0 0 24px;
+    margin: 0;
+    /* Level with the arrow on every card, one line or two, and clear of it. */
     min-height: 41px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 38px;
   }
   .pricing-price-note {
     display: block;
@@ -267,71 +253,29 @@ import { chooseYourClean } from '../data/site';
     letter-spacing: -0.016em;
     color: rgba(0, 0, 0, 0.56);
   }
-  .pricing-footer {
-    display: flex;
-    justify-content: flex-start;
-  }
-  /* Match the hero primary button exactly so every pricing card CTA reads
-     as the same brand button. The featured card is already differentiated
-     by its "MOST POPULAR" badge and elevated shadow. */
-  .pricing-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    background: linear-gradient(135deg, #4a6bff 0%, #2748f2 100%);
-    color: #ffffff;
-    border: 1px solid transparent;
-    border-radius: 999px;
-    padding: 6px 6px 6px 20px;
-    font-family: "Poppins", "Helvetica", sans-serif;
-    font-size: 14px;
-    font-weight: 500;
-    line-height: 1;
-    min-height: 44px;
-    box-shadow: 0 4px 14px rgba(37, 72, 240, 0.32);
-    transition: box-shadow 0.2s ease, transform 0.2s ease;
-  }
-  /* Stretched link — makes the whole pricing card clickable (to /quote). */
-  .pricing-btn::after {
-    content: "";
+  /* The link is the whole card. */
+  .pricing-link {
     position: absolute;
     inset: 0;
     z-index: 1;
+    border-radius: 28px;
   }
-  .pricing-btn:hover {
-    box-shadow: 0 8px 22px rgba(37, 72, 240, 0.45);
-    transform: translateY(-1px);
+  .pricing-link:focus-visible { outline: 3px solid #0071e3; outline-offset: 2px; }
+  /* Apple's tile button, measured off apple.com/store: a 36px grey circle set
+     20px in from the corner. */
+  .pricing-go {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 36px;
+    height: 36px;
+    border-radius: 980px;
+    background-color: #e8e8ed;
+    color: rgba(0, 0, 0, 0.56);
+    transition: background-color 0.2s ease;
   }
-  .pricing-btn .pricing-btn-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    width: 32px;
-    height: 32px;
-    border-radius: 999px;
-    background-color: #ffffff;
-    border: 1px solid #ffffff;
-    color: #1C244B;
-    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
-  }
-  .pricing-btn .pricing-btn-icon svg {
-    display: block;
-    width: 14px;
-    height: 14px;
-  }
-  .pricing-btn:hover .pricing-btn-icon {
-    background-color: transparent;
-    border-color: rgba(255, 255, 255, 0.6);
-    color: #ffffff;
-  }
-  /* .is-primary kept for backward compat — same look as base. */
-  .pricing-btn.is-primary {
-    background-color: #3a5dff;
-    border-color: #3a5dff;
-    color: #ffffff;
-  }
+  .pricing-go svg { display: block; }
+  .pricing-card:hover .pricing-go { background-color: #dcdce1; }
 
   .pricing-trust {
     max-width: 1100px;
@@ -355,11 +299,11 @@ import { chooseYourClean } from '../data/site';
     color: rgb(148, 163, 184);
   }
 
-  /* Below ~1139px the three 353px panels no longer fit on one row. Instead
+  /* Below ~1020px the three 313px panels no longer fit on one row. Instead
      of wrapping (one panel dropping below), keep them on a single line and
      let the row overflow with horizontal scroll — through tablet down to
      phone (where the card narrows to a one-at-a-time peek). */
-  @media (max-width: 1139px) {
+  @media (max-width: 1019px) {
     .pricing-section { padding: clamp(70px, 7.8vw, 100px) 0 clamp(40px, 8vw, 88px); }
     /* The scrolling row adds 20px of its own above the cards: 12 + 20 = 32,
        in step with the smaller heading. */
@@ -382,9 +326,9 @@ import { chooseYourClean } from '../data/site';
     .pricing-grid::-webkit-scrollbar { display: none; }
     .pricing-card {
       flex-shrink: 0;
-      /* 100vw minus left-padding(20) minus peek(40) = clean one-at-a-time feel */
-      width: calc(100vw - 60px);
-      max-width: 353px;
+      /* Same tile, but always leaving the next one peeking in. */
+      width: min(313px, calc(100vw - 52px));
+      max-width: none;
       scroll-snap-align: start;
     }
     .pricing-trust { padding: 0 20px; }

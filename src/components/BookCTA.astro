@@ -9,7 +9,6 @@ const { location = 'Australia' } = Astro.props;
   <div class="container-site relative bookcta-inner">
     <div class="bookcta-content">
       <h2 class="bookcta-h2">Book a House Cleaner in {location}</h2>
-      <p class="bookcta-sub"><a href="/pricing/" class="bookcta-sub-link">View pricing</a> and book online.</p>
       <div class="bookcta-ctas">
         <a href={ctaPrimary.href} data-quote-cta class="bookcta-btn-primary">
           <span>{ctaPrimary.text}</span>
@@ -73,18 +72,10 @@ const { location = 'Australia' } = Astro.props;
     line-height: 1.1;
     letter-spacing: -0.015em;
     color: #ffffff;
-    margin: 0 0 16px;
+    margin: 0 0 24px;
   }
   @media (max-width: 768px) {
     .bookcta-h2 { font-size: 32px; line-height: 1.2; }
-  }
-  .bookcta-sub-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-  .bookcta-sub {
-    font-family: "Poppins", sans-serif;
-    font-size: 18px;
-    font-weight: 300;
-    color: #ffffff;
-    margin: 0 0 28px;
   }
   .bookcta-ctas {
     display: flex;

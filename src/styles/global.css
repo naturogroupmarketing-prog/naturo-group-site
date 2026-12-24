@@ -64,21 +64,54 @@ h2 { font-size: clamp(1.5rem, 3vw, 2.25rem); }
 h3 { font-size: clamp(1.1rem, 2vw, 1.5rem); font-weight: 600; }
 h4 { font-weight: 600; font-family: var(--font-sans); font-size: 1.375rem; }
 
-/* Uniform section headings — every <h2> on the site matches the
-   "Choose your clean" heading (Montserrat 600, ~38px). Hero titles are
-   <h1> (excluded) and footer labels are <span> (excluded). Colour is
-   deliberately NOT forced so headings on dark banners stay white. Popup
-   and badge titles are excluded so they keep their own size, as are the
-   job-listing headings, which follow a job board's type scale.
+/* Section headings: every <h2> section title matches "Choose your clean."
+   above the price panels, which follows "Explore the lineup." on
+   apple.com/ipad (measured 24 Dec 2026): 48px, 40px below 1069px, 32px
+   below 735px. SF Pro cannot be served from a website, but Apple devices have
+   it as their system font; everything else gets Inter. Colour is deliberately
+   NOT forced so headings on dark banners stay white.
 
-   .pricing-h2 is also excluded (24 Dec 2026): it follows Apple's heading
-   scale and typeface, set in PricingCards.astro. */
-h2:not(.qlg-title):not(.exi-title):not(.lm-title):not(.ncc-title):not(.ij-h2):not(.ij-result-title):not(.pricing-h2) {
+   Left out, and handled by the smaller rule below: popup questions, headings
+   inside articles and legal text, and card titles. Left out of both: titles
+   with their own scale (.exi/.lm/.ncc/.qlg-title) and job listings (.ij-*). */
+h2:not(.qlg-title, .exi-title, .lm-title, .ncc-title, .ij-h2, .ij-result-title, .qlg-heading, .qlg-q, .alg-heading, .alg-q, .blog-h2, .trust-title, .text-xl, .legal-body h2, .prose h2) {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 48px !important;
+  line-height: 1.0835 !important;
+  letter-spacing: -0.003em !important;
+  text-wrap: balance;
+}
+@media (max-width: 1068px) {
+  h2:not(.qlg-title, .exi-title, .lm-title, .ncc-title, .ij-h2, .ij-result-title, .qlg-heading, .qlg-q, .alg-heading, .alg-q, .blog-h2, .trust-title, .text-xl, .legal-body h2, .prose h2) {
+    font-size: 40px !important;
+    line-height: 1.1 !important;
+    letter-spacing: 0 !important;
+  }
+}
+@media (max-width: 734px) {
+  h2:not(.qlg-title, .exi-title, .lm-title, .ncc-title, .ij-h2, .ij-result-title, .qlg-heading, .qlg-q, .alg-heading, .alg-q, .blog-h2, .trust-title, .text-xl, .legal-body h2, .prose h2) {
+    font-size: 32px !important;
+    line-height: 1.125 !important;
+    letter-spacing: 0.004em !important;
+  }
+}
+h2:is(.qlg-heading, .qlg-q, .alg-heading, .alg-q, .blog-h2, .trust-title, .text-xl, .legal-body h2, .prose h2) {
   font-family: "Montserrat", "Poppins", sans-serif !important;
-  font-weight: 600 !important;
+  font-weight: 500 !important;
   font-size: clamp(29px, 3.8vw, 38px) !important;
   line-height: 1.33 !important;
   letter-spacing: -0.014em !important;
+}
+
+/* One heading thickness everywhere: page titles, section titles and card titles
+   are all 500, the weight of the home page hero title, including any highlighted words inside them. The small line above
+   a hero title stays light, and job listings keep their own scale. */
+h1:not([class*="ij-"]),
+h3:not([class*="ij-"]),
+h2.lm-title,
+:is(h1, h2, h3):not([class*="ij-"]) :is(span, em, strong, b):not([class*="kicker"], [class*="eyebrow"]) {
+  font-weight: 500 !important;
 }
 
 a {

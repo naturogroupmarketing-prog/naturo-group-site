@@ -56,25 +56,6 @@ import { chooseYourClean } from '../data/site';
       </div>
     ))}
   </div>
-
-  <ul class="pricing-trust">
-    <li class="pricing-trust-item">
-      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="8.5 12 11 14.5 15.5 9.5"/></svg>
-      Police-checked cleaners
-    </li>
-    <li class="pricing-trust-item">
-      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      60-second online booking
-    </li>
-    <li class="pricing-trust-item">
-      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6.5"/><polyline points="9.4 9.2 11.3 11 14.8 7.2"/><path d="M8 14.4L6.5 22l5.5-3 5.5 3-1.5-7.6"/></svg>
-      Satisfaction guarantee
-    </li>
-    <li class="pricing-trust-item">
-      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v1.5M2 13a10 9.5 0 0 1 20 0z"/><path d="M12 13v6.5a2.2 2.2 0 0 0 4.4 0"/></svg>
-      Fully insured
-    </li>
-  </ul>
 </section>
 
 <style>
@@ -275,35 +256,6 @@ import { chooseYourClean } from '../data/site';
   .pricing-go svg { display: block; }
   .pricing-card:hover .pricing-go { background-color: #dcdce1; }
 
-  /* Apple's category row (apple.com/store, 25 Dec 2026): picture on top, 14px
-     semibold label centred beneath, spread evenly across the card width. */
-  .pricing-trust {
-    list-style: none;
-    max-width: calc(var(--container-max) - 2.5rem);
-    margin: 64px auto 0;
-    padding: 0;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 32px 20px;
-  }
-  .pricing-trust-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 14px;
-    text-align: center;
-    font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
-    font-size: 14px;
-    font-weight: 600;
-    line-height: 18px;
-    letter-spacing: -0.016em;
-    color: rgba(0, 0, 0, 0.88);
-  }
-  .pricing-trust-item svg { color: #3a5dff; }
-  @media (max-width: 640px) {
-    .pricing-trust { grid-template-columns: repeat(2, 1fr); }
-  }
-
   /* Below ~1020px three panels across get too narrow for their text. Keep
      them at Apple's 313px on a single line and
      let the row overflow with horizontal scroll — through tablet down to
@@ -335,6 +287,5 @@ import { chooseYourClean } from '../data/site';
       max-width: none;
       scroll-snap-align: start;
     }
-    .pricing-trust { margin-top: 24px; padding: 0 20px; }
   }
 </style>

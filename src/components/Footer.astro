@@ -137,10 +137,12 @@ import {
     align-items: flex-start;
   }
   .footer-logo img {
+    /* Same black as the header logo (Header.astro). */
+    filter: brightness(0) opacity(0.8);
     /* Footer logo sits in a denser link/legal column, so it doesn't need
        to match the header (170px). 120px reads as a quieter "by the
        way" mark and frees vertical space above the description.
-       Logo shows in its native colours against the light footer. */
+       Coloured to match the header logo. */
     width: 120px;
     height: auto;
     display: block;

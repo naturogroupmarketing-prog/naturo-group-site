@@ -5,7 +5,7 @@ import { nav, site, ctaPrimary } from '../data/site';
 <header class="lg:sticky lg:top-0 lg:z-50 bg-white/95 backdrop-blur border-b border-[var(--color-border)]/40">
   <div class="header-inner flex items-center">
     <a href="/" class="flex items-center" aria-label={`${site.name} home`}>
-      <img src="/images/logo.avif" alt="Naturo Group" class="w-[130px] sm:w-[170px] h-auto" width="170" height="79" />
+      <img src="/images/logo.avif" alt="Naturo Group" class="logo-img w-[130px] sm:w-[170px] h-auto" width="170" height="79" />
     </a>
 
     <div class="header-right ml-auto flex items-center gap-6">
@@ -265,6 +265,10 @@ import { nav, site, ctaPrimary } from '../data/site';
     margin-bottom: 8px;
   }
   .mob-menu-logo img { width: 130px; height: auto; }
+  /* The black of Apple's own nav logo, rgba(0, 0, 0, 0.8), read off apple.com
+     25 Dec 2026. The file itself stays navy for Google. */
+  .logo-img,
+  .mob-menu-logo img { filter: brightness(0) opacity(0.8); }
   .mob-close-btn {
     width: 40px; height: 40px;
     border-radius: 999px;

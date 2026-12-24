@@ -2,7 +2,9 @@
 import { features, trustBadges } from '../data/site';
 
 const cards = [...features, ...trustBadges].map((c, i) => {
-  const idx = c.title.indexOf(' ');
+  // Break after the first word, or after "and" so it never starts a line.
+  const and = c.title.indexOf(' and ');
+  const idx = and === -1 ? c.title.indexOf(' ') : and + 4;
   return {
     ...c,
     // Which design below belongs to this card, whatever order they show in.
@@ -126,10 +128,10 @@ const discs = Array.from({ length: 4 }, (_, r) =>
 
 <style>
   /* The same panels as "Choose your clean" (PricingCards.astro): borderless
-     tiles on the light cream. Laid out like the apple.com/store tiles measured
-     25 Dec 2026: white ones have the picture centred 184px down, a 17px name
-     and 14px text at the bottom left; coloured ones have a 28px heading at the
-     top and artwork to the foot. Both have the arrow 20px in from the corner. */
+     tiles on the light cream. Every panel has the same writing at the top, a
+     28px heading and 14px text, with the picture below and the arrow 20px in
+     from the corner. The white ones have one centred icon or the phone; the
+     coloured ones have artwork to the foot. */
   .features-section {
     background-color: #F8F7F4;
     padding: clamp(70px, 7.8vw, 100px) 0 clamp(88px, 10vw, 128px);
@@ -202,21 +204,6 @@ const discs = Array.from({ length: 4 }, (_, r) =>
     width: 100%;
     height: 100%;
   }
-  .is-white { padding: 0 28px 24px; }
-  .is-white .feature-art { order: -1; }
-  .is-white .feature-br { display: none; }
-  .is-white .feature-title {
-    font-size: 17px;
-    line-height: 21px;
-    letter-spacing: -0.022em;
-    margin: 0 0 4px;
-  }
-  .is-white .feature-body {
-    margin: 0;
-    /* Clear of the arrow, with room for four lines so the names stay level. */
-    padding-right: 44px;
-    min-height: 72px;
-  }
   /* The link is the whole panel. */
   .feature-link {
     position: absolute;
@@ -241,8 +228,7 @@ const discs = Array.from({ length: 4 }, (_, r) =>
   .is-navy .feature-go,
   .is-navy:hover .feature-go { background-color: #1d1d1f; color: #ffffff; }
   .feature-art .feature-icon {
-    /* 11px up puts the centre 184px down. */
-    inset: 0 0 11px;
+    inset: 0;
     margin: auto;
     width: 120px;
     height: 120px;
@@ -251,8 +237,8 @@ const discs = Array.from({ length: 4 }, (_, r) =>
   /* Drawn for 48px. Thinned so the lines stay fine at this size. */
   .feature-icon [stroke-width] { stroke-width: 1.4; }
   .feature-art img {
-    inset: 44px 0 0;
-    height: calc(100% - 44px - 40px);
+    inset: 0;
+    height: calc(100% - 28px);
     object-fit: contain;
   }
   .is-navy { background-color: #1c244b; }

@@ -1,8 +1,11 @@
 <section class="intro-section">
   <div class="intro-sky">
     <div class="intro-mark" aria-hidden="true">
-      <img class="intro-octopus" src="/images/planet/logo-octopus.webp" alt="" width="1140" height="488" loading="lazy" decoding="async" />
-      <img class="intro-lettering" src="/images/planet/logo-lettering.webp" alt="" width="1140" height="488" loading="lazy" decoding="async" />
+      <img src="/images/planet/logo.svg" alt="" width="1140" height="488" loading="lazy" decoding="async" />
+      <svg class="intro-arm" viewBox="0 0 1140 488" fill="none">
+        <clipPath id="intro-arm-edge"><path d="M4 0h418v488H4z" /></clipPath>
+        <path clip-path="url(#intro-arm-edge)" pathLength="1" stroke="#00d959" stroke-width="37.5" d="M-9.75 239.92L13.19 259.25C29.15 272.7 52.12 343.81 120.75 343.81C126.44 343.81 142.67 345.04 154.88 338.19L165.52 332.22" />
+      </svg>
     </div>
     <h2 class="intro-h2">Best House Cleaning in&nbsp;Australia</h2>
   </div>
@@ -30,7 +33,7 @@
   .intro-sky { padding: 103px 20px 0; }
   .intro-mark { position: relative; width: 403px; max-width: 100%; margin: 0 auto; }
   .intro-mark img { display: block; width: 100%; height: auto; }
-  .intro-octopus { position: absolute; inset: 0; }
+  .intro-arm { position: absolute; inset: 0; width: 100%; height: 100%; }
   /* Size, weight and typeface come from the section heading rule in global.css. */
   .intro-h2 { max-width: 525px; margin: 0 auto; padding-top: 28px; color: #1d1d1f; }
   .intro-land {
@@ -81,12 +84,13 @@
      so without it (or with reduced motion on) everything simply shows. */
   @media (prefers-reduced-motion: no-preference) {
     .intro-land::before { animation: intro-mist 28s ease-in-out infinite alternate; }
-    .will-play .intro-octopus { opacity: 0; transform: scale(0.6) rotate(-18deg); transform-origin: 20% 50%; }
+    /* Only the green arm moves in the logo: it draws itself, left to right. */
+    .will-play .intro-arm path { stroke-dasharray: 1 2; stroke-dashoffset: 1; }
     .will-play .intro-h2,
     .will-play .intro-line span,
     .will-play .intro-body { opacity: 0; transform: translateY(24px); }
     .will-play .intro-underline { background-size: 0 2px; }
-    .will-play .is-seen .intro-octopus { animation: intro-octopus 1.5s 0.25s cubic-bezier(0.3, 0, 0.2, 1) forwards; }
+    .will-play .is-seen .intro-arm path { stroke-dashoffset: 0; transition: stroke-dashoffset 1.2s 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
     .will-play .is-seen .intro-h2,
     .will-play .is-seen .intro-line span,
     .will-play .is-seen .intro-body {
@@ -97,11 +101,6 @@
     .will-play .is-seen .intro-line .intro-line-2 { transition-delay: 0.2s; }
     .will-play .is-seen .intro-body { transition-delay: 0.4s; }
     .will-play .is-seen .intro-underline { background-size: 100% 2px; transition: background-size 1s 1.2s ease-in-out; }
-  }
-  @keyframes intro-octopus {
-    55% { opacity: 1; transform: scale(1.05) rotate(5deg); }
-    78% { opacity: 1; transform: scale(1) rotate(-2deg); }
-    100% { opacity: 1; transform: none; }
   }
   @keyframes intro-mist {
     from { transform: translateX(-7%); }

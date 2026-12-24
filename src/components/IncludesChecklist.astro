@@ -1,137 +1,143 @@
 ---
 import { includesChecklist } from '../data/site';
+
+// Where each card's arrow goes. Oven and fridge cleaning are on the deep clean
+// page; no service page covers laundry, so that one goes to the quote form.
+const link = ['/services/house-cleaning/', '/services/deep-clean/', '/contact-us/'];
 ---
 
-<!--
-  Marketing-overview version of the per-service "What's included"
-  section. Visually mirrors ServiceInclusions.astro (grouped cards,
-  cream background, blue tick chips) so the homepage / services
-  index / suburb pages and individual service pages feel like one
-  family of templates rather than two unrelated patterns.
--->
-<section class="inc-section">
-  <div class="container-site inc-inner">
-    <div class="inc-head">
-      <h2 class="inc-h2">What can be included?</h2>
-      <p class="inc-sub">A flexible checklist tailored to your home &mdash; pick and choose what matters most.</p>
-    </div>
-    <div class="inc-grid">
-      {includesChecklist.map((g) => (
-        <div class="inc-card">
-          <h3 class="inc-card-title">{g.group}</h3>
-          <ul class="inc-list">
-            {g.items.map((item) => (
-              <li class="inc-item">
-                <span class="inc-tick" aria-hidden="true">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                </span>
-                <span class="inc-label">{item}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
-    </div>
+<!-- Same tiles as "Choose your clean" (PricingCards.astro). The icons follow
+     the order of includesChecklist: living areas, kitchen and bathrooms,
+     laundry and linens. -->
+<section class="inc-section" aria-labelledby="included-h2">
+  <div class="inc-head">
+    <h2 id="included-h2" class="inc-h2">What can be included?</h2>
+  </div>
+  <div class="inc-grid">
+    {includesChecklist.map((g, i) => (
+      <div class="inc-card">
+        <svg class="inc-icon" aria-hidden="true" width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          {i === 0 && (
+            <>
+              <path d="M10 21v-6a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5v6" />
+              <path d="M12 29v-4a4 4 0 0 0-8 0v9a3 3 0 0 0 3 3h34a3 3 0 0 0 3-3v-9a4 4 0 0 0-8 0v4z" />
+              <path d="M24 10v19M10 37v3M38 37v3" />
+            </>
+          )}
+          {i === 1 && (
+            <>
+              <path d="M5 27h38v3a11 11 0 0 1-11 11H16A11 11 0 0 1 5 30z" />
+              <path d="M24 27V13a6 6 0 0 1 12 0v3" />
+              <path d="M19 21h10M36 20.5v1.5" />
+            </>
+          )}
+          {i === 2 && (
+            <>
+              <rect x="8" y="5" width="32" height="38" rx="5" />
+              <path d="M8 14h32M14 9.5h4M34 9.5h.01" />
+              <circle cx="24" cy="28" r="9.5" />
+              <path d="M15 29c3-2.6 6-2.6 9 0s6 2.6 9 0" />
+            </>
+          )}
+        </svg>
+        <h3 class="inc-card-title">{g.group}</h3>
+        <ul class="inc-list">
+          {g.items.map((item) => <li>{item}</li>)}
+        </ul>
+        <a href={link[i]} class="inc-link" aria-label={g.group}>
+          <span class="inc-go" aria-hidden="true"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 12.5 21.5 18 16 23.5"/></svg></span>
+        </a>
+      </div>
+    ))}
   </div>
 </section>
 
 <style>
   .inc-section {
-    background-color: #ffffff;
-    padding: clamp(88px, 10vw, 128px) 0;
+    background-color: #f8f7f4;
+    padding: clamp(70px, 7.8vw, 100px) 20px clamp(88px, 10vw, 128px);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
   }
-  .inc-inner { max-width: 1160px; }
-  .inc-head {
-    text-align: center;
-    max-width: 720px;
-    margin: 0 auto clamp(40px, 5vw, 64px);
-  }
-  .inc-h2 {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(32px, 4.5vw, 52px);
-    font-weight: 300;
-    line-height: 1.1;
-    letter-spacing: -0.015em;
-    color: #0f172a;
-    margin: 0 0 16px;
-  }
-  .inc-sub {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(16px, 1.3vw, 18px);
-    font-weight: 400;
-    line-height: 1.5;
-    color: rgb(91, 94, 102);
-    margin: 0;
-  }
+  .inc-head,
   .inc-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    max-width: calc(var(--container-max) - 2.5rem);
+    margin: 0 auto;
   }
-  @media (max-width: 900px) {
-    .inc-grid { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (max-width: 600px) {
-    .inc-grid { grid-template-columns: 1fr; }
-  }
+  .inc-head { margin-bottom: 40px; }
+  /* Size and typeface come from the section-heading rule in global.css. */
+  .inc-h2 { color: #1d1d1f; margin: 0; }
+  .inc-grid { display: flex; gap: 20px; }
   .inc-card {
-    background-color: #ffffff;
-    border: 1px solid rgba(15, 23, 42, 0.15);
-    border-radius: 24px;
-    padding: 32px 28px;
-    box-shadow:
-      0 1px 2px rgba(15, 23, 42, 0.04),
-      0 4px 16px rgba(15, 23, 42, 0.05);
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    position: relative;
+    flex: 1 1 0;
+    min-width: 0;
+    background-color: #fff;
+    border-radius: 28px;
+    /* 14px at the foot centres the last row on the arrow. */
+    padding: 36px 28px 14px;
+    box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
   }
   .inc-card:hover {
-    transform: translateY(-2px);
-    border-color: rgba(58, 93, 255, 0.25);
-    box-shadow:
-      0 2px 4px rgba(15, 23, 42, 0.06),
-      0 14px 28px rgba(58, 93, 255, 0.10);
+    transform: translateY(-3px);
+    box-shadow: 2px 4px 16px rgba(0, 0, 0, 0.16);
   }
+  /* The link is the whole card. */
+  .inc-link { position: absolute; inset: 0; border-radius: 28px; }
+  .inc-link:focus-visible { outline: 3px solid #0071e3; outline-offset: 2px; }
+  /* The same button as the price panels. */
+  .inc-go {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 36px;
+    height: 36px;
+    border-radius: 980px;
+    background-color: #e8e8ed;
+    color: rgba(0, 0, 0, 0.56);
+    transition: background-color 0.2s ease;
+  }
+  .inc-go svg { display: block; }
+  .inc-card:hover .inc-go { background-color: #dcdce1; }
+  .inc-icon { display: block; margin-left: -4px; color: #3a5dff; }
   .inc-card-title {
-    font-family: "Poppins", sans-serif;
-    font-size: 20px;
+    margin: 20px 0 12px;
+    font-family: inherit;
+    font-size: 28px;
     font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -0.01em;
-    color: rgb(28, 36, 75);
-    margin: 0 0 18px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+    line-height: 1.143;
+    letter-spacing: 0.007em;
+    color: rgba(0, 0, 0, 0.88);
   }
-  .inc-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-  .inc-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-  }
-  .inc-tick {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 24px;
-    height: 24px;
-    border-radius: 999px;
-    background-color: rgba(58, 93, 255, 0.1);
-    color: #3a5dff;
-    flex-shrink: 0;
-    margin-top: 1px;
-  }
-  .inc-label {
-    font-family: "Poppins", sans-serif;
-    font-size: 16px;
+  .inc-list { list-style: none; margin: 0; padding: 0; }
+  .inc-list li {
+    padding: 13px 0;
+    font-size: 17px;
     font-weight: 400;
-    line-height: 1.5;
-    color: rgb(91, 94, 102);
+    line-height: 1.2354;
+    letter-spacing: -0.022em;
+    color: rgba(0, 0, 0, 0.88);
+  }
+  .inc-list li + li { border-top: 1px solid rgba(0, 0, 0, 0.1); }
+
+  /* One swipeable row, as the price panels do at these widths. */
+  @media (max-width: 1019px) {
+    .inc-section { padding: clamp(70px, 7.8vw, 100px) 0 clamp(40px, 8vw, 88px); }
+    .inc-head { padding: 0 20px; margin-bottom: 12px; }
+    .inc-grid {
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-left: 20px;
+      scrollbar-width: none;
+      max-width: 100%;
+      padding: 20px 20px 40px;
+      gap: 16px;
+    }
+    .inc-grid::-webkit-scrollbar { display: none; }
+    .inc-card { flex: none; width: min(313px, calc(100vw - 52px)); scroll-snap-align: start; }
+  }
+  /* Keeps "Kitchen & bathrooms" on one line on a phone. */
+  @media (max-width: 400px) {
+    .inc-card-title { font-size: 24px; }
   }
 </style>

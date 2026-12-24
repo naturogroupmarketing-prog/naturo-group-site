@@ -1,8 +1,8 @@
 <section class="intro-section">
   <div class="intro-sky">
     <div class="intro-mark" aria-hidden="true">
-      <img class="intro-octopus" src="/images/planet/logo-octopus-green.webp" alt="" width="570" height="244" loading="lazy" decoding="async" />
-      <img class="intro-lettering" src="/images/planet/logo-lettering.webp" alt="" width="570" height="244" loading="lazy" decoding="async" />
+      <img class="intro-octopus" src="/images/planet/logo-octopus.webp" alt="" width="1140" height="488" loading="lazy" decoding="async" />
+      <img class="intro-lettering" src="/images/planet/logo-lettering.webp" alt="" width="1140" height="488" loading="lazy" decoding="async" />
     </div>
     <h2 class="intro-h2">Best House Cleaning in&nbsp;Australia</h2>
   </div>
@@ -16,8 +16,10 @@
 
 <style>
   /* Laid out like the opening of apple.com/environment (measured 25 Dec 2026):
-     mark and headline on a pale sky, then white text over the coast.
-     The octopus and the underline are Apple's green, #00d959. */
+     mark and headline on a pale sky, then white text over the coast. Gaps follow
+     Apple's page as it looks once its pinned logo and the rising photo have met,
+     not its unscrolled positions, which are about 150px further apart.
+     The octopus's lower arm and the underline are Apple's green, #00d959. */
   .intro-section {
     background: linear-gradient(#f8f7f4 4%, #cce1e7 24%);
     padding: 0;
@@ -25,32 +27,31 @@
     text-align: center;
     font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
   }
-  .intro-sky { padding: clamp(80px, 9vw, 112px) 20px 0; }
-  .intro-mark { position: relative; width: 240px; margin: 0 auto; }
+  .intro-sky { padding: 103px 20px 0; }
+  .intro-mark { position: relative; width: 403px; max-width: 100%; margin: 0 auto; }
   .intro-mark img { display: block; width: 100%; height: auto; }
   .intro-octopus { position: absolute; inset: 0; }
   /* Size, weight and typeface come from the section heading rule in global.css. */
-  .intro-h2 { max-width: 525px; margin: 32px auto 0; color: #1d1d1f; }
+  .intro-h2 { max-width: 525px; margin: 0 auto; padding-top: 28px; color: #1d1d1f; }
   .intro-land {
     position: relative;
     isolation: isolate;
     /* The picture's own sky is the same blue, so its top edge disappears. */
-    margin-top: 24px;
-    min-height: clamp(720px, 68vw, 980px);
-    padding: 0 20px clamp(72px, 7vw, 104px);
+    min-height: 671px;
+    padding: 0 20px 131px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: flex-end;
-    background: linear-gradient(rgba(2, 16, 22, 0) 42%, rgba(2, 16, 22, 0.55) 80%), url('/images/planet/coast.webp') center top / cover no-repeat;
+    background: linear-gradient(rgba(2, 16, 22, 0) 26%, rgba(2, 16, 22, 0.46) 56%, rgba(2, 16, 22, 0.62) 90%), url('/images/planet/coast.webp') center top / cover no-repeat;
     color: #fff;
   }
   .intro-line { margin: 0; font-size: 48px; font-weight: 500; line-height: 1.0835; letter-spacing: -0.003em; }
   .intro-line span { display: block; }
-  .intro-line .intro-line-2 { margin-top: 8px; font-size: 34px; }
+  .intro-line .intro-line-2 { font-size: 34px; line-height: 52px; }
   .intro-body {
-    max-width: 718px;
-    margin: 24px 0 0;
+    max-width: 760px;
+    margin: 17px 0 0;
     font-size: 21px;
     font-weight: 600;
     line-height: 1.381;
@@ -106,13 +107,22 @@
     from { transform: translateX(-7%); }
     to { transform: translateX(7%); }
   }
+  @media (max-width: 1068px) {
+    .intro-sky { padding-top: 88px; }
+    .intro-mark { width: 350px; }
+    .intro-h2 { max-width: 440px; padding-top: 26px; }
+    .intro-land { min-height: 594px; padding-bottom: 102px; }
+    .intro-line { font-size: 40px; line-height: 44px; }
+    .intro-line .intro-line-2 { font-size: 29px; line-height: 44px; }
+  }
   @media (max-width: 734px) {
-    .intro-mark { width: 190px; }
-    .intro-h2 { margin-top: 24px; }
-    .intro-land { margin-top: 20px; min-height: 640px; padding-bottom: 56px; background-image: linear-gradient(rgba(2, 16, 22, 0) 42%, rgba(2, 16, 22, 0.55) 80%), url('/images/planet/coast-phone.webp'); }
-    .intro-line { font-size: 32px; }
-    .intro-line .intro-line-2 { margin-top: 4px; font-size: 24px; }
-    .intro-body { margin-top: 16px; font-size: 17px; line-height: 1.4; }
+    .intro-sky { padding-top: 80px; }
+    .intro-mark { width: 264px; }
+    .intro-h2 { padding-top: 24px; }
+    .intro-land { min-height: 618px; padding-bottom: 72px; background-image: linear-gradient(rgba(2, 16, 22, 0) 26%, rgba(2, 16, 22, 0.46) 56%, rgba(2, 16, 22, 0.62) 90%), url('/images/planet/coast-phone.webp'); }
+    .intro-line { font-size: 28px; line-height: 32px; }
+    .intro-line .intro-line-2 { font-size: 21px; line-height: 32px; }
+    .intro-body { line-height: 25px; }
   }
 </style>
 

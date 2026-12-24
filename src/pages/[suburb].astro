@@ -129,10 +129,10 @@ const localTestimonials = suburb.localTestimonials && suburb.localTestimonials.l
 // reviewSchema removed with the self-serving review markup below.
 
 // Hero rotation: the staff photo leads (slide 1, served as an
-// <img> for crawlable alt + LCP), then the suburb photo, kitchen and ocean
+// <img> for crawlable alt + LCP), then the suburb photo, kitchen and bookshelf
 // brand slides crossfade behind it — matching the homepage hero's 4-slide
-// pattern (staff → suburb → kitchen → ocean).
-const heroFiller = [suburb.heroImage, '/images/hero-kitchen.webp', '/images/hero-ocean.webp'];
+// pattern (staff → suburb → kitchen → bookshelf).
+const heroFiller = [suburb.heroImage, '/images/hero-kitchen.webp', '/images/hero-cleaner-bookshelf.webp'];
 
 // Google Maps embed: prefer a per-suburb override (e.g. NATURO GROUP's own
 // verified GBP listing for Port Macquarie). Otherwise build a free,
@@ -729,6 +729,9 @@ const schema = [
     .hero-inner {
       height: min(680px, 88dvh);
       padding-block: 36px;
+      /* Same low position as the home page hero, clear of the faces. */
+      padding-bottom: 76px;
+      align-items: flex-end;
     }
   }
   .hero-h1 {
@@ -867,6 +870,38 @@ const schema = [
     animation: heroFade 20s infinite;
     will-change: opacity;
   }
+  /* Bookshelf slide: same cuts as the home page hero, so the cleaner stays in
+     frame and clear of the headline at every width. */
+  .hero-slide:nth-child(4) { background-position: center bottom; }
+  @media (min-width: 1600px) {
+    .hero-slide:nth-child(4) {
+      background-image: url(/images/hero-cleaner-bookshelf-wide.webp) !important;
+      background-position: center 58%;
+    }
+  }
+  @media (min-width: 2100px) {
+    .hero-slide:nth-child(4) { background-position: center 37%; }
+  }
+  @media (max-width: 640px) {
+    .hero-slide:nth-child(4) {
+      background-image: url(/images/hero-cleaner-bookshelf-tall.webp) !important;
+      background-position: center bottom;
+    }
+  }
+  .hero-slide:nth-child(4)::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 46% 58% at 22% 46%, rgba(22, 32, 48, 0.62) 0%, rgba(22, 32, 48, 0.42) 55%, rgba(22, 32, 48, 0) 100%);
+  }
+  @media (max-width: 640px) {
+    .hero-slide:nth-child(4)::after {
+      background: radial-gradient(ellipse 95% 34% at 34% 64%, rgba(22, 32, 48, 0.74) 0%, rgba(22, 32, 48, 0.52) 60%, rgba(22, 32, 48, 0) 100%);
+    }
+  }
+  /* Keep the tagline in the dark left side, off the cleaner in the picture. */
+  .hero-tagline { max-width: min(460px, 42vw); text-wrap: balance; }
+  @media (max-width: 640px) { .hero-tagline { max-width: 240px; } }
   /* Slide 1 is a real <img> for SEO + LCP; cover the section like the bg slides. */
   .hero-slide-img {
     object-fit: cover;

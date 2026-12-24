@@ -3,21 +3,47 @@ import { site, ctaPrimary, ctaPhone } from '../data/site';
 
 const slides = [
   '/images/hero-cleaner-kitchen.webp',
-  '/images/hero-kitchen.webp',
+  '/images/hero-octopus.webp',
   '/images/hero-ocean.webp',
 ];
 ---
 
 <section class="hero relative overflow-hidden">
   <div class="hero-slides absolute inset-0">
-    {slides.map((src) => (
+    {slides.map((src, i) => (
       <div
         class="hero-slide"
         style={`background-image: url(${src});`}
-      />
+      >
+        {i === 1 && (
+          <video
+            class="hero-video"
+            muted
+            playsinline
+            preload="none"
+            aria-hidden="true"
+            tabindex="-1"
+            data-wide="/videos/hero-octopus-wide.mp4"
+            data-tall="/videos/hero-octopus-tall.mp4"
+          ></video>
+        )}
+        {i === 1 && (
+          <div class="hero-video-end" aria-hidden="true"></div>
+        )}
+      </div>
     ))}
   </div>
   <div class="hero-overlay absolute inset-0"></div>
+  <img
+    class="hero-video-logo"
+    src="/images/hero-octopus-logo.webp"
+    alt=""
+    width="1000"
+    height="416"
+    loading="lazy"
+    decoding="async"
+    aria-hidden="true"
+  />
 
   <div class="relative container-site hero-inner flex items-center">
     <!-- w-full so the content stretches to fill the flex parent on
@@ -255,6 +281,12 @@ const slides = [
      the headline. */
   @media (max-width: 640px) {
     .hero-slide:nth-child(1) { background-position: 56% center; }
+    /* The octopus comes from a tall reel frame: phones get a tall cut of it
+       (head above the headline) instead of a hard crop of the wide one. */
+    .hero-slide:nth-child(2) {
+      background-image: url(/images/hero-octopus-tall.webp) !important;
+      background-position: 70% center;
+    }
   }
   .hero-slide:nth-child(2),
   .hero-slide:nth-child(3) {
@@ -283,6 +315,70 @@ const slides = [
     .hero-slide:nth-child(1) { opacity: 1; }
   }
 
+  /* Slide 2 plays the octopus clip from the end of the reel. The slide's
+     background still shows underneath until the clip is ready (and on
+     reduced-motion / data-saver, where the clip is never loaded). */
+  .hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 60% center;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .hero-video.is-playing { opacity: 1; }
+  /* The clip ends as the reel does: the water fades to navy and the logo
+     comes up. Both are laid over the clip (not baked into it) so the navy is
+     exact and the logo stays sharp at any size. The logo sits above the tint
+     layer so its white and light blue are not dulled. */
+  .hero-video-end {
+    position: absolute;
+    inset: 0;
+    background: #041e42;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .hero-video-end.is-on {
+    opacity: 1;
+    transition: opacity 0.6s linear;
+  }
+  .hero-video-logo {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    width: min(26vw, 340px);
+    height: auto;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    pointer-events: none;
+  }
+  .hero-video-logo.is-on {
+    opacity: 1;
+    transition: opacity 0.6s linear;
+  }
+  /* Fades out in step with the next slide fading in. */
+  .hero-video-logo.is-off {
+    opacity: 0;
+    transition: opacity 1.15s ease-in-out;
+  }
+  @media (max-width: 640px) {
+    .hero-video-logo { width: min(44vw, 200px); }
+  }
+  /* The headline, buttons and partner strip step aside as the bubbles
+     appear, leaving the logo alone in the middle, and return with the next
+     slide. Keyboard focus inside brings them straight back. */
+  .hero-inner.is-fading { transition: opacity 1.15s ease-in-out; }
+  .hero-inner.is-away {
+    opacity: 0;
+    transition: opacity 0.6s linear;
+  }
+  .hero-inner.is-away:focus-within { opacity: 1; }
+  @media (max-width: 640px) {
+    .hero-video { object-position: 70% center; }
+  }
+
   .hero-partners {
     margin-top: 40px;
   }
@@ -305,3 +401,103 @@ const slides = [
     .hero-partners { display: none; }
   }
 </style>
+
+<script>
+  // Plays the octopus clip in slide 2, restarted each time that slide starts
+  // to fade in (3.85s into the 15s loop — see the keyframes above).
+  const video = document.querySelector<HTMLVideoElement>('.hero-video');
+  const slide = video?.parentElement;
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const saveData = (navigator as any).connection?.saveData === true;
+
+  if (video && slide && !reduced && !saveData && typeof slide.getAnimations === 'function') {
+    const LOOP = 15000;
+    const START = 3850;
+    const LOGO_AT = 3200;  // ms into the clip when the navy and the logo start fading in
+    const TEXT_OUT = 2000; // ms into the clip when the bubbles appear: the hero text fades out
+    const LOGO_OUT = 5000; // ms after the clip starts when the next slide begins to cover it
+    const text = document.querySelector<HTMLElement>('.hero .hero-inner');
+    const card = slide.querySelector<HTMLElement>('.hero-video-end');
+    const logo = document.querySelector<HTMLElement>('.hero-video-logo');
+    let timer: number | undefined;
+    let logoTimer: number | undefined;
+    let outTimer: number | undefined;
+    let textTimer: number | undefined;
+
+    const reset = () => {
+      window.clearTimeout(logoTimer);
+      window.clearTimeout(outTimer);
+      window.clearTimeout(textTimer);
+      card?.classList.remove('is-on');
+      logo?.classList.remove('is-on', 'is-off');
+      text?.classList.remove('is-away');
+    };
+
+    const play = () => {
+      reset();
+      if (video.readyState < 3) return; // not downloaded yet: the still shows this time
+      video.currentTime = 0;
+      video.play().then(() => {
+        video.classList.add('is-playing');
+        logoTimer = window.setTimeout(() => {
+          card?.classList.add('is-on');
+          logo?.classList.add('is-on');
+        }, LOGO_AT);
+        textTimer = window.setTimeout(() => text?.classList.add('is-fading', 'is-away'), TEXT_OUT);
+        outTimer = window.setTimeout(() => {
+          logo?.classList.replace('is-on', 'is-off');
+          text?.classList.remove('is-away');
+        }, LOGO_OUT);
+      }).catch(() => {});
+    };
+
+    // Where the slideshow is in its 15s loop, read from the CSS animation itself
+    // so the clip can never drift out of step with the crossfade.
+    const phase = () => {
+      const anim = slide.getAnimations()[0];
+      return anim && anim.currentTime != null ? Number(anim.currentTime) % LOOP : null;
+    };
+
+    const schedule = () => {
+      window.clearTimeout(timer);
+      const now = phase();
+      if (now == null) return;
+      let wait = START - now;
+      if (wait <= 0) wait += LOOP;
+      timer = window.setTimeout(check, wait);
+    };
+
+    const check = () => {
+      const now = phase();
+      if (now == null) return;
+      const late = now - START;
+      if (late >= -60 && late < 500) {
+        play();
+        timer = window.setTimeout(schedule, 1000);
+      } else {
+        schedule(); // slideshow was paused or throttled: wait for the next turn
+      }
+    };
+
+    const start = () => {
+      video.muted = true;
+      video.src = (window.matchMedia('(max-width: 640px)').matches ? video.dataset.tall : video.dataset.wide) || '';
+      video.load();
+      schedule();
+    };
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        // Back to the still picture until the slide's next turn.
+        window.clearTimeout(timer);
+        reset();
+        video.pause();
+        video.classList.remove('is-playing');
+      } else schedule();
+    });
+
+    // Fetch the clip only after the page itself has loaded.
+    if (document.readyState === 'complete') start();
+    else window.addEventListener('load', start, { once: true });
+  }
+</script>

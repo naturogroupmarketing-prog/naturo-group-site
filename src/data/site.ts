@@ -523,7 +523,7 @@ export const trustBadges = [
   },
   {
     title: 'Fully Insured',
-    body: 'Public Liability Cover and our cleaners all have accidental coverage for your peace of mind.',
+    body: '$20 million public liability cover for your peace of mind.',
   },
   {
     title: 'Satisfaction guaranteed',

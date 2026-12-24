@@ -558,7 +558,7 @@ export const includesChecklist: Array<{ group: string; items: string[] }> = [
 export const founder = {
   name: 'Anna Biram',
   role: 'Managing Director',
-  image: '/images/founder.webp',
+  image: '/images/founder-retouched.webp',
   imageAlt:
     'Eco-friendly cleaning service by NATURO GROUP showcasing natural products and police-checked cleaners.',
   body: [

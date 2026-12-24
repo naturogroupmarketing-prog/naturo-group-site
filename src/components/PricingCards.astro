@@ -1,13 +1,13 @@
 ---
+// The optical-size build: at heading sizes it switches to Inter's Display cut,
+// which is the one that resembles SF Pro Display.
+import '@fontsource-variable/inter/opsz.css';
 import { chooseYourClean } from '../data/site';
 ---
 
 <section class="pricing-section">
   <div class="pricing-head">
-    <h2 class="pricing-h2">Choose your clean</h2>
-    <p class="pricing-sub">
-      Choose the service that fits, then get a fast, obligation-free quote for your home. Eco-friendly products, police-checked cleaners, flexible scheduling.
-    </p>
+    <h2 class="pricing-h2">Choose&nbsp;your&nbsp;clean. Your&nbsp;way.</h2>
   </div>
 
   <div class="pricing-grid">
@@ -15,59 +15,41 @@ import { chooseYourClean } from '../data/site';
       <div class={`pricing-card ${card.featured ? 'is-featured' : ''}`}>
         {card.featured && <div class="pricing-badge">MOST POPULAR</div>}
         <div class="pricing-card-body">
-          <div class="pricing-card-head">
-            <div class="pricing-card-icon" aria-hidden="true">
-              {i === 0 && (
-                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-                  <rect x="7" y="10" width="30" height="28" rx="3" stroke="currentColor" stroke-width="2"/>
-                  <line x1="7" y1="18" x2="37" y2="18" stroke="currentColor" stroke-width="2"/>
-                  <line x1="14" y1="6" x2="14" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                  <line x1="30" y1="6" x2="30" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                  <path d="M24 22l-5 8h4l-2 7 6-9h-4l1-6z" fill="#ff5f1f"/>
-                </svg>
-              )}
-              {i === 1 && (
-                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-                  <rect x="10" y="22" width="28" height="18" rx="4" stroke="currentColor" stroke-width="2"/>
-                  <path d="M18 22v-7a6 6 0 0 1 12 0v7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                  <line x1="17" y1="29" x2="31" y2="29" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                  <line x1="17" y1="34" x2="31" y2="34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                  <circle cx="38" cy="10" r="3.5" fill="#ff5f1f"/>
-                  <circle cx="43" cy="17" r="2.2" fill="#ff5f1f"/>
-                  <circle cx="40" cy="5" r="1.8" fill="#ff5f1f"/>
-                </svg>
-              )}
-              {i === 2 && (
-                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
-                  <path d="M24 41C24 41 6 31 6 18.5C6 12.7 10.5 9 15 9c3.4 0 6.6 1.8 9 5 2.4-3.2 5.6-5 9-5 4.5 0 9 3.7 9 9.5C42 31 24 41 24 41z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-                  <path d="M18 23l4.5 4.5L31 18" stroke="#ff5f1f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              )}
-            </div>
-            <h3 class="pricing-card-name">{card.name}</h3>
-          </div>
-          <p class="pricing-card-desc">{card.bullets[0]}</p>
-          <div class="pricing-prompt-block">
-            {card.priceFrom > 0 ? (
-              <>
-                <p class="pricing-prompt-label">Starting from</p>
-                <p class="pricing-prompt">${Number.isInteger(card.priceFrom) ? card.priceFrom : card.priceFrom.toFixed(2)}</p>
-                <p class="pricing-prompt-sub">including GST</p>
-              </>
-            ) : (
-              <p class="pricing-prompt-sub">Fast, free &amp; no obligation</p>
+          <div class="pricing-card-icon" aria-hidden="true">
+            {i === 0 && (
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-2 -2 48 48" fill="none">
+                <rect x="7" y="10" width="30" height="28" rx="3" stroke="currentColor" stroke-width="2"/>
+                <line x1="7" y1="18" x2="37" y2="18" stroke="currentColor" stroke-width="2"/>
+                <line x1="14" y1="6" x2="14" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="30" y1="6" x2="30" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M24 22l-5 8h4l-2 7 6-9h-4l1-6z" fill="#ff5f1f"/>
+              </svg>
+            )}
+            {i === 1 && (
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <rect x="10" y="22" width="28" height="18" rx="4" stroke="currentColor" stroke-width="2"/>
+                <path d="M18 22v-7a6 6 0 0 1 12 0v7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="17" y1="29" x2="31" y2="29" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="17" y1="34" x2="31" y2="34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="38" cy="10" r="3.5" fill="#ff5f1f"/>
+                <circle cx="43" cy="17" r="2.2" fill="#ff5f1f"/>
+                <circle cx="40" cy="5" r="1.8" fill="#ff5f1f"/>
+              </svg>
+            )}
+            {i === 2 && (
+              <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+                <path d="M24 41C24 41 6 31 6 18.5C6 12.7 10.5 9 15 9c3.4 0 6.6 1.8 9 5 2.4-3.2 5.6-5 9-5 4.5 0 9 3.7 9 9.5C42 31 24 41 24 41z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <path d="M18 23l4.5 4.5L31 18" stroke="#ff5f1f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
             )}
           </div>
-          <ul class="pricing-features">
-            {card.bullets.slice(1).map((b) => (
-              <li>
-                <svg class="pricing-tick" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="20 6 9 17 4 12"/>
-                </svg>
-                <span>{b}</span>
-              </li>
-            ))}
-          </ul>
+          <h3 class="pricing-card-name">{card.name}</h3>
+          <p class="pricing-card-desc">{card.bullets[0]}</p>
+          {card.priceFrom > 0 ? (
+            <p class="pricing-price">Starting from ${Number.isInteger(card.priceFrom) ? card.priceFrom : card.priceFrom.toFixed(2)} <span class="pricing-price-note">including GST</span></p>
+          ) : (
+            <p class="pricing-price">Fast, free &amp; no obligation</p>
+          )}
         </div>
         <div class="pricing-footer">
           <a href={card.cta.href} data-quote-cta class={`pricing-btn ${card.featured ? 'is-primary' : ''}`}>
@@ -101,34 +83,46 @@ import { chooseYourClean } from '../data/site';
 
 <style>
   .pricing-section {
-    background-color: #ffffff;
-    padding: clamp(88px, 10vw, 128px) 20px;
+    /* A lighter step of the site's cream (#EFEEE9), same warm tint. The cards
+       have no border, so it stays just dark enough to show their edge. */
+    background-color: #F8F7F4;
+    /* Top gap measured off apple.com/store: 100px on desktop, 70px on phones. */
+    padding: clamp(70px, 7.8vw, 100px) 20px clamp(88px, 10vw, 128px);
   }
+  /* Left-aligned to the cards it introduces, as Apple does, rather than
+     centred over them. */
   .pricing-head {
-    max-width: 720px;
-    margin: 0 auto clamp(40px, 5vw, 64px);
-    text-align: center;
+    /* The row is three 353px cards with two 20px gaps = 1099px, which centres
+       inside the grid's 1120px with ~10px slack either side. Matching the
+       grid instead would leave the heading hanging 11px left of the first
+       card — close enough to look like a mistake rather than a margin. */
+    max-width: 1099px;
+    /* Apple's gap under this heading. It also clears the MOST POPULAR badge,
+       which stands 16px above its card. */
+    margin: 0 auto 40px;
+    text-align: left;
   }
   .pricing-h2 {
-    /* Matched to NiCE's section heading ("The enterprise AI platform…"):
-       NiCE font 36px/700/-0.5px. Gotham/NiCE are paid fonts; Montserrat is
-       the free stand-in and renders a touch larger, so ~34px matches the
-       apparent size. */
-    font-family: "Montserrat", "Poppins", sans-serif;
-    font-size: clamp(29px, 3.8vw, 38px);
+    /* "Explore the lineup." on apple.com/ipad, measured 24 Dec 2026: 48px on
+       desktop, 40px below 1069px, 32px below 735px. One colour throughout.
+       Typeface: SF Pro cannot be served from a website, but Apple devices
+       have it as their system font, so they show the real one. Everything
+       else gets Inter, the closest open match. Browsers only fetch Inter when
+       they need it. */
+    font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
+    font-size: 48px;
     font-weight: 600;
-    line-height: 1.33;
-    letter-spacing: -0.014em;
-    color: #0f172a;
-    margin: 0 0 16px;
-  }
-  .pricing-sub {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(16px, 1.4vw, 18px);
-    font-weight: 400;
-    line-height: 1.6;
-    color: rgb(51, 65, 85);
+    line-height: 1.0835;
+    letter-spacing: -0.003em;
+    color: #1d1d1f;
     margin: 0;
+    text-wrap: balance;
+  }
+  @media (max-width: 1068px) {
+    .pricing-h2 { font-size: 40px; line-height: 1.1; letter-spacing: 0; }
+  }
+  @media (max-width: 734px) {
+    .pricing-h2 { font-size: 32px; line-height: 1.125; letter-spacing: 0.004em; }
   }
   .pricing-grid {
     display: flex;
@@ -144,77 +138,39 @@ import { chooseYourClean } from '../data/site';
     cursor: pointer;
     width: 353px;
     max-width: 100%;
-    min-height: 550px;
+    min-height: 480px;
     background-color: #ffffff;
-    border: 1px solid rgba(15, 23, 42, 0.15);
-    border-radius: 24px;
+    /* Apple's product tile: 28px radius, no border at all, and a shadow that
+       is offset rather than centred — 2px right, 4px down — so the card reads
+       as lit from above left instead of floating in even glow. */
+    border: none;
+    border-radius: 28px;
     padding: 40px 32px 32px;
     display: flex;
     flex-direction: column;
-    box-shadow:
-      0 1px 2px rgba(15, 23, 42, 0.04),
-      0 4px 16px rgba(15, 23, 42, 0.05);
-    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
   }
+  /* All three panels are the plain white set on .pricing-card above. The cream
+     section ground is what gives a borderless white card its edge.
+
+     Hover is a lift only. The card used to flood solid blue and turn every
+     line of text white; Apple's tiles stay as they are and simply rise. */
+
   .pricing-card:hover {
     transform: translateY(-3px);
-    background-color: #3a5dff;
-    border-color: #3a5dff;
-    box-shadow:
-      0 2px 4px rgba(15, 23, 42, 0.06),
-      0 18px 36px rgba(58, 93, 255, 0.32);
+    /* Apple's raised tile shadow: same offset, wider blur, double the alpha. */
+    box-shadow: 2px 4px 16px rgba(0, 0, 0, 0.16);
   }
-  .pricing-card:hover .pricing-card-name,
-  .pricing-card:hover .pricing-card-desc,
-  .pricing-card:hover .pricing-prompt,
-  .pricing-card:hover .pricing-prompt-label,
-  .pricing-card:hover .pricing-prompt-sub,
-  .pricing-card:hover .pricing-features li {
-    color: #ffffff;
-  }
-  .pricing-card:hover .pricing-tick {
-    color: #ffffff;
-  }
-  .pricing-card:hover .pricing-btn {
-    background: #ffffff;
-    border-color: #ffffff;
-    color: #3a5dff;
-    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
-  }
-  .pricing-card:hover .pricing-btn:hover {
-    background: #f1f4ff;
-    border-color: #f1f4ff;
-    color: #2548f0;
-  }
-  /* On card-hover the card turns blue and the gradient button turns white,
-     so its circle icon becomes a blue outline + blue arrow to stay visible. */
-  .pricing-card:hover .pricing-btn .pricing-btn-icon {
-    background-color: transparent;
-    border-color: rgba(58, 93, 255, 0.5);
-    color: #3a5dff;
-  }
-  .pricing-card:hover .pricing-badge {
-    background-color: #ffffff;
-    color: #3a5dff;
-  }
-  .pricing-card:hover .pricing-badge::after {
-    background-color: #ffffff;
-  }
+  /* No hover restyling of the button or badge. All of it existed to stay
+     legible against the blue flood that is gone; applied to a blue or yellow
+     panel it turned the CTA into a white blob and bleached the badge. */
 
-  /* All panels start deselected (no blue "selected" panel by default).
-     Selection happens only on hover — see `.pricing-card:hover` above. */
-  .pricing-card.is-featured {
-    border: 1.5px solid rgba(58, 93, 255, 0.5);
-    box-shadow:
-      0 1px 2px rgba(15, 23, 42, 0.04),
-      0 10px 28px rgba(58, 93, 255, 0.14);
-  }
-  .pricing-card.is-featured:hover {
-    border-color: #3a5dff;
-    box-shadow:
-      0 2px 4px rgba(15, 23, 42, 0.06),
-      0 18px 36px rgba(58, 93, 255, 0.32);
-  }
+  /* The featured card carries no border or tinted shadow of its own. It used
+     to get a 1.5px blue outline and a blue-cast shadow, which survived the
+     Apple restyle and left one card framed and glowing while the other two
+     sat flat — the odd one out rather than the recommended one. The MOST
+     POPULAR badge is what marks it, which is enough. */
   /* Speech-bubble badge (EOFY-style): pale-blue bubble pinned to the
      top-right corner with a small tail pointing down. */
   .pricing-badge {
@@ -245,104 +201,75 @@ import { chooseYourClean } from '../data/site';
     background-color: #cfe8fc;
     clip-path: polygon(0 0, 100% 0, 100% 100%);
   }
+  /* Laid out like Apple's product tile: the picture has the middle of the card
+     to itself, with the name and price at the bottom left. */
   .pricing-card-body {
     flex: 1;
-  }
-  .pricing-card-head {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 10px;
-  }
-  .pricing-card-icon {
-    color: #3a5dff;
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    transition: color 0.25s ease;
-  }
-  .pricing-card:hover .pricing-card-icon { color: #ffffff; }
-  .pricing-card-name {
-    font-family: "Poppins", sans-serif;
-    font-size: 26px;
-    font-weight: 500;
-    line-height: 1.2;
-    color: #000000;
-    margin: 0;
-  }
-  .pricing-card-desc {
-    font-family: "Poppins", sans-serif;
-    font-size: 15px;
-    font-weight: 300;
-    line-height: 1.55;
-    color: rgb(100, 116, 139);
-    margin: 0 0 28px;
-    min-height: 70px;
-  }
-  .pricing-prompt-block {
-    margin: 0 0 28px;
-    text-align: center;
-  }
-  .pricing-prompt-label {
-    font-family: "Poppins", sans-serif;
-    font-size: 12px;
-    font-weight: 400;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: rgb(100, 116, 139);
-    margin: 0 0 2px;
-  }
-  .pricing-prompt-cur {
-    font-size: 0.62em;
-    font-weight: 500;
-    vertical-align: 0.42em;
-    margin-right: 1px;
-  }
-  .pricing-prompt {
-    font-family: "Poppins", sans-serif;
-    font-size: 34px;
-    font-weight: 600;
-    color: #3a5dff;
-    line-height: 1.25;
-    margin: 0 0 5px;
-    transition: color 0.25s ease;
-  }
-  .pricing-prompt-sub {
-    font-family: "Poppins", sans-serif;
-    font-size: 13px;
-    font-weight: 300;
-    color: rgb(100, 116, 139);
-    margin: 0;
-    transition: color 0.25s ease;
-  }
-  .pricing-features {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 32px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
   }
-  .pricing-features li {
+  .pricing-card-icon {
+    flex: 1;
     display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    font-family: "Poppins", sans-serif;
-    font-size: 15px;
-    font-weight: 300;
-    line-height: 1.5;
-    color: #000000;
-    text-align: left;
-  }
-  .pricing-tick {
+    align-items: center;
+    justify-content: center;
     color: #3a5dff;
-    flex-shrink: 0;
-    margin-top: 3px;
+  }
+  .pricing-card-icon svg {
+    width: 104px;
+    height: 104px;
+  }
+  /* Drawn for 48px. Thinned so the lines stay fine at twice the size. */
+  .pricing-card-icon svg [stroke-width] { stroke-width: 1.4; }
+  /* Card text measured off the "Love it. Lease it. Upgrade it." tile on
+     apple.com/mac, 24 Dec 2026: 28px semibold heading, 12px gap, 17px body.
+     Same typeface rule as .pricing-h2 above. */
+  .pricing-card-name,
+  .pricing-card-desc,
+  .pricing-price {
+    font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
+    color: rgba(0, 0, 0, 0.88);
+  }
+  .pricing-card-name {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.143;
+    letter-spacing: 0.007em;
+    margin: 0 0 12px;
+  }
+  /* Keeps "Specialist Cleaning" on one line on a 360px phone. */
+  @media (max-width: 400px) {
+    .pricing-card-name { font-size: 24px; }
+  }
+  /* Room for two lines so the names and prices stay level across the row
+     whichever card runs longest. */
+  .pricing-card-desc {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.2354;
+    letter-spacing: -0.022em;
+    margin: 0 0 18px;
+    min-height: 2.471em;
+  }
+  .pricing-price {
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.2354;
+    letter-spacing: -0.022em;
+    margin: 0 0 24px;
+    min-height: 41px;
+  }
+  .pricing-price-note {
+    display: block;
+    margin-top: 2px;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: -0.016em;
+    color: rgba(0, 0, 0, 0.56);
   }
   .pricing-footer {
-    margin-top: auto;
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
   }
   /* Match the hero primary button exactly so every pricing card CTA reads
      as the same brand button. The featured card is already differentiated
@@ -433,8 +360,10 @@ import { chooseYourClean } from '../data/site';
      let the row overflow with horizontal scroll — through tablet down to
      phone (where the card narrows to a one-at-a-time peek). */
   @media (max-width: 1139px) {
-    .pricing-section { padding: clamp(40px, 8vw, 88px) 0; }
-    .pricing-head { padding: 0 20px; }
+    .pricing-section { padding: clamp(70px, 7.8vw, 100px) 0 clamp(40px, 8vw, 88px); }
+    /* The scrolling row adds 20px of its own above the cards: 12 + 20 = 32,
+       in step with the smaller heading. */
+    .pricing-head { padding: 0 20px; margin-bottom: 12px; }
     .pricing-grid {
       flex-wrap: nowrap;
       justify-content: flex-start;

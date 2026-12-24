@@ -4633,7 +4633,7 @@ export const suburbs: Suburb[] = [
       ],
     },
     founderBody: [
-      'At NATURO GROUP, Highton\'s premium homes deserve premium care — and that\'s exactly what our eco-friendly, nursing-trained cleaning standard delivers.',
+      'At NATURO GROUP, Highton\'s premium homes deserve premium care — and that\'s exactly what our eco-friendly cleaning standard delivers.',
       'We support NDIS participants, aged care clients and affluent families across Highton with professional, caring and thorough in-home cleaning.',
       'Our satisfaction guarantee is our promise to the Highton community — every clean will meet the standard your home deserves.',
     ],

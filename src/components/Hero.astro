@@ -94,6 +94,8 @@ const slides = [
     .hero-inner {
       height: min(680px, 88dvh);
       padding-block: 36px;
+      /* Headline and buttons sit low, clear of the faces in the pictures. */
+      align-items: flex-end;
     }
   }
   .hero-h1 {
@@ -315,7 +317,7 @@ const slides = [
       background-position: center bottom;
     }
     .hero-slide:nth-child(3)::after {
-      background: radial-gradient(ellipse 82% 26% at 30% 41%, rgba(22, 32, 48, 0.74) 0%, rgba(22, 32, 48, 0.52) 60%, rgba(22, 32, 48, 0) 100%);
+      background: radial-gradient(ellipse 90% 30% at 30% 72%, rgba(22, 32, 48, 0.74) 0%, rgba(22, 32, 48, 0.52) 60%, rgba(22, 32, 48, 0) 100%);
     }
   }
   .hero-slide:nth-child(2),

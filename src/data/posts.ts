@@ -984,7 +984,7 @@ export const posts: BlogPost[] = [
         heading: 'Get a Geelong bond clean quote in 60 seconds',
         body: 'Police-checked team, 72-hour bond-back guarantee, eco-friendly products. Serving Greater Geelong and the Bellarine Peninsula.',
         href: '/end-of-lease-cleaning-geelong/',
-        label: 'See end of lease cleaning prices',
+        label: 'See end of lease cleaning',
       },
       { type: 'h2', text: 'Frequently asked questions' },
       {

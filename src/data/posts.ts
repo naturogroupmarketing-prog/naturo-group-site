@@ -435,7 +435,6 @@ export const posts: BlogPost[] = [
       {
         type: 'ul',
         items: [
-          'Do your cleaners hold NDIS Worker Screening clearances?',
           'How do you handle invoicing — agency-managed, plan-managed or self-managed plans?',
           'Will the same cleaner attend each visit where possible?',
           'How do you handle changes in the participant’s preferences over time?',
@@ -510,7 +509,7 @@ export const posts: BlogPost[] = [
           },
           {
             q: 'Are your cleaners trained in working with people with disabilities?',
-            a: 'Yes. Every Naturo Group team member assigned to NDIS or My Aged Care work completes disability-awareness training and holds current NDIS Worker Screening clearance.',
+            a: 'Our team is police-checked and trained in dignity of care, communication and infection control.',
           },
         ],
       },
@@ -665,7 +664,7 @@ export const posts: BlogPost[] = [
         items: [
           {
             q: 'How much does end-of-lease cleaning cost in Australia?',
-            a: 'Typical pricing starts around $250 for a 1-bedroom apartment and rises with bedrooms, bathrooms and add-ons (carpets, windows, garage). Naturo Group quotes start from $371 — call 1300 876 472 or book online for a current quote.',
+            a: 'The price rises with bedrooms, bathrooms, the condition of the property and add-ons such as windows or a garage. Naturo Group end-of-lease cleans start from $530 including GST — call 1300 876 472 or book online for a current quote.',
           },
           {
             q: 'What happens if my agent isn’t happy with the clean?',
@@ -952,17 +951,15 @@ export const posts: BlogPost[] = [
       },
       {
         type: 'p',
-        text: 'Geelong bond clean prices vary by property size and condition. As a rough guide for 2026:',
+        text: 'Geelong bond clean prices vary by property size and condition:',
       },
       {
         type: 'ul',
         items: [
-          '1-bedroom unit: $478–$560',
-          '2-bedroom unit: $560–$640',
-          '3-bedroom house: $680–$800',
-          '4-bedroom house: $820–$980',
-          'Carpet steam cleaning: typically $60–$90 per room, booked separately with a carpet specialist',
-          'External windows: $80–$160 add-on depending on storey access',
+          'NATURO GROUP end-of-lease cleans start from $530 including GST',
+          'Larger or heavily soiled properties take longer and are quoted on size and condition',
+          'Carpet steam cleaning is booked separately with a carpet specialist',
+          'External windows are an add-on, priced on storey access',
         ],
       },
       {
@@ -1121,7 +1118,7 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'Where we clean for NDIS participants' },
       {
         type: 'p',
-        text: 'The rates above apply wherever you live. Who turns up does not: we roster the same team to the same homes, every cleaner holds a National Police Check and an NDIS Worker Screening Check, and our two local teams cover these areas.',
+        text: 'The rates above apply wherever you live. Who turns up does not: we roster the same team to the same homes, every cleaner holds a National Police Check, and our two local teams cover these areas.',
       },
       { type: 'h3', text: 'Geelong, the Bellarine and the Surf Coast' },
       {
@@ -1234,11 +1231,9 @@ export const posts: BlogPost[] = [
       {
         type: 'ul',
         items: [
-          '2-bedroom unit: $371–$460',
-          '3-bedroom house: $460–$580',
-          '4-bedroom house: $580–$720',
-          'Add oven clean: $60–$90',
-          'Carpet steam cleaning: typically $60–$90 per room, booked separately with a carpet specialist',
+          'NATURO GROUP deep cleans start from $375 including GST',
+          'Larger homes take longer and are quoted on size and condition',
+          'Carpet steam cleaning is booked separately with a carpet specialist',
         ],
       },
       { type: 'h2', text: 'End of lease (bond) cleaning prices in Geelong (2026)' },
@@ -1249,12 +1244,9 @@ export const posts: BlogPost[] = [
       {
         type: 'ul',
         items: [
-          '1-bedroom unit: $478–$560',
-          '2-bedroom unit: $560–$640',
-          '3-bedroom house: $680–$800',
-          '4-bedroom house: $820–$980',
-          '5-bedroom house: $980–$1,280',
-          'Carpet steam cleaning: typically $60–$90 per room, booked separately with a carpet specialist',
+          'NATURO GROUP end-of-lease cleans start from $530 including GST',
+          'Larger or heavily soiled properties take longer and are quoted on size and condition',
+          'Carpet steam cleaning is booked separately with a carpet specialist',
         ],
       },
       { type: 'h2', text: 'What affects house cleaning prices in Geelong?' },
@@ -1513,7 +1505,7 @@ export const posts: BlogPost[] = [
       'The exact room-by-room checklist Port Macquarie property managers use at final inspection — so you get your full bond back.',
     metaTitle: 'End of Lease Checklist Port Macquarie 2026',
     metaDescription:
-      'Room-by-room bond clean checklist for Port Macquarie tenants. Covers kitchen, bathroom, outdoor and what property managers inspect. Pricing from $560.',
+      'Room-by-room bond clean checklist for Port Macquarie tenants. Covers kitchen, bathroom, outdoor and what property managers inspect. Pricing from $530 including GST.',
     keywords: [
       'end of lease cleaning port macquarie',
       'bond cleaning port macquarie',
@@ -1620,7 +1612,7 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'How much does end of lease cleaning cost in Port Macquarie?' },
       {
         type: 'p',
-        text: 'Professional bond cleaning in Port Macquarie typically costs $560–$1,280 depending on property size. A 1-bedroom unit or apartment starts at $560, a 2-bedroom house around $640, a 3-bedroom home around $800. Add-ons like external windows and outdoor areas are priced separately. Carpet steam cleaning is a separate specialist service we do not provide — typically $60–$90 per room with a carpet specialist. Get an exact price in 60 seconds at naturogroup.com.au/end-of-lease-cleaning-port-macquarie.',
+        text: 'NATURO GROUP bond cleans in Port Macquarie start from $530 including GST. The price depends on the size and condition of the property, so every clean is quoted. Add-ons like external windows and outdoor areas are priced separately. Carpet steam cleaning is a separate specialist service we do not provide. Get an exact price in 60 seconds at naturogroup.com.au/end-of-lease-cleaning-port-macquarie.',
       },
       {
         type: 'callout',
@@ -1864,7 +1856,7 @@ export const posts: BlogPost[] = [
         type: 'ol',
         items: [
           'Can you take my type of NDIS funding (plan-managed, self-managed or agency-managed)?',
-          'Are your staff police-checked and NDIS Worker Screening cleared?',
+          'Are your staff police-checked?',
           'Do you provide a service agreement and NDIS-compliant invoices?',
           'Can you provide progress notes for my support coordinator?',
           'What eco-friendly products do you use? (Important for participants with chemical sensitivities)',
@@ -1902,7 +1894,7 @@ export const posts: BlogPost[] = [
           },
           {
             q: 'What makes Naturo Group different from other Port Macquarie cleaning providers?',
-            a: 'Our company was founded by someone from a nursing background, and that shapes how carefully we work. All cleaners are police-checked, NDIS Worker Screening cleared and trained on our cleaning checklist. We use only eco-friendly, non-toxic products that are safe for participants with respiratory conditions, chemical sensitivities or allergies.',
+            a: 'Our company was founded by someone from a nursing background, and that shapes how carefully we work. All cleaners are police-checked and trained on our cleaning checklist. We use only eco-friendly, non-toxic products that are safe for participants with respiratory conditions, chemical sensitivities or allergies.',
           },
         ],
       },
@@ -2034,7 +2026,7 @@ export const posts: BlogPost[] = [
         items: [
           {
             q: 'How much should a house cleaner cost in Geelong?',
-            a: 'It depends on home size, condition and the type of clean. Naturo Group’s regular cleans in Geelong start from $160.82 including GST for a 2-hour weekly or fortnightly visit, and deep cleans from $371 for a 2-bedroom home. Our Geelong cost guide sets out typical ranges in more detail.',
+            a: 'It depends on home size, condition and the type of clean. Naturo Group’s regular cleans in Geelong start from $160.82 including GST for a 2-hour weekly or fortnightly visit, and deep cleans from $375 including GST. Our Geelong cost guide has more detail.',
           },
           {
             q: 'Is it better to hire an independent cleaner or a company?',

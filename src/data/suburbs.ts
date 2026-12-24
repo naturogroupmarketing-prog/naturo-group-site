@@ -3715,7 +3715,7 @@ export const suburbs: Suburb[] = [
     localFaqs: [
       {
         q: 'How much does house cleaning cost in Geelong?',
-        a: 'As an indicative guide for Geelong in 2026: a regular clean starts from $160.82 including GST for a 2-hour weekly or fortnightly visit ($169.29 if booked monthly, $241.24 for a 3-hour visit), a <a href="/deep-cleaning-geelong/">deep clean</a> is $371\u2013$460 for a 2-bedroom unit, and an <a href="/end-of-lease-cleaning-geelong/">end of lease clean</a> is $478\u2013$560 for a 1-bedroom unit. These are ranges, not a quote \u2014 every home is priced on its size, condition and any extras. See our <a href="/resource/house-cleaning-cost-geelong/">Geelong cleaning price guide</a> for the full breakdown, or get a free quote with no phone call required.',
+        a: 'In Geelong, a regular clean starts from $160.82 including GST for a 2-hour weekly or fortnightly visit ($169.29 if booked monthly, $241.24 for a 3-hour visit), a <a href="/deep-cleaning-geelong/">deep clean</a> starts from $375 including GST, and an <a href="/end-of-lease-cleaning-geelong/">end of lease clean</a> starts from $530 including GST. These are starting prices, not a quote \u2014 every home is priced on its size, condition and any extras. See our <a href="/resource/house-cleaning-cost-geelong/">Geelong cleaning price guide</a> for the full breakdown, or get a free quote with no phone call required.',
       },
       {
         q: 'Which Geelong suburbs do you service?',

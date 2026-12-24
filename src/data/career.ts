@@ -50,7 +50,7 @@ export const wellLook = [
   'A reliable car and a current Australian driver’s licence — you drive between client homes every shift',
   'Living locally — within about 25 minutes’ drive of the town centre. We roster locally and do not relocate staff',
   'Available at least two weekdays, Monday to Friday, between 8am and 4pm',
-  'Willing to complete a National Police Check and an NDIS Worker Screening Check',
+  'Willing to complete a National Police Check',
   'Working rights in Australia',
   'Reliable — the person your friends and family know they can count on',
 ];
@@ -85,7 +85,7 @@ export const steps = [
   {
     n: '03',
     title: 'Checks',
-    body: 'National Police Check and NDIS Worker Screening Check, so you are cleared for NDIS and DVA client work.',
+    body: 'A National Police Check, because the role includes NDIS and DVA client work.',
   },
   {
     n: '04',
@@ -140,7 +140,7 @@ const sharedFaqs = (city: string, region: string) => [
   },
   {
     q: 'What checks do I need?',
-    a: 'A National Police Check and an NDIS Worker Screening Check, because the role includes NDIS and DVA client work. We help cover the cost and walk you through applying.',
+    a: 'A National Police Check, because the role includes NDIS and DVA client work. We help cover the cost and walk you through applying.',
   },
   {
     q: `Where in ${city} do you need to live?`,

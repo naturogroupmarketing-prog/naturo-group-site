@@ -69,18 +69,6 @@ export const rows: Row[] = [
     },
   },
   {
-    label: 'NDIS Worker Screening Check',
-    why: 'The check the NDIS Commission requires for workers in risk-assessed roles. A police check is not the same thing.',
-    values: {
-      naturo: 'Every cleaner, because the work includes NDIS and DVA clients.',
-      jims: 'Not stated.',
-      absolute: 'Not stated.',
-      houseproud: 'For NDIS clients, staff “have verified the necessary credentials”. The check is not named.',
-      maid2match: 'Not stated.',
-      airtasker: 'Not stated.',
-    },
-  },
-  {
     label: 'NDIS funding',
     values: {
       naturo: 'Plan-managed and self-managed. NDIA-managed funding cannot be used with us.',

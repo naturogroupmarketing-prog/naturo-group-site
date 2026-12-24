@@ -2,7 +2,7 @@
 import { site, ctaPrimary, ctaPhone } from '../data/site';
 
 const slides = [
-  '/images/hero-staff-bathroom.webp',
+  '/images/hero-cleaner-kitchen.webp',
   '/images/hero-kitchen.webp',
   '/images/hero-ocean.webp',
 ];
@@ -83,6 +83,8 @@ const slides = [
     line-height: 1.1;
     letter-spacing: -0.023em;
     margin: 0;
+    /* Soft shadow keeps the headline readable where the tint is thinner. */
+    text-shadow: 0 1px 18px rgba(15, 23, 36, 0.55);
   }
   /* "Eco-friendly" is a small kicker above the headline so "House Cleaning
      in Australia" carries the visual weight. */
@@ -198,8 +200,19 @@ const slides = [
   }
 
   .hero-overlay {
-    background-image: linear-gradient(90deg, rgb(58, 77, 97) 20%, rgba(58, 77, 97, 0) 88%);
-    opacity: 0.91;
+    /* A deep navy tint that sits behind the text column only and fades out
+       by 60% of the width, so the photo's subject stays in full colour.
+       The mask thins the tint across the top band, so the lit pendant
+       lights in the kitchen photo show through above the headline. */
+    background-image: linear-gradient(
+      90deg,
+      rgba(22, 32, 48, 0.78) 0%,
+      rgba(22, 32, 48, 0.66) 26%,
+      rgba(22, 32, 48, 0.3) 46%,
+      rgba(22, 32, 48, 0) 60%
+    );
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.55) 16%, #000 34%);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.55) 16%, #000 34%);
     pointer-events: none;
   }
 
@@ -237,6 +250,12 @@ const slides = [
      and it's what slide 3 fades back to at the end of the loop. Also
      means the correct image is painted on first load, with no flash. */
   .hero-slide:nth-child(1) { opacity: 1; }
+  /* On phones the wide kitchen photo is cropped hard. Nudge the crop right
+     so her face, the shirt logo and the oranges all stay in frame, clear of
+     the headline. */
+  @media (max-width: 640px) {
+    .hero-slide:nth-child(1) { background-position: 55% center; }
+  }
   .hero-slide:nth-child(2),
   .hero-slide:nth-child(3) {
     animation-duration: 15s;

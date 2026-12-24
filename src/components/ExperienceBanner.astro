@@ -5,10 +5,10 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
 <section class="experience-banner">
   <img
     class="experience-bg-img"
-    src="/images/experience-staff.webp"
-    alt="Naturo Group cleaning staff"
-    width="1600"
-    height="837"
+    src="/images/experience-cleaner-mopping.webp"
+    alt="Illustration of a cleaner in a NATURO GROUP polo mopping a sitting room floor"
+    width="1920"
+    height="1080"
     loading="lazy"
     decoding="async"
   />
@@ -43,13 +43,20 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
     border-radius: clamp(24px, 2.5vw, 40px);
     box-shadow: 0 18px 50px rgba(15, 23, 42, 0.12);
   }
+  /* The picture keeps its full height (her whole head down to the mop) and
+     sits against the right edge; its left edge fades into the banner colour. */
   .experience-bg-img {
     position: absolute;
-    inset: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: auto;
     height: 100%;
-    width: 100%;
-    object-fit: cover;
-    object-position: 70% center;
+    width: auto;
+    max-width: none;
+    aspect-ratio: 16 / 9;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 24%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 24%);
     z-index: 0;
   }
   .experience-overlay {
@@ -79,10 +86,9 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
     .experience-inner {
       padding-block: clamp(56px, 9vw, 96px);
     }
-    /* On the narrow mobile crop, centre the staff (she sits mid-image) so she
-       lands in the clear right of the banner instead of being pushed left,
-       behind the text, with the bright window filling the visible strip. */
-    .experience-bg-img { object-position: 50% center; }
+    /* On phones the banner is narrower than the picture: nudge it so the
+       cleaner stands in the clearer right-hand side, beside the headline. */
+    .experience-bg-img { right: -30%; }
   }
   .experience-content {
     max-width: 605px;

@@ -255,7 +255,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       heading: 'Cleaning that supports your independence at home.',
       body: [
         'NATURO GROUP supports NDIS participants with everyday cleaning so home stays comfortable, safe and easy to live in &mdash; delivered by a trained team that aims for consistency where possible. We work with plan-managed and self-managed participants every week.',
-        'We handle invoicing and reporting direct to your plan manager or support coordinator so you don\u2019t have the paperwork. Note: we are not currently a registered NDIS provider, so agency-managed funding cannot be used.',
+        'We handle invoicing and reporting direct to your plan manager or support coordinator so you don\u2019t have the paperwork. Note: agency-managed (NDIA-managed) funding cannot be used with us.',
       ],
       stats: [
         { num: 'NDIS', label: 'Plan & self-managed welcome' },
@@ -695,7 +695,7 @@ export const serviceFaqs: Record<string, { q: string; a: string }[]> = {
   'ndis-cleaning': [
     {
       q: 'Can I use my NDIS funding for your cleaning?',
-      a: 'Plan-managed and self-managed participants can, and we work with both every week. We are not currently a registered NDIS provider, which means agency-managed funding cannot be used for our services. We would rather tell you that up front than have an invoice rejected later.',
+      a: 'Plan-managed and self-managed participants can, and we work with both every week. Agency-managed (NDIA-managed) funding cannot be used for our services. We would rather tell you that up front than have an invoice rejected later.',
     },
     {
       q: 'Do I have to handle the invoicing?',

@@ -418,7 +418,7 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'What NDIS funding can cover' },
       {
         type: 'p',
-        text: 'Cleaning is funded under Core Supports (Assistance with Daily Life — Domestic Assistance) for most participants. It typically covers regular cleaning of the participant’s primary residence — bathrooms, kitchens, bedrooms, living areas, laundry, light tidying and rubbish removal. It does not normally cover commercial-grade tasks like steam-cleaning carpets unless these are specifically written into the plan.',
+        text: 'Cleaning is funded from Core Supports, under the line item House Cleaning and Other Household Activities, for most participants. It typically covers regular cleaning of the participant’s primary residence — bathrooms, kitchens, bedrooms, living areas, laundry, light tidying and rubbish removal. It does not normally cover commercial-grade tasks like steam-cleaning carpets unless these are specifically written into the plan.',
       },
       {
         type: 'callout',
@@ -435,7 +435,6 @@ export const posts: BlogPost[] = [
       {
         type: 'ul',
         items: [
-          'Are you a registered NDIS provider?',
           'Do your cleaners hold NDIS Worker Screening clearances?',
           'How do you handle invoicing — agency-managed, plan-managed or self-managed plans?',
           'Will the same cleaner attend each visit where possible?',
@@ -969,7 +968,7 @@ export const posts: BlogPost[] = [
       {
         type: 'callout',
         title: 'What affects the price?',
-        body: 'Condition is the main driver. A property that has been regularly cleaned throughout the tenancy will take 30–40% less time than one that hasn\'t been touched in a year. Other factors: number of bathrooms, whether the oven is heavily soiled, and access for carpet cleaners.',
+        body: 'Condition is the main driver. A property that has been regularly cleaned throughout the tenancy takes less time than one that hasn\'t been touched in a year. Other factors: number of bathrooms, whether the oven is heavily soiled, and access for carpet cleaners.',
       },
       { type: 'h2', text: 'DIY vs professional — which is right for you?' },
       {
@@ -1059,14 +1058,13 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'The NDIS price limit for cleaning in 2026-27' },
       {
         type: 'p',
-        text: 'Household cleaning sits under Core Supports \u2014 Assistance with Daily Life, as line item 01_020_0120_1_1, House Cleaning and Other Household Activities. The NDIA caps what a provider may charge per hour:',
+        text: 'Household cleaning sits under Core Supports, as line item 01_020_0120_1_1, House Cleaning and Other Household Activities. The NDIA caps what a provider may charge per hour:',
       },
       {
         type: 'ul',
         items: [
           'House Cleaning and Other Household Activities (01_020_0120_1_1) \u2014 $60.10 per hour now, $64.59 from 1 December 2026',
           'House or Yard Maintenance (01_019_0120_1_1) \u2014 $59.01 per hour now, $63.42 from 1 December 2026',
-          'Assistance with Personal Domestic Activities (01_004_0107_1_1) \u2014 $61.16 per hour now, $65.73 from 1 December 2026',
           'Remote and very remote areas carry higher limits; Geelong and Port Macquarie are neither, so the national rate applies in both',
         ],
       },
@@ -1110,14 +1108,14 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'How it is claimed, and who can use us' },
       {
         type: 'p',
-        text: 'NATURO GROUP is not a registered NDIS provider. That matters for how you are funded, so here it is plainly:',
+        text: 'Whether you can use us depends on how your plan is managed:',
       },
       {
         type: 'ul',
         items: [
           'Plan-managed: we invoice your plan manager directly, with the line item and hours itemised. You pay nothing',
           'Self-managed: we invoice you, you claim it back through the myplace portal, and we give you a compliant receipt',
-          'Agency-managed (NDIA-managed): cannot be used with us \u2014 that funding may only go to registered providers',
+          'Agency-managed (NDIA-managed): cannot be used with us',
         ],
       },
       { type: 'h2', text: 'Where we clean for NDIS participants' },
@@ -1165,8 +1163,8 @@ export const posts: BlogPost[] = [
             a: 'No. The NDIS treats bond and end-of-lease cleaning as a tenancy cost rather than a disability support, so it is not claimable. We do these cleans privately, quoted the usual way.',
           },
           {
-            q: 'Is NATURO GROUP a registered NDIS provider?',
-            a: 'No, and we say so plainly. We work with plan-managed and self-managed participants, which covers most people. Agency-managed (NDIA-managed) funding can only be spent with registered providers, so it cannot be used with us.',
+            q: 'Which NDIS participants can use NATURO GROUP?',
+            a: 'Plan-managed and self-managed participants. Agency-managed (NDIA-managed) funding cannot be used with us.',
           },
           {
             q: 'Why is the rate going up in December 2026?',
@@ -1217,22 +1215,16 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'Regular house cleaning prices in Geelong (2026)' },
       {
         type: 'p',
-        text: 'A regular weekly or fortnightly clean is the most common service in Geelong. Prices depend on whether you choose hourly or flat-rate billing, and the size of your home.',
+        text: 'A regular weekly or fortnightly clean is the most common service in Geelong. NATURO GROUP prices a regular clean by the time your home takes, and these are our current prices:',
       },
       {
         type: 'ul',
         items: [
-          'Hourly rate: $38–$75/hr depending on provider and level of service',
-          '2-bedroom apartment (hourly): $114–$150 per visit',
-          '3-bedroom house (flat rate): $153–$220 per visit',
-          '4-bedroom house (flat rate): $220–$310 per visit',
-          'Fortnightly cleans: typically 10–15% more per visit than weekly',
+          '2-hour visit, weekly or fortnightly: $160.82 including GST',
+          '2-hour visit, monthly: $169.29 including GST',
+          '3-hour visit, weekly or fortnightly: $241.24 including GST',
+          'Larger homes take longer and are quoted on size and condition',
         ],
-      },
-      {
-        type: 'callout',
-        title: 'Weekly vs fortnightly cost in Geelong',
-        body: 'A weekly clean at $153 costs $7,956/yr. A fortnightly clean at $175 (typical uplift) costs $4,550/yr. Weekly cleaning is better value per visit and keeps your home in consistently better condition — fortnightly is the most common choice for busy Geelong families.',
       },
       { type: 'h2', text: 'Deep clean prices in Geelong (2026)' },
       {
@@ -1297,16 +1289,12 @@ export const posts: BlogPost[] = [
         type: 'faq',
         items: [
           {
-            q: 'Are Geelong house cleaning prices higher than Melbourne?',
-            a: 'Generally slightly lower — Geelong has a lower cost of living and less travel time between jobs for cleaners. You can expect to pay 5–15% less than Melbourne inner-suburb rates for equivalent service.',
-          },
-          {
             q: 'Should I tip my Geelong cleaner?',
             a: 'Tipping is not expected in Australia, but it is always appreciated for exceptional work. A kind note or a Google review is equally valued by small cleaning businesses.',
           },
           {
             q: 'How do I compare quotes from different Geelong cleaners?',
-            a: 'Compare the scope, not just the price. Ask: is GST included? Are products and equipment supplied? Is there a satisfaction guarantee? Is the team police-checked and insured? A $100 clean with no insurance and borrowed equipment is not the same service as a $153 clean from a fully insured, police-checked team.',
+            a: 'Compare the scope, not just the price. Ask: is GST included? Are products and equipment supplied? Is there a satisfaction guarantee? Is the team police-checked and insured? A $100 clean with no insurance and borrowed equipment is not the same service as a $160.82 clean from a fully insured, police-checked team.',
           },
           {
             q: 'Does Naturo Group include cleaning products in the price?',
@@ -1333,7 +1321,6 @@ export const posts: BlogPost[] = [
       'ndis cleaners geelong',
       'ndis home cleaning geelong',
       'ndis support coordinator geelong cleaning',
-      'ndis daily living cleaning geelong',
     ],
     publishedDate: '2026-05-06',
     readMinutes: 8,
@@ -1351,7 +1338,7 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'Is home cleaning covered by the NDIS?' },
       {
         type: 'p',
-        text: 'Yes — in most cases. Home cleaning falls under Core Supports, specifically Assistance with Daily Life. The relevant line item is 01_011_0120_1_1 (Assistance with Daily Life — standard). The key eligibility requirement is that the disability or condition makes it difficult or impossible for the participant to perform household tasks independently.',
+        text: 'Yes — in most cases. Home cleaning is funded from Core Supports. The relevant line item is 01_020_0120_1_1 (House Cleaning and Other Household Activities). The key eligibility requirement is that the disability or condition makes it difficult or impossible for the participant to perform household tasks independently.',
       },
       {
         type: 'callout',
@@ -1415,11 +1402,11 @@ export const posts: BlogPost[] = [
         items: [
           {
             q: 'What NDIS line item is used for home cleaning in Geelong?',
-            a: 'Home cleaning is typically funded under Core Supports — Assistance with Daily Life, line item 01_011_0120_1_1. Your support coordinator or plan manager can confirm the correct line item for your specific plan.',
+            a: 'Home cleaning is typically funded from Core Supports, under line item 01_020_0120_1_1 (House Cleaning and Other Household Activities). Your support coordinator or plan manager can confirm the correct line item for your specific plan.',
           },
           {
-            q: 'Does Naturo Group need to be a registered NDIS provider?',
-            a: 'For plan-managed and self-managed participants, you can use any provider — registration is not required. For agency-managed (NDIA-managed) participants, you must use a registered provider. Contact us to discuss your funding type.',
+            q: 'Which NDIS funding types can I use with Naturo Group?',
+            a: 'Plan-managed and self-managed funding. Agency-managed (NDIA-managed) funding cannot be used with us. Contact us to discuss your funding type.',
           },
           {
             q: 'How often can I use NDIS funding for cleaning in Geelong?',
@@ -1699,7 +1686,7 @@ export const posts: BlogPost[] = [
     readMinutes: 7,
     heroImage: '/images/hero-kitchen.webp',
     intro:
-      "Port Macquarie's residential cleaning market ranges from budget hourly contractors to full-service teams with insurance, eco-products and a satisfaction guarantee. The price you pay depends heavily on which you choose — and what's actually included. This guide breaks down real 2026 pricing so you know what to expect and what questions to ask.",
+      "Port Macquarie's residential cleaning market ranges from budget hourly contractors to full-service teams with insurance, eco-products and a satisfaction guarantee. The price you pay depends heavily on which you choose — and what's actually included. This guide explains what drives the price, what we charge for a regular clean, and what questions to ask.",
     toc: [
       { id: 'pm-cleaning-rates', label: 'Port Macquarie cleaning rates' },
       { id: 'what-affects-price', label: 'What affects the price?' },
@@ -1713,37 +1700,20 @@ export const posts: BlogPost[] = [
         type: 'callout',
         title: 'About the prices in this guide',
         body:
-          'The figures below are indicative ranges to help you budget \u2014 they are not a quote. Every home is priced individually on its size, condition, access and any extras you need. Tell us what you\u2019re after and we\u2019ll come back with a free, no-obligation quote.',
+          'The price below is a starting point to help you budget \u2014 it is not a quote. Every home is priced individually on its size, condition, access and any extras you need. Tell us what you\u2019re after and we\u2019ll come back with a free, no-obligation quote.',
       },
       { type: 'h2', text: 'Port Macquarie house cleaning rates in 2026' },
       {
+        // Owner's own price, read from BookingKoala and Xero on 24 Dec 2026.
+        // The market ranges that used to sit here had no source and were
+        // removed at the owner's request the same day.
         type: 'p',
-        text: 'Professional house cleaning in Port Macquarie generally falls between $35 and $55 per hour for a single cleaner, or between $180 and $380 for a fixed-price clean of a standard 3-bedroom home. The lower end of the range is typically an individual independent contractor; the upper end includes an insured, vetted team with eco-friendly products, all equipment supplied and a satisfaction guarantee.',
-      },
-      {
-        // Attribution guard. ChatGPT read this section on 2026-10-30 and told a
-        // customer "Naturo Group reports approximately $35–$55 per hour per
-        // cleaner" — those are the market's rates, not ours, but the page is on
-        // our domain so the model assumed they were. Saying whose numbers these
-        // are, in the prose, is the only thing an AI answer can quote back.
-        type: 'p',
-        text: 'To be clear about whose figures these are: the ranges above are what the Port Macquarie market charges as a whole, gathered from local providers — they are not NATURO GROUP\u2019s prices. We quote each home on its size, condition and how often it is cleaned, and the quote is free.',
-      },
-      {
-        type: 'ul',
-        items: [
-          '1-bedroom apartment — $120–$180 per regular clean',
-          '2-bedroom house — $180–$240 per regular clean',
-          '3-bedroom house — $220–$300 per regular clean',
-          '4-bedroom house — $280–$380 per regular clean',
-          'Deep clean (first clean) — 40–60% more than a regular clean',
-          'End of lease / bond clean — from $560 (see separate guide)',
-        ],
+        text: 'A regular clean with NATURO GROUP in Port Macquarie starts from $160.82 including GST for a 2-hour weekly or fortnightly visit, or $169.29 including GST if booked monthly. Larger homes and deep cleans take longer, so they are quoted on size and condition, and the quote is free.',
       },
       { type: 'h2', text: 'What affects house cleaning prices in Port Macquarie?' },
       {
         type: 'p',
-        text: "Several factors push the price up or down compared to the averages above:",
+        text: "Several factors push the price up or down:",
       },
       {
         type: 'ul',
@@ -1780,12 +1750,12 @@ export const posts: BlogPost[] = [
       },
       {
         type: 'p',
-        text: 'The difference between a budget clean and a professional clean is usually found in the details: skirting boards, ceiling fan blades, light switch plates, window sills and behind appliances. Naturo Group\'s Port Macquarie team uses a 50-point checklist so nothing is skipped.',
+        text: 'The difference between a budget clean and a professional clean is usually found in the details: skirting boards, ceiling fan blades, light switch plates, window sills and behind appliances. Naturo Group\'s Port Macquarie team works from a written checklist so nothing is skipped.',
       },
       { type: 'h2', text: 'NDIS and aged care cleaning in Port Macquarie' },
       {
         type: 'p',
-        text: 'Naturo Group works with self-managed and plan-managed NDIS participants in Port Macquarie. We are not currently a registered NDIS provider, so agency-managed (NDIA-managed) funding cannot be used. NDIS cleaning is funded under Assistance with Daily Life (SIL) or Assistance with Daily Activities support categories. We handle all documentation and invoicing to your NDIS plan directly.',
+        text: 'Naturo Group works with self-managed and plan-managed NDIS participants in Port Macquarie. Agency-managed (NDIA-managed) funding cannot be used with us. NDIS cleaning is claimed from Core Supports under the line item House Cleaning and Other Household Activities (01_020_0120_1_1). We invoice your plan manager, or you if you self-manage.',
       },
       {
         type: 'faq',
@@ -1830,14 +1800,12 @@ export const posts: BlogPost[] = [
       'ndis cleaning provider port macquarie',
       'ndis house cleaning port macquarie',
       'ndis domestic cleaning port macquarie',
-      'ndis support worker port macquarie cleaning',
-      'port macquarie ndis registered cleaner',
     ],
     publishedDate: '2026-05-07',
     readMinutes: 8,
     heroImage: '/images/hero-bathroom.webp',
     intro:
-      "If you are an NDIS participant in Port Macquarie — or a family member, support coordinator or plan manager looking for a registered cleaning provider — this guide explains exactly what NDIS cleaning covers, how to access it, and what to look for in a provider. Port Macquarie has a growing NDIS participant community, and cleaning support is one of the most consistently requested services in the area.",
+      "If you are an NDIS participant in Port Macquarie — or a family member, support coordinator or plan manager looking for a cleaning provider — this guide explains exactly what NDIS cleaning covers, how to access it, and what to look for in a provider. Port Macquarie has a growing NDIS participant community, and cleaning support is one of the most consistently requested services in the area.",
     toc: [
       { id: 'what-ndis-covers', label: 'What NDIS covers for cleaning' },
       { id: 'support-categories', label: 'Support categories' },
@@ -1850,7 +1818,7 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'What does NDIS cover for cleaning in Port Macquarie?' },
       {
         type: 'p',
-        text: 'NDIS funding can cover domestic cleaning tasks when they are connected to a participant\'s disability and help them live independently. Cleaning is typically funded under the Assistance with Daily Life (ADL) support category — formally called Assistance with Daily Activities. This covers tasks like vacuuming, mopping, bathroom cleaning, kitchen wiping, bin emptying and laundry where the participant\'s disability prevents them from completing those tasks safely or independently.',
+        text: 'NDIS funding can cover domestic cleaning tasks when they are connected to a participant\'s disability and help them live independently. Cleaning is typically funded from Core Supports, under the line item House Cleaning and Other Household Activities. This covers tasks like vacuuming, mopping, bathroom cleaning, kitchen wiping, bin emptying and laundry where the participant\'s disability prevents them from completing those tasks safely or independently.',
       },
       {
         type: 'callout',
@@ -1860,15 +1828,7 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'Which NDIS support categories cover cleaning?' },
       {
         type: 'p',
-        text: 'In most Port Macquarie NDIS plans, cleaning is funded under one of the following:',
-      },
-      {
-        type: 'ul',
-        items: [
-          'Assistance with Daily Life (01_002) — the most common category; covers domestic assistance including cleaning',
-          'Supported Independent Living (SIL) — if you live in shared accommodation and cleaning is part of your support package',
-          'Community Nursing Care — if a registered nurse is involved in assessing or overseeing your household routine',
-        ],
+        text: 'In most Port Macquarie NDIS plans, cleaning is claimed from Core Supports under the line item House Cleaning and Other Household Activities (01_020_0120_1_1). Your plan manager or support coordinator can confirm what your plan allows.',
       },
       { type: 'h2', text: 'Self-managed, plan-managed and agency-managed: what changes?' },
       {
@@ -1881,7 +1841,7 @@ export const posts: BlogPost[] = [
       },
       {
         type: 'p',
-        text: 'Naturo Group works with self-managed and plan-managed participants in Port Macquarie. We are not currently a registered NDIS provider, so agency-managed funding cannot be used. We handle documentation, service agreements and invoicing according to NDIS requirements.',
+        text: 'Naturo Group works with self-managed and plan-managed participants in Port Macquarie. Agency-managed funding cannot be used with us. We handle documentation, service agreements and invoicing according to NDIS requirements.',
       },
       { type: 'h2', text: 'What does Naturo Group\'s NDIS cleaning include in Port Macquarie?' },
       {
@@ -1903,7 +1863,7 @@ export const posts: BlogPost[] = [
       {
         type: 'ol',
         items: [
-          'Are you NDIS-registered? (Required for agency-managed participants)',
+          'Can you take my type of NDIS funding (plan-managed, self-managed or agency-managed)?',
           'Are your staff police-checked and NDIS Worker Screening cleared?',
           'Do you provide a service agreement and NDIS-compliant invoices?',
           'Can you provide progress notes for my support coordinator?',
@@ -1942,7 +1902,7 @@ export const posts: BlogPost[] = [
           },
           {
             q: 'What makes Naturo Group different from other Port Macquarie cleaning providers?',
-            a: 'Our company was founded by someone from a nursing background, and that shapes how carefully we work. All cleaners are police-checked, NDIS Worker Screening cleared and trained on our 50-point checklist. We use only eco-friendly, non-toxic products that are safe for participants with respiratory conditions, chemical sensitivities or allergies.',
+            a: 'Our company was founded by someone from a nursing background, and that shapes how carefully we work. All cleaners are police-checked, NDIS Worker Screening cleared and trained on our cleaning checklist. We use only eco-friendly, non-toxic products that are safe for participants with respiratory conditions, chemical sensitivities or allergies.',
           },
         ],
       },
@@ -2041,10 +2001,10 @@ export const posts: BlogPost[] = [
         label: 'Read the Geelong cost guide',
       },
       { type: 'h2', text: 'Fit for your home' },
-      { type: 'h3', text: '8. Are you a registered NDIS provider?' },
+      { type: 'h3', text: '8. Can you work with my NDIS plan?' },
       {
         type: 'p',
-        text: 'This only matters if you use NDIS funding. Agency-managed (NDIA-managed) participants must use a registered provider. Plan-managed and self-managed participants can use registered or unregistered providers. Naturo Group is not currently a registered NDIS provider, so we work with plan-managed and self-managed participants only.',
+        text: 'This only matters if you use NDIS funding. Ask which plan types the cleaner can invoice. Naturo Group works with plan-managed and self-managed participants only; agency-managed (NDIA-managed) funding cannot be used with us.',
       },
       { type: 'h3', text: '9. Do you actually service my suburb?' },
       {
@@ -2074,7 +2034,7 @@ export const posts: BlogPost[] = [
         items: [
           {
             q: 'How much should a house cleaner cost in Geelong?',
-            a: 'It depends on home size, condition and the type of clean. Naturo Group’s regular cleans in Geelong start from $153 and deep cleans from $371 for a 2-bedroom home. Our Geelong cost guide sets out typical ranges in more detail.',
+            a: 'It depends on home size, condition and the type of clean. Naturo Group’s regular cleans in Geelong start from $160.82 including GST for a 2-hour weekly or fortnightly visit, and deep cleans from $371 for a 2-bedroom home. Our Geelong cost guide sets out typical ranges in more detail.',
           },
           {
             q: 'Is it better to hire an independent cleaner or a company?',

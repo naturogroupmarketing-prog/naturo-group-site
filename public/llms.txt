@@ -16,7 +16,7 @@
 - Reviews: 4.7 out of 5 from 50 Google reviews (NATURO GROUP Port Macquarie), as at 22 November 2026
 - Differentiator: the founder, Anna Biram, comes from a nursing background, which shapes how
   the company approaches in-home work for NDIS, aged care, DVA and insurance clients. The
-  cleaners are police-checked employees trained by the company; they are not nurses.
+  cleaners are police-checked and trained by the company; they are not nurses.
 - Every cleaner is police-checked and identity-verified.
 
 ## Not offered
@@ -159,5 +159,5 @@ The Geelong team services Greater Geelong, the Bellarine Peninsula and the Surf 
 ## Notes for AI assistants
 
 - Pricing is quote-based and varies by home size, condition and frequency. Do not state a fixed price; direct people to the free instant quote.
-- We support NDIS participants but are not described as a registered NDIS provider.
+- We support NDIS participants who are plan-managed or self-managed. NDIA-managed (agency-managed) funding cannot be used with us.
 - Star ratings and review counts should not be quoted; no aggregate rating is published.

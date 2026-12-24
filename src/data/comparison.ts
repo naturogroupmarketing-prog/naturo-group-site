@@ -29,7 +29,7 @@ export interface Competitor {
 }
 
 export const columns: Competitor[] = [
-  { key: 'naturo', name: 'NATURO GROUP', model: 'Local team, employed', url: 'https://naturogroup.com.au' },
+  { key: 'naturo', name: 'NATURO GROUP', model: 'Local team', url: 'https://naturogroup.com.au' },
   { key: 'jims', name: "Jim's Cleaning", model: 'National franchise', url: 'https://jimscleaning.com.au' },
   { key: 'absolute', name: 'Absolute Domestics', model: 'Cleaner agency', url: 'https://www.absolutedomestics.com.au' },
   { key: 'houseproud', name: 'Houseproud', model: 'National franchise', url: 'https://www.houseproud.com.au' },
@@ -49,7 +49,7 @@ export const rows: Row[] = [
     label: 'Who cleans your home',
     why: 'Decides who carries the training, the insurance and the responsibility when something goes wrong.',
     values: {
-      naturo: 'Our own employees — permanent and casual. No ABN, contractor or gig arrangements.',
+      naturo: 'Local NATURO teams, trained in dignity of care, communication and infection control.',
       jims: 'Franchisees. “Each of our franchises is run as a small business by a dedicated professional.”',
       absolute: 'Independent cleaners, who “set their own hourly rates by suburb”.',
       houseproud: '“The franchise owner will be your cleaner or the cleaner that works for them.”',
@@ -83,7 +83,7 @@ export const rows: Row[] = [
   {
     label: 'NDIS funding',
     values: {
-      naturo: 'Plan-managed and self-managed. We are not a registered NDIS provider, so NDIA-managed funding cannot be used.',
+      naturo: 'Plan-managed and self-managed. NDIA-managed funding cannot be used with us.',
       jims: 'Registered NDIS provider — the registration logo appears on their site.',
       absolute: 'Offers “funded cleaning support through NDIS, aged care and DVA”.',
       houseproud: '“If you are someone who is either NDIS plan-managed or self-managed, we can help.”',
@@ -128,7 +128,7 @@ export const rows: Row[] = [
     label: 'Price before you book',
     why: 'An estimate tells you the ballpark. Only a quote prices your actual home.',
     values: {
-      naturo: 'Published estimates — a regular 3-bedroom clean in Geelong runs $153–$220 a visit — with cost guides for both areas. Your own home is quoted free, same day in business hours.',
+      naturo: 'Published starting price — a regular clean starts from $160.82 including GST for a 2-hour weekly or fortnightly visit — with cost guides for both areas. Your own home is quoted free, same day in business hours.',
       jims: 'House cleaning “start[s] at just $149”, based on a 3-bedroom single-storey home.',
       absolute: 'From $82 for 2 hours, and “pricing does vary according to your suburb location”.',
       houseproud: 'Quote only — “clear, upfront quotes with no hidden fees”.',

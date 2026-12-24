@@ -23,8 +23,8 @@ export const benefits = [
     body: 'Paid as an employee, with superannuation and a vehicle allowance built into the rate. Casual staff receive the casual loading on top.',
   },
   {
-    title: 'Employee roles — no ABN, no gig work',
-    body: 'Permanent part-time, full-time or casual: you choose, and either way you are our employee. We do not do ABN, contractor or gig arrangements.',
+    title: 'Permanent or casual: you choose',
+    body: 'Permanent part-time, full-time or casual: you choose, and either way you are our employee.',
   },
   {
     title: 'No nights. No weekends.',
@@ -127,8 +127,8 @@ const sharedFaqs = (city: string, region: string) => [
     a: '$36.21 per hour including superannuation and vehicle allowance, with a range up to $45.00. You are paid as an employee — permanent or casual — with your training and your travel between jobs paid too. Casual staff receive the casual loading.',
   },
   {
-    q: 'Is this an employee role or a contractor role?',
-    a: 'Employee, always. We hire both permanent part-time and casual cleaners, and either way superannuation is paid, training is paid and travel between jobs is paid. We do not do ABN, contractor or gig arrangements.',
+    q: 'Is this a permanent or casual role?',
+    a: 'Either. These are employee roles, and we hire both permanent part-time and casual cleaners. Either way superannuation is paid, training is paid and travel between jobs is paid.',
   },
   {
     q: 'Do I need a car?',
@@ -172,7 +172,7 @@ export const careerCities: CareerCity[] = [
       { name: 'Settlement Point', slug: 'house-cleaning-settlement-point' },
     ],
     intro: [
-      'NATURO GROUP is hiring domestic cleaners in Port Macquarie — permanent and casual employee roles, $36.21 per hour including superannuation and vehicle allowance. Not ABN or contractor work. Your daily work is residential house cleaning, NDIS disability support cleaning and DVA client services, with deep and spring cleans and optional bond cleans on top.',
+      'NATURO GROUP is hiring domestic cleaners in Port Macquarie — permanent and casual employee roles, $36.21 per hour including superannuation and vehicle allowance. Your daily work is residential house cleaning, NDIS disability support cleaning and DVA client services, with deep and spring cleans and optional bond cleans on top.',
       'No nights and no weekends: shifts run Monday to Friday between 8am and 4pm, with school-hours shifts available. We roster locally across the Hastings, so you need to live within about 25 minutes of the town centre and have a reliable car to drive between client homes.',
       'We hire in small intakes so every new cleaner gets paid induction, hands-on training and regular support from a local Team Leader. There is a real path up — Cleaner to Team Leader to Management — and we supply every piece of equipment, uniform and product you need.',
     ],
@@ -201,7 +201,7 @@ export const careerCities: CareerCity[] = [
       { name: 'Grovedale', slug: 'house-cleaning-grovedale' },
     ],
     intro: [
-      'NATURO GROUP is hiring domestic cleaners in Geelong — permanent and casual employee roles, $36.21 per hour including superannuation and vehicle allowance. Not ABN or contractor work. Your daily work is residential house cleaning and NDIS disability support cleaning, with deep and spring cleans and optional bond cleans on top.',
+      'NATURO GROUP is hiring domestic cleaners in Geelong — permanent and casual employee roles, $36.21 per hour including superannuation and vehicle allowance. Your daily work is residential house cleaning and NDIS disability support cleaning, with deep and spring cleans and optional bond cleans on top.',
       'No nights and no weekends: shifts run Monday to Friday between 8am and 4pm, with school-hours shifts available. We roster locally across Greater Geelong, the Bellarine and the Surf Coast, so you need to live within about 25 minutes of the town centre and have a reliable car to drive between client homes.',
       'We hire in small intakes so every new cleaner gets paid induction, hands-on training and regular support from a local Team Leader. There is a real path up — Cleaner to Team Leader to Management — and we supply every piece of equipment, uniform and product you need.',
     ],
@@ -219,7 +219,7 @@ export const areasLine = careerCities.map((c) => `${c.city} ${c.state}`).join(' 
 const areasSentence = careerCities.map((c) => c.city).join(' and ');
 
 export const nationalIntro: string[] = [
-  `NATURO GROUP is hiring domestic cleaners in ${areasSentence} — permanent and casual employee roles, ${payLine}. Not ABN or contractor work. Your daily work is residential house cleaning, NDIS disability support cleaning and DVA client services, with deep and spring cleans and optional bond cleans on top.`,
+  `NATURO GROUP is hiring domestic cleaners in ${areasSentence} — permanent and casual employee roles, ${payLine}. Your daily work is residential house cleaning, NDIS disability support cleaning and DVA client services, with deep and spring cleans and optional bond cleans on top.`,
   'No nights and no weekends: shifts run Monday to Friday between 8am and 4pm, with school-hours shifts available. We roster locally, so you need to live within about 25 minutes of the town centre you are applying for and have a reliable car to drive between client homes.',
   'We hire in small intakes so every new cleaner gets paid induction, hands-on training and regular support from a local Team Leader. There is a real path up — Cleaner to Team Leader to Management — and we supply every piece of equipment, uniform and product you need.',
   `Open the listing for ${areasSentence} to see the suburbs it covers, or apply here and tell us where you are.`,

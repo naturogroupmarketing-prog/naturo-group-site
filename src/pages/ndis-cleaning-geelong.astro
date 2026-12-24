@@ -16,7 +16,7 @@ const pageUrl = `${site.url}/ndis-cleaning-geelong`;
 
 const introBody = [
   'NATURO GROUP supports NDIS participants across Greater Geelong and the Bellarine Peninsula with everyday cleaning so home stays comfortable, safe and easy to live in. We work with plan-managed and self-managed participants every week, with a trained team that aims for consistency — because familiar faces matter.',
-  'We handle invoicing and reporting direct to your plan manager or support coordinator so you don\'t have the paperwork. Note: we are not currently a registered NDIS provider, so agency-managed (NDIA-managed) funding cannot be used.',
+  'We handle invoicing and reporting direct to your plan manager or support coordinator so you don\'t have the paperwork. Note: agency-managed (NDIA-managed) funding cannot be used with us.',
   'Our plant-based, fragrance-conscious products are chosen specifically for participants with sensory sensitivities, respiratory conditions, allergies or compromised immune systems. We never use harsh chemical cleaners in our participants\' homes.',
 ];
 
@@ -63,7 +63,7 @@ const geelongFaqs = [
   },
   {
     q: 'How do I fund NDIS cleaning in Geelong through my plan?',
-    a: 'NDIS cleaning falls under Core Supports — Assistance with Daily Life (line item 01). If you are self-managed, you pay us directly and we provide a receipt for your records. If you are plan-managed, we invoice your plan manager directly. Note: we are not a registered NDIS provider, so agency-managed (NDIA-managed) funding cannot currently be used.',
+    a: 'NDIS cleaning is claimed from Core Supports, under the line item House Cleaning and Other Household Activities (01_020_0120_1_1). If you are self-managed, you pay us directly and we provide a receipt for your records. If you are plan-managed, we invoice your plan manager directly. Note: agency-managed (NDIA-managed) funding cannot currently be used with us.',
   },
   {
     q: 'What areas of Geelong do you cover for NDIS cleaning?',
@@ -195,7 +195,7 @@ const schema = [
           How NDIS funding works for cleaning
         </h2>
         <p style="font-family: 'Poppins', sans-serif; font-size: clamp(16px, 1.3vw, 18px); font-weight: 300; line-height: 1.65; color: rgb(71, 85, 105); margin: 0;">
-          NDIS cleaning is funded under <strong>Core Supports — Assistance with Daily Life</strong>. Here's how each plan type works.
+          NDIS cleaning is funded from <strong>Core Supports</strong>, under the line item House Cleaning and Other Household Activities. Here's how each plan type works.
         </p>
       </div>
       <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
@@ -210,7 +210,7 @@ const schema = [
           },
           {
             type: 'Agency-managed',
-            desc: 'We are not currently a registered NDIS provider, so NDIA-managed funding cannot be used. Plan-managed and self-managed participants are very welcome.',
+            desc: 'NDIA-managed funding cannot be used with us. Plan-managed and self-managed participants are very welcome.',
           },
         ].map((f) => (
           <div style="background: #ffffff; border: 1px solid rgba(15,23,42,0.08); border-radius: 14px; padding: 28px 26px; box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 4px 16px rgba(15,23,42,0.05);">

@@ -192,7 +192,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much does house cleaning cost in Port Macquarie?',
-        a: 'The cost of house cleaning in Port Macquarie depends on the size and condition of your home and how often you want it cleaned. We also handle end-of-lease bond cleans. Pricing depends on the size of your home and the type of clean — Get a free quote with no obligation.',
+        a: 'A regular clean in Port Macquarie starts from $160.82 including GST. That is a 2-hour weekly or fortnightly visit, which is our most common booking; the same 2-hour clean booked monthly is $169.29 including GST. Larger homes, deep cleans and end-of-lease bond cleans take longer and cost more, so we quote each home on its size and condition. The quote is free and there is no obligation.',
       },
       {
         q: 'Do you clean holiday rentals and Airbnb properties?',
@@ -3709,13 +3709,13 @@ export const suburbs: Suburb[] = [
     },
     seo: {
       title: 'House Cleaning Geelong | 1300 876 472',
-      description: 'House cleaning in Geelong from NATURO GROUP. Eco-friendly, police-checked cleaners and non-toxic products. Regular cleans from $153 a visit. Call 1300 876 472.',
+      description: 'House cleaning in Geelong from NATURO GROUP. Eco-friendly, police-checked cleaners and non-toxic products. Regular cleans from $160.82 inc GST. Call 1300 876 472.',
     },
     nearbySuburbs: ['Newtown', 'Geelong West', 'East Geelong', 'South Geelong', 'North Geelong', 'Rippleside', 'Herne Hill', 'Manifold Heights', 'Hamlyn Heights', 'Bell Park', 'Bell Post Hill', 'Norlane', 'North Shore', 'Corio', 'Lovely Banks', 'Lara', 'Fyansford', 'Ceres', 'Batesford', 'Belmont', 'Highton', 'Wandana Heights', 'Marshall', 'Grovedale', 'Waurn Ponds', 'Armstrong Creek', 'Charlemont', 'Mount Duneed', 'Newcomb', 'Whittington', 'St Albans Park', 'Thomson', 'Moolap', 'Breakwater', 'Leopold', 'Curlewis', 'Drysdale', 'Clifton Springs', 'Portarlington', 'St Leonards', 'Indented Head', 'Marcus Hill', 'Wallington', 'Ocean Grove', 'Barwon Heads', 'Point Lonsdale', 'Queenscliff', 'Connewarre', 'Torquay', 'Jan Juc', 'Bannockburn'],
     localFaqs: [
       {
         q: 'How much does house cleaning cost in Geelong?',
-        a: 'As an indicative guide for Geelong in 2026: a regular flat-rate clean of a 3-bedroom house is $153\u2013$220 per visit, a <a href="/deep-cleaning-geelong/">deep clean</a> is $371\u2013$460 for a 2-bedroom unit, and an <a href="/end-of-lease-cleaning-geelong/">end of lease clean</a> is $478\u2013$560 for a 1-bedroom unit. These are ranges, not a quote \u2014 every home is priced on its size, condition and any extras. See our <a href="/resource/house-cleaning-cost-geelong/">Geelong cleaning price guide</a> for the full breakdown, or get a free quote with no phone call required.',
+        a: 'As an indicative guide for Geelong in 2026: a regular clean starts from $160.82 including GST for a 2-hour weekly or fortnightly visit ($169.29 if booked monthly, $241.24 for a 3-hour visit), a <a href="/deep-cleaning-geelong/">deep clean</a> is $371\u2013$460 for a 2-bedroom unit, and an <a href="/end-of-lease-cleaning-geelong/">end of lease clean</a> is $478\u2013$560 for a 1-bedroom unit. These are ranges, not a quote \u2014 every home is priced on its size, condition and any extras. See our <a href="/resource/house-cleaning-cost-geelong/">Geelong cleaning price guide</a> for the full breakdown, or get a free quote with no phone call required.',
       },
       {
         q: 'Which Geelong suburbs do you service?',
@@ -10404,7 +10404,7 @@ export const suburbs: Suburb[] = [
     },
     founderBody: [
       "NATURO GROUP was founded by Anna Biram, who worked as a nurse, and that background shapes how we work in other people's homes.",
-      "Werribee is our newest area. We work with NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people with a Home Care Package.",
+      "Werribee is our newest area. We work with NDIS participants who are plan-managed or self-managed, DVA Gold and White card holders, and people with a Home Care Package.",
       "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
     ],
     finalCta: {
@@ -10493,7 +10493,7 @@ export const suburbs: Suburb[] = [
     },
     founderBody: [
       "NATURO GROUP was founded by Anna Biram, who worked as a nurse, and the people we clean for come first in how we work.",
-      "We support NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people with a Home Care Package.",
+      "We support NDIS participants who are plan-managed or self-managed, DVA Gold and White card holders, and people with a Home Care Package.",
       "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
     ],
     finalCta: {
@@ -10575,7 +10575,7 @@ export const suburbs: Suburb[] = [
     },
     founderBody: [
       "NATURO GROUP was founded by Anna Biram, who worked as a nurse, and care for the people in each home shapes the way we clean it.",
-      "In Hoppers Crossing we also work with NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people on a Home Care Package.",
+      "In Hoppers Crossing we also work with NDIS participants who are plan-managed or self-managed, DVA Gold and White card holders, and people on a Home Care Package.",
       "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
     ],
     finalCta: {
@@ -10660,7 +10660,7 @@ export const suburbs: Suburb[] = [
     },
     founderBody: [
       "NATURO GROUP was founded by Anna Biram, who worked as a nurse, and we bring that same care into every home we clean.",
-      "We support NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people on a Home Care Package.",
+      "We support NDIS participants who are plan-managed or self-managed, DVA Gold and White card holders, and people on a Home Care Package.",
       "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
     ],
     finalCta: {
@@ -10742,7 +10742,7 @@ export const suburbs: Suburb[] = [
     },
     founderBody: [
       "NATURO GROUP was founded by Anna Biram, who worked as a nurse, and the way we treat people in their own homes comes from that.",
-      "We support NDIS participants who are plan-managed or self-managed (we are not a registered NDIS provider), DVA Gold and White card holders, and people on a Home Care Package.",
+      "We support NDIS participants who are plan-managed or self-managed, DVA Gold and White card holders, and people on a Home Care Package.",
       "Every clean comes with our satisfaction guarantee: if something is not right, tell us and we will make it right.",
     ],
     finalCta: {

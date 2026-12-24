@@ -140,7 +140,7 @@ const sharedFaqs = (city: string, region: string) => [
   },
   {
     q: 'What checks do I need?',
-    a: 'A National Police Check, because the role includes NDIS and DVA client work. We help cover the cost and walk you through applying.',
+    a: 'A National Police Check, because the role includes NDIS and DVA client work. We walk you through applying.',
   },
   {
     q: `Where in ${city} do you need to live?`,

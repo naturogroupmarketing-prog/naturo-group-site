@@ -128,6 +128,7 @@ export const suburbs: Suburb[] = [
   // ────────────────────────────────────────────────────────────────────────
   {
     slug: 'house-cleaners-port-macquarie',
+    contentUpdated: '2026-12-24',
     name: 'Port Macquarie',
     state: 'New South Wales',
     stateCode: 'NSW',
@@ -137,7 +138,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning', 'Port Macquarie'],
-    contentUpdated: '2026-12-24',
       // The one line an ad-clicker reads under the H1. The PMQ ads promise this
       // rating, so it must be on the page — and it must be the verified figure.
       tagline: `Rated ${verifiedRatings.portMacquarie!.ratingValue}/5 from ${verifiedRatings.portMacquarie!.reviewCount} Google reviews, as at ${ratingsVerifiedOn}`,
@@ -1797,6 +1797,7 @@ export const suburbs: Suburb[] = [
 
   {
     slug: 'cleaners-byron-bay',
+    contentUpdated: '2026-12-24',
     name: 'Byron Bay',
     state: 'New South Wales',
     stateCode: 'NSW',
@@ -1806,7 +1807,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-byron-bay.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Byron Bay'],
-    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Northern Rivers',
     },
     intro: {
@@ -3663,6 +3663,7 @@ export const suburbs: Suburb[] = [
 
   {
     slug: 'house-cleaning-geelong',
+    contentUpdated: '2026-12-24',
     name: 'Geelong',
     state: 'Victoria',
     stateCode: 'VIC',
@@ -3672,7 +3673,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning', 'Geelong'],
-    contentUpdated: '2026-12-24',
       tagline: 'Trusted, trained and thorough across Geelong, the Bellarine and the Surf Coast',
     },
     intro: {
@@ -3770,6 +3770,7 @@ export const suburbs: Suburb[] = [
 
   {
     slug: 'house-cleaning-torquay',
+    contentUpdated: '2026-12-24',
     name: 'Torquay',
     state: 'Victoria',
     stateCode: 'VIC',
@@ -3779,7 +3780,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Torquay'],
-    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Surf Coast',
     },
     intro: {
@@ -3845,6 +3845,7 @@ export const suburbs: Suburb[] = [
 
   {
     slug: 'house-cleaning-ocean-grove',
+    contentUpdated: '2026-12-24',
     name: 'Ocean Grove',
     state: 'Victoria',
     stateCode: 'VIC',
@@ -3854,7 +3855,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Ocean Grove'],
-    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
@@ -3920,6 +3920,7 @@ export const suburbs: Suburb[] = [
 
   {
     slug: 'house-cleaning-barwon-heads',
+    contentUpdated: '2026-12-24',
     name: 'Barwon Heads',
     state: 'Victoria',
     stateCode: 'VIC',
@@ -3929,7 +3930,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Barwon Heads'],
-    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
@@ -3991,6 +3991,7 @@ export const suburbs: Suburb[] = [
 
   {
     slug: 'house-cleaning-drysdale',
+    contentUpdated: '2026-12-24',
     name: 'Drysdale',
     state: 'Victoria',
     stateCode: 'VIC',
@@ -4000,7 +4001,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Drysdale'],
-    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
@@ -4062,6 +4062,7 @@ export const suburbs: Suburb[] = [
 
   {
     slug: 'house-cleaning-leopold',
+    contentUpdated: '2026-12-24',
     name: 'Leopold',
     state: 'Victoria',
     stateCode: 'VIC',
@@ -4071,7 +4072,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Leopold'],
-    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across Leopold & the Bellarine',
     },
     intro: {
@@ -4133,6 +4133,7 @@ export const suburbs: Suburb[] = [
 
   {
     slug: 'house-cleaning-jan-juc',
+    contentUpdated: '2026-12-24',
     name: 'Jan Juc',
     state: 'Victoria',
     stateCode: 'VIC',
@@ -4142,7 +4143,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Jan Juc'],
-    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Surf Coast',
     },
     intro: {

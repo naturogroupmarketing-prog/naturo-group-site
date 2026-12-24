@@ -88,9 +88,10 @@ import { chooseYourClean } from '../data/site';
   /* Left-aligned to the cards it introduces, as Apple does, rather than
      centred over them. */
   .pricing-head {
-    /* Three 313px cards and two 20px gaps, so the heading starts on the first
-       card's edge. */
-    max-width: 979px;
+    /* The same content width as .container-site (whose 1.25rem side padding
+       this section already has), so the heading and cards line up with the
+       sections above and below. */
+    max-width: calc(var(--container-max) - 2.5rem);
     /* Apple's gap under this heading. It also clears the MOST POPULAR badge,
        which stands 16px above its card. */
     margin: 0 auto 40px;
@@ -103,19 +104,19 @@ import { chooseYourClean } from '../data/site';
   }
   .pricing-grid {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
     align-items: stretch;
     gap: 20px;
-    max-width: 979px;
+    max-width: calc(var(--container-max) - 2.5rem);
     margin: 0 auto;
   }
   .pricing-card {
     position: relative;
     cursor: pointer;
-    /* Apple's product tile: 313 x 500. */
-    width: 313px;
-    max-width: 100%;
+    /* Three equal cards across the content width, at the height of Apple's
+       product tile. */
+    flex: 1 1 0;
+    min-width: 0;
     min-height: 500px;
     background-color: #ffffff;
     /* Apple's product tile: 28px radius, no border at all, and a shadow that
@@ -123,8 +124,8 @@ import { chooseYourClean } from '../data/site';
        as lit from above left instead of floating in even glow. */
     border: none;
     border-radius: 28px;
-    /* 18px at the foot centres the price line on the arrow button. */
-    padding: 28px 28px 18px;
+    /* 20px at the foot centres the price on the arrow button. */
+    padding: 0 28px 20px;
     display: flex;
     flex-direction: column;
     box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
@@ -180,8 +181,9 @@ import { chooseYourClean } from '../data/site';
     background-color: #cfe8fc;
     clip-path: polygon(0 0, 100% 0, 100% 100%);
   }
-  /* Laid out like Apple's product tile: the picture has the middle of the card
-     to itself, with the name and price at the bottom left. */
+  /* Laid out like Apple's white product tile (apple.com/store, 25 Dec 2026):
+     picture centred 184px down, name and text at the bottom left, price level
+     with the arrow. */
   .pricing-card-body {
     flex: 1;
     display: flex;
@@ -192,8 +194,8 @@ import { chooseYourClean } from '../data/site';
     display: flex;
     align-items: center;
     justify-content: center;
-    /* Drops the icon to where Apple centres its product shot, 184px down. */
-    padding-top: 20px;
+    /* Centres the icon 184px down. */
+    padding-bottom: 1px;
     color: #3a5dff;
   }
   .pricing-card-icon svg {
@@ -202,9 +204,7 @@ import { chooseYourClean } from '../data/site';
   }
   /* Drawn for 48px. Thinned so the lines stay fine at twice the size. */
   .pricing-card-icon svg [stroke-width] { stroke-width: 1.4; }
-  /* Card text measured off the "Love it. Lease it. Upgrade it." tile on
-     apple.com/mac, 24 Dec 2026: 28px semibold heading, 12px gap, 17px body.
-     Same typeface as the section headings in global.css. */
+  /* Apple's tile text: 17px name, 14px everything else. */
   .pricing-card-name,
   .pricing-card-desc,
   .pricing-price {
@@ -212,34 +212,29 @@ import { chooseYourClean } from '../data/site';
     color: rgba(0, 0, 0, 0.88);
   }
   .pricing-card-name {
-    font-size: 28px;
-    font-weight: 600;
-    line-height: 1.143;
-    letter-spacing: 0.007em;
-    margin: 0 0 12px;
-  }
-  /* Keeps "Specialist Cleaning" on one line on a 360px phone. */
-  @media (max-width: 400px) {
-    .pricing-card-name { font-size: 24px; }
-  }
-  /* Room for three lines so the names and prices stay level across the row
-     whichever card runs longest. */
-  .pricing-card-desc {
     font-size: 17px;
-    font-weight: 400;
-    line-height: 1.2354;
+    font-weight: 600;
+    line-height: 21px;
     letter-spacing: -0.022em;
-    margin: 0 0 16px;
-    min-height: 3.7062em;
+    margin: 0 0 4px;
+  }
+  /* Room for two lines so the names stay level across the row. */
+  .pricing-card-desc {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: -0.016em;
+    margin: 0 0 14px;
+    min-height: 36px;
   }
   .pricing-price {
-    font-size: 17px;
+    font-size: 14px;
     font-weight: 600;
-    line-height: 1.2354;
-    letter-spacing: -0.022em;
+    line-height: 18px;
+    letter-spacing: -0.016em;
     margin: 0;
     /* Level with the arrow on every card, one line or two, and clear of it. */
-    min-height: 41px;
+    min-height: 36px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -247,7 +242,6 @@ import { chooseYourClean } from '../data/site';
   }
   .pricing-price-note {
     display: block;
-    margin-top: 2px;
     font-size: 14px;
     font-weight: 400;
     letter-spacing: -0.016em;
@@ -299,8 +293,8 @@ import { chooseYourClean } from '../data/site';
     color: rgb(148, 163, 184);
   }
 
-  /* Below ~1020px the three 313px panels no longer fit on one row. Instead
-     of wrapping (one panel dropping below), keep them on a single line and
+  /* Below ~1020px three panels across get too narrow for their text. Keep
+     them at Apple's 313px on a single line and
      let the row overflow with horizontal scroll — through tablet down to
      phone (where the card narrows to a one-at-a-time peek). */
   @media (max-width: 1019px) {
@@ -309,7 +303,6 @@ import { chooseYourClean } from '../data/site';
        in step with the smaller heading. */
     .pricing-head { padding: 0 20px; margin-bottom: 12px; }
     .pricing-grid {
-      flex-wrap: nowrap;
       justify-content: flex-start;
       overflow-x: auto;
       scroll-snap-type: x mandatory;
@@ -325,7 +318,7 @@ import { chooseYourClean } from '../data/site';
     }
     .pricing-grid::-webkit-scrollbar { display: none; }
     .pricing-card {
-      flex-shrink: 0;
+      flex: none;
       /* Same tile, but always leaving the next one peeking in. */
       width: min(313px, calc(100vw - 52px));
       max-width: none;

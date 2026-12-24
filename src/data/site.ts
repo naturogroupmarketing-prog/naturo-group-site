@@ -2,6 +2,18 @@ import { isNotYetServed } from './service-areas';
 // Single source of truth for site copy & assets.
 // Copy is mirrored from the live naturogroup.com.au extraction (extracted/home-full.json).
 
+// Starting prices, all including GST. Set by the owner on 24 Dec 2026:
+// regular = 2-hour weekly or fortnightly visit (BookingKoala + Xero),
+// deep clean and end-of-lease = owner's stated starting prices.
+// The same in every area we service. Change them here only.
+export const startingPrices = {
+  regular: '$160.82',
+  deep: '$375',
+  endOfLease: '$530',
+};
+export const startingPriceLine =
+  `Our starting prices are the same in every area we service: a regular clean from ${startingPrices.regular} including GST for a 2-hour weekly or fortnightly visit, a deep clean from ${startingPrices.deep} including GST and an end-of-lease clean from ${startingPrices.endOfLease} including GST.`;
+
 export const site = {
   name: 'Naturo Group',
   legalName: 'NATURO GROUP PTY LTD ATF Hanelg Trust',

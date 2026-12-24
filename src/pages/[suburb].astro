@@ -11,7 +11,7 @@ import BookCTA from '../components/BookCTA.astro';
 import SixtySecondsAway from '../components/SixtySecondsAway.astro';
 import Testimonials from '../components/Testimonials.astro';
 import AppPromo from '../components/AppPromo.astro';
-import { site, ctaPrimary, ctaPhone, testimonials, ratingKeyForRegion } from '../data/site';
+import { site, ctaPrimary, ctaPhone, testimonials, ratingKeyForRegion, startingPriceLine } from '../data/site';
 import { suburbs, type Suburb } from '../data/suburbs';
 import LocalServiceLinks from '../components/LocalServiceLinks.astro';
 import { isNotYetServed, SERVED_AREAS } from '../data/service-areas';
@@ -80,7 +80,31 @@ const fallbackLocalFaqs = [
   },
 ];
 
-const localFaqs = notYet ? notYetFaqs : suburb.localFaqs && suburb.localFaqs.length ? suburb.localFaqs : fallbackLocalFaqs;
+// Every served suburb page states the same starting prices (owner, 24 Dec
+// 2026). The first question about cost gets the price line in front of its
+// own answer; a page with no cost question gets a standard one added.
+// Answers that already quote a dollar figure are left as written.
+const isPriceQuestion = (q: string) =>
+  /\b(cost|costs|price|priced|pricing|how much)\b/i.test(q) &&
+  !/split the cost|extra to travel|how much notice/i.test(q);
+const withStartingPrices = (faqs: Array<{ q: string; a: string }>) => {
+  let done = false;
+  const out = faqs.map((f) => {
+    if (done || !isPriceQuestion(f.q)) return f;
+    done = true;
+    return f.a.includes('$') ? f : { ...f, a: `${startingPriceLine} ${f.a}` };
+  });
+  if (!done) {
+    out.push({
+      q: `How much does cleaning cost in ${suburb.name}?`,
+      a: `${startingPriceLine} The final price depends on the size and condition of your home and how often you book, so every home is quoted, and the quote is free.`,
+    });
+  }
+  return out;
+};
+const localFaqs = notYet
+  ? notYetFaqs
+  : withStartingPrices(suburb.localFaqs && suburb.localFaqs.length ? suburb.localFaqs : fallbackLocalFaqs);
 
 // ─────────────────────────────────────────────────────────────────────────
 // Per-suburb testimonials.

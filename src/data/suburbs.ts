@@ -368,7 +368,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What will a clean in Lake Cathie cost?',
-        a: 'There is no set rate, because cost depends on the size and condition of the property and how often you book. Get a free quote — the form takes about 60 seconds online without speaking to anyone. Lake Cathie bookings usually start within two to five business days, with a satisfaction guarantee and no lock-in contract.',
+        a: 'The final price varies, because cost depends on the size and condition of the property and how often you book. Get a free quote — the form takes about 60 seconds online without speaking to anyone. Lake Cathie bookings usually start within two to five business days, with a satisfaction guarantee and no lock-in contract.',
       },
     ],
   },
@@ -605,7 +605,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does cleaning in North Haven cost?',
-        a: 'It depends on the size and condition of the home and how frequently you book, so there is no single rate. You can get a free quote — the form takes about 60 seconds online with no phone call required. Every North Haven clean is covered by our satisfaction guarantee, with no lock-in contract.',
+        a: 'It depends on the size and condition of the home and how frequently you book. You can get a free quote — the form takes about 60 seconds online with no phone call required. Every North Haven clean is covered by our satisfaction guarantee, with no lock-in contract.',
       },
     ],
   },
@@ -921,7 +921,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much does a Sancrox clean cost?',
-        a: 'There is no fixed rate, since price depends on the size of the home, its condition and how often you book. A free quote takes about 60 seconds online with no phone call required. Every Sancrox clean carries our satisfaction guarantee and there is no lock-in contract.',
+        a: 'The final price varies, since price depends on the size of the home, its condition and how often you book. A free quote takes about 60 seconds online with no phone call required. Every Sancrox clean carries our satisfaction guarantee and there is no lock-in contract.',
       },
     ],
   },
@@ -1079,7 +1079,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does cleaning cost in Comboyne?',
-        a: 'There is no set rate. Price depends on the size and condition of the property and how often you book, which matters on larger plateau homes. A free quote takes about 60 seconds online with no phone call, and every Comboyne clean is covered by our satisfaction guarantee.',
+        a: 'Price depends on the size and condition of the property and how often you book, which matters on larger plateau homes. A free quote takes about 60 seconds online with no phone call, and every Comboyne clean is covered by our satisfaction guarantee.',
       },
     ],
   },
@@ -1545,7 +1545,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean in Lakewood cost?',
-        a: 'It depends on how big the home is, what condition it is in and whether you want us regularly or as a one-off, so there is no flat rate. You can get a free quote — the form takes about 60 seconds online without speaking to anyone, then book if it suits. A first Lakewood booking is typically two to five business days out.',
+        a: 'It depends on how big the home is, what condition it is in and whether you want us regularly or as a one-off. You can get a free quote — the form takes about 60 seconds online without speaking to anyone, then book if it suits. A first Lakewood booking is typically two to five business days out.',
       },
       {
         q: 'Do you clean the semi-rural blocks around Lakewood as well as the estates?',
@@ -2489,7 +2489,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What will a clean cost, and how soon can you start?',
-        a: 'Price depends on the size of the home, its condition and how often you would like us, so we give you a free quote online rather than a made-up figure. It takes about 60 seconds and no phone call is needed. Most first Wollongong bookings happen within two to five business days, with no lock-in contracts.',
+        a: 'Price depends on the size of the home, its condition and how often you would like us, so we give you a free quote online. It takes about 60 seconds and no phone call is needed. Most first Wollongong bookings happen within two to five business days, with no lock-in contracts.',
       },
     ],
   },
@@ -3183,7 +3183,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much does a house clean in Cairns cost?',
-        a: 'Pricing depends on the size of your home, its current condition and how often you would like us. A high-rise Cairns apartment and a large home in the foothills are very different jobs, so we do not publish a flat rate. You can get a free quote — the form takes about 60 seconds online, with no phone call required.',
+        a: 'Pricing depends on the size of your home, its current condition and how often you would like us. A high-rise Cairns apartment and a large home in the foothills are very different jobs. You can get a free quote — the form takes about 60 seconds online, with no phone call required.',
       },
     ],
   },
@@ -4278,7 +4278,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does cleaning a Newtown home cost?',
-        a: 'There is no set rate, because a Newtown home can be anything from a compact Edwardian to a large restored Victorian with multiple living areas. Pricing depends on size, condition and how often you book. You can get a free quote — the form takes about 60 seconds online, with no phone call and no obligation to proceed.',
+        a: 'The final price varies, because a Newtown home can be anything from a compact Edwardian to a large restored Victorian with multiple living areas. Pricing depends on size, condition and how often you book. You can get a free quote — the form takes about 60 seconds online, with no phone call and no obligation to proceed.',
       },
     ],
   },
@@ -4515,7 +4515,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What will it cost for my Geelong West home?',
-        a: 'We do not publish rates, because a two-bedroom Geelong West cottage and a renovated Federation home with an extension are quite different jobs. Price reflects size, condition and frequency. Get a free quote — the form takes about 60 seconds online, with no phone call, and decide in your own time whether to go ahead.',
+        a: 'The final price varies, because a two-bedroom Geelong West cottage and a renovated Federation home with an extension are quite different jobs. Price reflects size, condition and frequency. Get a free quote — the form takes about 60 seconds online, with no phone call, and decide in your own time whether to go ahead.',
       },
     ],
   },
@@ -4965,7 +4965,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much does a regular clean cost in Hamlyn Heights?',
-        a: 'There is no set rate, because a three-bedroom Hamlyn Heights brick veneer and a larger extended family home are different jobs. Price depends on the size of your home, its current condition and how often you book, with regular fortnightly or weekly cleans working out lower per visit. The online quote is free and instant, and no phone call is required.',
+        a: 'The final price varies, because a three-bedroom Hamlyn Heights brick veneer and a larger extended family home are different jobs. Price depends on the size of your home, its current condition and how often you book, with regular fortnightly or weekly cleans working out lower per visit. The online quote is free and instant, and no phone call is required.',
       },
       {
         q: 'Do you clean brick veneers, units and townhouses alike?',
@@ -5676,7 +5676,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean cost in Grovedale?',
-        a: 'Pricing depends on the size of your Grovedale home, its current condition and how often you would like us. Rather than a flat rate that suits nobody, you can get a free quote — the form takes about 60 seconds online — no phone call required. There are no lock-in contracts, and a first booking is typically available within two to five business days.',
+        a: 'Pricing depends on the size of your Grovedale home, its current condition and how often you would like us. You can get a free quote — the form takes about 60 seconds online — no phone call required. There are no lock-in contracts, and a first booking is typically available within two to five business days.',
       },
     ],
   },
@@ -5834,7 +5834,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does cleaning cost for a Mount Duneed home?',
-        a: 'There is no set rate, because a four-bedroom estate home, an acreage property and a post-build handover clean are three very different jobs. Pricing reflects the size of your Mount Duneed home, its condition and how often you want us. Get a free quote — the form takes about 60 seconds online, with no phone call and no lock-in contract.',
+        a: 'The final price varies, because a four-bedroom estate home, an acreage property and a post-build handover clean are three very different jobs. Pricing reflects the size of your Mount Duneed home, its condition and how often you want us. Get a free quote — the form takes about 60 seconds online, with no phone call and no lock-in contract.',
       },
     ],
   },
@@ -5992,7 +5992,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What will a Dandenong clean cost me?',
-        a: 'It depends on how big your Dandenong home is, what condition it is in and whether you want us weekly, fortnightly or as a one-off deep clean. We do not publish a flat rate because it would be wrong for most homes. Get a free quote — the form takes about 60 seconds online, with no phone call and no obligation.',
+        a: 'It depends on how big your Dandenong home is, what condition it is in and whether you want us weekly, fortnightly or as a one-off deep clean. Get a free quote — the form takes about 60 seconds online, with no phone call and no obligation.',
       },
     ],
   },
@@ -6526,7 +6526,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a Thomson clean cost?',
-        a: 'There is no fixed price, because it depends on how big your home is, what condition it is in and how often you book. Rather than guess, use the free instant online quote. It takes about 60 seconds, asks a few questions about your Thomson home and gives you the figure on the spot, with no phone call and no obligation.',
+        a: 'The final price depends on how big your home is, what condition it is in and how often you book. Rather than guess, use the free instant online quote. It takes about 60 seconds, asks a few questions about your Thomson home and gives you the figure on the spot, with no phone call and no obligation.',
       },
       {
         q: 'Can you do an end-of-lease clean in Thomson at short notice?',
@@ -6604,7 +6604,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What will a clean in Moolap cost me?',
-        a: 'It depends on the size of your home, the condition it is in and how often you book, so there is no single number we can quote for Moolap. The free instant online quote is the fastest way to find out. It takes about 60 seconds, needs no phone call and gives you a figure you can think about with no obligation.',
+        a: 'It depends on the size of your home, the condition it is in and how often you book. The free instant online quote is the fastest way to find out. It takes about 60 seconds, needs no phone call and gives you a figure you can think about with no obligation.',
       },
       {
         q: 'Can you handle deep cleans and end-of-lease cleans in Moolap?',
@@ -6682,7 +6682,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much does a Breakwater clean cost?',
-        a: 'It comes down to the size of your home, the condition it is in and how often you book, so we do not publish a set figure. The free instant online quote takes about 60 seconds, asks a few questions about your Breakwater home and gives you the number straight away, with no phone call and no obligation to proceed.',
+        a: 'It comes down to the size of your home, the condition it is in and how often you book. The free instant online quote takes about 60 seconds, asks a few questions about your Breakwater home and gives you the number straight away, with no phone call and no obligation to proceed.',
       },
       {
         q: 'Do you do end-of-lease cleans in Breakwater?',
@@ -7214,7 +7214,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean in Marshall cost?',
-        a: 'It depends on the size of your home, the condition it is in and how often you book, so we do not publish a flat figure. The free instant online quote gives you a price for your specific Marshall home in about a minute, with no phone call and no obligation. There are no lock-in contracts if you decide to book.',
+        a: 'It depends on the size of your home, the condition it is in and how often you book. The free instant online quote gives you a price for your specific Marshall home in about a minute, with no phone call and no obligation. There are no lock-in contracts if you decide to book.',
       },
       {
         q: 'Do you do end-of-lease cleans for Marshall rentals?',
@@ -7296,7 +7296,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean in Charlemont cost?',
-        a: 'It depends on the size of the home, its condition and how often you book, so there is no flat rate. A brand new four bedroom Charlemont house needing a post-construction detail is a different job to an ongoing fortnightly clean. The free online quote gives you a figure in about a minute with no phone call and no obligation.',
+        a: 'It depends on the size of the home, its condition and how often you book. A brand new four bedroom Charlemont house needing a post-construction detail is a different job to an ongoing fortnightly clean. The free online quote gives you a figure in about a minute with no phone call and no obligation.',
       },
       {
         q: 'Can you clean before settlement or on moving day in Charlemont?',
@@ -7605,7 +7605,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean in Portarlington cost?',
-        a: 'It depends on the size of your Portarlington home, its current condition and how often you book, so a single number would not be honest. The free quote form online gives you the figure in about a minute with no phone call and no obligation. Booking itself takes around 60 seconds, and a first clean is usually 2 to 5 business days away.',
+        a: 'It depends on the size of your Portarlington home, its current condition and how often you book, so each home is quoted. The free quote form online gives you the figure in about a minute with no phone call and no obligation. Booking itself takes around 60 seconds, and a first clean is usually 2 to 5 business days away.',
       },
       {
         q: 'Which other Bellarine towns does the same team cover?',
@@ -7831,7 +7831,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much does cleaning a Point Lonsdale home cost?',
-        a: 'It depends on the size of the home, how it is presenting when we arrive and how often you book, so we do not publish a set figure. The free quote form online covers your Point Lonsdale property in about a minute with no phone call. Booking takes about 60 seconds and first cleans are usually 2 to 5 business days out.',
+        a: 'It depends on the size of the home, how it is presenting when we arrive and how often you book. The free quote form online covers your Point Lonsdale property in about a minute with no phone call. Booking takes about 60 seconds and first cleans are usually 2 to 5 business days out.',
       },
       {
         q: 'Are you insured and police-checked?',
@@ -8073,7 +8073,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Carlton?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Carlton, where single- and double-fronted Victorian terraces sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Carlton, where single- and double-fronted Victorian terraces sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8155,7 +8155,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Carlton North?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Carlton North, where larger double-fronted Victorian and Edwardian family homes sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Carlton North, where larger double-fronted Victorian and Edwardian family homes sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8237,7 +8237,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Fitzroy?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Fitzroy, where converted warehouses and former factories turned into loft apartments sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Fitzroy, where converted warehouses and former factories turned into loft apartments sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8319,7 +8319,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Fitzroy North?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Fitzroy North, where Edwardian and late-Victorian family homes around Edinburgh Gardens sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Fitzroy North, where Edwardian and late-Victorian family homes around Edinburgh Gardens sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8401,7 +8401,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Collingwood?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Collingwood, where former industrial buildings converted to loft apartments and studios sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Collingwood, where former industrial buildings converted to loft apartments and studios sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8483,7 +8483,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Richmond?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Richmond, where Victorian workers cottages on the hill sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Richmond, where Victorian workers cottages on the hill sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8565,7 +8565,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Cremorne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Cremorne, where small single-fronted worker cottages sitting between converted warehouses now largely occupied by technology and design offices sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Cremorne, where small single-fronted worker cottages sitting between converted warehouses now largely occupied by technology and design offices sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8647,7 +8647,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in South Yarra?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in South Yarra, where high-density apartment towers along Toorak Road and Chapel Street sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in South Yarra, where high-density apartment towers along Toorak Road and Chapel Street sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8729,7 +8729,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Prahran?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Prahran, where Victorian cottages and terraces interleaved with 1960s and 1970s walk-up flats sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Prahran, where Victorian cottages and terraces interleaved with 1960s and 1970s walk-up flats sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8811,7 +8811,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Windsor?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Windsor, where small single-fronted Victorian terraces and converted flats at the southern end of Chapel Street sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Windsor, where small single-fronted Victorian terraces and converted flats at the southern end of Chapel Street sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8893,7 +8893,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in St Kilda?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in St Kilda, where Art Deco and interwar apartment blocks sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in St Kilda, where Art Deco and interwar apartment blocks sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8975,7 +8975,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Albert Park?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Albert Park, where Victorian and Edwardian homes on the streets around the lake sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Albert Park, where Victorian and Edwardian homes on the streets around the lake sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9057,7 +9057,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Port Melbourne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Port Melbourne, where Beacon Cove and Bay Street new builds and townhouses beside surviving rows of workers cottages in the older streets sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Port Melbourne, where Beacon Cove and Bay Street new builds and townhouses beside surviving rows of workers cottages in the older streets sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9139,7 +9139,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in South Melbourne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in South Melbourne, where Victorian terraces and converted shopfront residences around the market precinct sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in South Melbourne, where Victorian terraces and converted shopfront residences around the market precinct sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9221,7 +9221,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Southbank?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Southbank, where high-density residential towers through the arts and casino precinct sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Southbank, where high-density residential towers through the arts and casino precinct sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9303,7 +9303,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Docklands?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Docklands, where Melbourne’s newest high-rise stock — waterfront towers of glass-fronted apartments with balconies over the harbour sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Docklands, where Melbourne’s newest high-rise stock — waterfront towers of glass-fronted apartments with balconies over the harbour sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9385,7 +9385,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in North Melbourne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in North Melbourne, where Victorian terraces on the Errol Street grid sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in North Melbourne, where Victorian terraces on the Errol Street grid sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9467,7 +9467,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in West Melbourne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in West Melbourne, where warehouse conversions and recent apartment developments on the industrial edge of the city sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in West Melbourne, where warehouse conversions and recent apartment developments on the industrial edge of the city sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9549,7 +9549,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Parkville?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Parkville, where grand Victorian terraces on the Royal Park edge sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Parkville, where grand Victorian terraces on the Royal Park edge sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9631,7 +9631,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in East Melbourne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in East Melbourne, where heritage terraces and mansions around the Fitzroy Gardens sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in East Melbourne, where heritage terraces and mansions around the Fitzroy Gardens sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9713,7 +9713,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Hawthorn?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Hawthorn, where substantial Edwardian and Federation family homes on the north side sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Hawthorn, where substantial Edwardian and Federation family homes on the north side sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9795,7 +9795,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Brunswick?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Brunswick, where former textile and manufacturing buildings converted to apartments sits alongside quite different stock in the same postcode, so a flat rate would be guesswork. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Brunswick, where former textile and manufacturing buildings converted to apartments sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -10439,7 +10439,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: "How much does a clean in Werribee cost?",
-        a: "There is no set rate: the price depends on the size and condition of the home and how often you book. The quote form takes about a minute, there is no lock-in contract, and you see the price before anything is booked.",
+        a: "The price depends on the size and condition of the home and how often you book. The quote form takes about a minute, there is no lock-in contract, and you see the price before anything is booked.",
       },
     ],
   },

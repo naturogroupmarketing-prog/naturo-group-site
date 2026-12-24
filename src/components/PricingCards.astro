@@ -14,6 +14,8 @@ import { chooseYourClean } from '../data/site';
       <div class={`pricing-card ${card.featured ? 'is-featured' : ''}`}>
         {card.featured && <div class="pricing-badge">MOST POPULAR</div>}
         <div class="pricing-card-body">
+          <h3 class="pricing-card-name">{card.name}</h3>
+          <p class="pricing-card-desc">{card.bullets[0]}</p>
           <div class="pricing-card-icon" aria-hidden="true">
             {i === 0 && (
               <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="-2 -2 48 48" fill="none">
@@ -42,8 +44,6 @@ import { chooseYourClean } from '../data/site';
               </svg>
             )}
           </div>
-          <h3 class="pricing-card-name">{card.name}</h3>
-          <p class="pricing-card-desc">{card.bullets[0]}</p>
           {card.priceFrom > 0 ? (
             <p class="pricing-price">Starting from ${Number.isInteger(card.priceFrom) ? card.priceFrom : card.priceFrom.toFixed(2)} <span class="pricing-price-note">including GST</span></p>
           ) : (
@@ -124,8 +124,10 @@ import { chooseYourClean } from '../data/site';
        as lit from above left instead of floating in even glow. */
     border: none;
     border-radius: 28px;
-    /* 20px at the foot centres the price on the arrow button. */
-    padding: 0 28px 20px;
+    /* Name starts 52px down and 28px in, as on every apple.com/store tile that
+       has its text at the top (measured 25 Dec 2026).
+       18px at the foot centres the price on the arrow button. */
+    padding: 52px 28px 18px;
     display: flex;
     flex-direction: column;
     box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
@@ -181,9 +183,8 @@ import { chooseYourClean } from '../data/site';
     background-color: #cfe8fc;
     clip-path: polygon(0 0, 100% 0, 100% 100%);
   }
-  /* Laid out like Apple's white product tile (apple.com/store, 25 Dec 2026):
-     picture centred 184px down, name and text at the bottom left, price level
-     with the arrow. */
+  /* Name and description at the top, the icon centred in the space below
+     them, and the price at the bottom left, level with the arrow. */
   .pricing-card-body {
     flex: 1;
     display: flex;
@@ -194,8 +195,6 @@ import { chooseYourClean } from '../data/site';
     display: flex;
     align-items: center;
     justify-content: center;
-    /* Centres the icon 184px down. */
-    padding-bottom: 1px;
     color: #3a5dff;
   }
   .pricing-card-icon svg {
@@ -204,7 +203,7 @@ import { chooseYourClean } from '../data/site';
   }
   /* Drawn for 48px. Thinned so the lines stay fine at twice the size. */
   .pricing-card-icon svg [stroke-width] { stroke-width: 1.4; }
-  /* Apple's tile text: 17px name, 14px everything else. */
+  /* Apple's text-at-top tile: 28px semibold name, 12px gap, 17px text. */
   .pricing-card-name,
   .pricing-card-desc,
   .pricing-price {
@@ -212,29 +211,34 @@ import { chooseYourClean } from '../data/site';
     color: rgba(0, 0, 0, 0.88);
   }
   .pricing-card-name {
-    font-size: 17px;
+    font-size: 28px;
     font-weight: 600;
-    line-height: 21px;
-    letter-spacing: -0.022em;
-    margin: 0 0 4px;
+    line-height: 1.143;
+    letter-spacing: 0.007em;
+    margin: 0 0 12px;
   }
-  /* Room for two lines so the names stay level across the row. */
+  /* Keeps "Specialist Cleaning" on one line on a 360px phone. */
+  @media (max-width: 400px) {
+    .pricing-card-name { font-size: 24px; }
+  }
+  /* Room for three lines so the icons stay level across the row whichever
+     card runs longest. */
   .pricing-card-desc {
-    font-size: 14px;
+    font-size: 17px;
     font-weight: 400;
-    line-height: 18px;
-    letter-spacing: -0.016em;
-    margin: 0 0 14px;
-    min-height: 36px;
+    line-height: 1.2354;
+    letter-spacing: -0.022em;
+    margin: 0 0 16px;
+    min-height: 3.7062em;
   }
   .pricing-price {
-    font-size: 14px;
+    font-size: 17px;
     font-weight: 600;
-    line-height: 18px;
-    letter-spacing: -0.016em;
+    line-height: 1.2354;
+    letter-spacing: -0.022em;
     margin: 0;
     /* Level with the arrow on every card, one line or two, and clear of it. */
-    min-height: 36px;
+    min-height: 41px;
     display: flex;
     flex-direction: column;
     justify-content: center;

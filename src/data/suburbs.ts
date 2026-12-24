@@ -137,7 +137,7 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning', 'Port Macquarie'],
-    contentUpdated: '2026-11-25',
+    contentUpdated: '2026-12-24',
       // The one line an ad-clicker reads under the H1. The PMQ ads promise this
       // rating, so it must be on the page — and it must be the verified figure.
       tagline: `Rated ${verifiedRatings.portMacquarie!.ratingValue}/5 from ${verifiedRatings.portMacquarie!.reviewCount} Google reviews, as at ${ratingsVerifiedOn}`,
@@ -265,7 +265,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Wauchope? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, fully insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Port Macquarie', 'Beechwood', 'Bago', 'Pembrooke', 'Sancrox', 'Telegraph Point', 'Rollands Plains', 'King Creek', 'Comboyne', 'Kendall', 'Thrumster'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean older weatherboard cottages in Wauchope?',
@@ -344,7 +344,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Lake Cathie? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Holiday-let turnovers, regular & deep cleans.',
     },
     nearbySuburbs: ['Port Macquarie', 'Bonny Hills', 'Lakewood', 'King Creek', 'Settlement Point', 'North Haven', 'Dunbogan', 'Wauchope'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you handle holiday-let and short-stay turnovers in Lake Cathie?',
@@ -423,7 +423,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Bonny Hills? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & holiday-let turnovers.',
     },
     nearbySuburbs: ['Port Macquarie', 'Lake Cathie', 'North Haven', 'Dunbogan', 'Laurieton', 'Wauchope', 'King Creek', 'Settlement Point'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean older fibro and timber beach cottages in Bonny Hills?',
@@ -502,7 +502,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Laurieton? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Port Macquarie', 'North Haven', 'Dunbogan', 'Bonny Hills', 'Lake Cathie', 'Camden Head', 'Wauchope', 'Kew'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean heritage and older homes around Laurieton\'s foreshore?',
@@ -581,7 +581,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in North Haven? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & holiday-let turnovers.',
     },
     nearbySuburbs: ['Port Macquarie', 'Laurieton', 'Dunbogan', 'Camden Head', 'Bonny Hills', 'Lake Cathie', 'Wauchope'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean fishing cottages and beach houses in North Haven?',
@@ -660,7 +660,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Dunbogan? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Laurieton', 'North Haven', 'Camden Head', 'Bonny Hills', 'Port Macquarie', 'Lake Cathie'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Is Dunbogan too small for you to service regularly?',
@@ -739,7 +739,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Camden Head? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & holiday-let turnovers.',
     },
     nearbySuburbs: ['Dunbogan', 'North Haven', 'Laurieton', 'Bonny Hills', 'Port Macquarie', 'Lake Cathie'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you travel out to Camden Head?',
@@ -818,7 +818,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Telegraph Point? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Suitable for rural and hobby-farm homes.',
     },
     nearbySuburbs: ['Wauchope', 'Port Macquarie', 'Sancrox', 'Beechwood', 'Bago', 'Kendall', 'Comboyne', 'Rollands Plains'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you handle the dust and mud that comes with a rural property?',
@@ -897,7 +897,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Sancrox? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Port Macquarie', 'Wauchope', 'King Creek', 'Lakewood', 'Telegraph Point', 'Beechwood', 'Settlement Point'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean both new estate homes and rural blocks in Sancrox?',
@@ -976,7 +976,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Kendall? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Wauchope', 'Comboyne', 'Port Macquarie', 'Telegraph Point', 'Rollands Plains', 'Beechwood', 'Laurieton'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean federation-era homes and character cottages in Kendall?',
@@ -1055,7 +1055,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Comboyne? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & rural property cleaning.',
     },
     nearbySuburbs: ['Kendall', 'Wauchope', 'Port Macquarie', 'Telegraph Point', 'Beechwood', 'Rollands Plains'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you actually come up onto the Comboyne Plateau?',
@@ -1134,7 +1134,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Beechwood? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & rural property services.',
     },
     nearbySuburbs: ['Wauchope', 'Port Macquarie', 'Sancrox', 'Telegraph Point', 'Bago', 'Pembrooke', 'King Creek'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean horse properties and hobby farms in Beechwood?',
@@ -1213,7 +1213,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Bago? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & rural property services.',
     },
     nearbySuburbs: ['Wauchope', 'Beechwood', 'Pembrooke', 'Telegraph Point', 'Port Macquarie', 'Sancrox', 'Rollands Plains'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Will you travel out to bush-block properties on the edge of the Bago State Forest?',
@@ -1292,7 +1292,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Rollands Plains? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & rural services.',
     },
     nearbySuburbs: ['Wauchope', 'Telegraph Point', 'Bago', 'Beechwood', 'Pembrooke', 'Port Macquarie', 'Kendall'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you deal with muddy boot entries and timber floors on a working property?',
@@ -1371,7 +1371,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Pembrooke? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & rural property services.',
     },
     nearbySuburbs: ['Wauchope', 'Bago', 'Beechwood', 'Rollands Plains', 'Telegraph Point', 'Port Macquarie'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Are your products safe around farm animals and dairy properties?',
@@ -1450,7 +1450,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Kew? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Laurieton', 'North Haven', 'Dunbogan', 'Port Macquarie', 'Camden Head', 'Bonny Hills'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean holiday homes and short-stay properties at Kew?',
@@ -1529,7 +1529,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Lakewood? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & new-home services.',
     },
     nearbySuburbs: ['Port Macquarie', 'Sancrox', 'King Creek', 'Settlement Point', 'Wauchope', 'Lake Cathie', 'Bonny Hills'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Are your products safe for babies, toddlers and pets in a new-estate home?',
@@ -1608,7 +1608,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in King Creek? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Acreage and rural property cleaning specialists.',
     },
     nearbySuburbs: ['Port Macquarie', 'Sancrox', 'Lakewood', 'Wauchope', 'Settlement Point', 'Beechwood', 'Lake Cathie', 'Thrumster'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you charge differently for acreage homes with large floor areas?',
@@ -1687,7 +1687,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Settlement Point? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Waterfront, holiday-let & regular cleans.',
     },
     nearbySuburbs: ['Port Macquarie', 'Lake Cathie', 'King Creek', 'Sancrox', 'Lakewood', 'Lighthouse Beach', 'Bonny Hills'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you understand the extra wear that riverside homes get?',
@@ -1766,7 +1766,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Lighthouse Beach? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured. Regular, deep clean & holiday-let turnovers.',
     },
     nearbySuburbs: ['Port Macquarie', 'Settlement Point', 'Lake Cathie', 'Bonny Hills', 'King Creek', 'Sancrox'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you turn over a holiday let between guests on the same day?',
@@ -1806,7 +1806,7 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-byron-bay.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Byron Bay'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Northern Rivers',
     },
     intro: {
@@ -1920,7 +1920,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning on the Central Coast? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, fully insured. Get a free quote.',
     },
     nearbySuburbs: ['Gosford', 'Terrigal', 'Avoca Beach', 'Erina', 'Wyong', 'Tuggerah', 'The Entrance', 'Long Jetty', 'Woy Woy', 'Ettalong Beach', 'Umina Beach', 'Killarney Vale', 'Bateau Bay', 'Forresters Beach', 'Kincumber', 'Saratoga', 'Davistown', 'Berkeley Vale', 'Lake Munmorah', 'Toukley'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you fit a clean around a Sydney commute?',
@@ -3159,7 +3159,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Cairns? Call NATURO GROUP on 1300 876 472. Eco-friendly, reef-safe products. Police-checked, fully insured.',
     },
     nearbySuburbs: ['Edge Hill', 'Whitfield', 'Manunda', 'Manoora', 'Mooroobool', 'Westcourt', 'Earlville', 'Bungalow', 'Parramatta Park', 'Trinity Beach', 'Palm Cove', 'Clifton Beach', 'Kewarra Beach', 'Smithfield', 'Yorkeys Knob', 'Holloways Beach', 'Machans Beach', 'Redlynch', 'Stratford', 'Freshwater', 'Brinsmead'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do your products cope with the humidity in Cairns homes?',
@@ -3396,7 +3396,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning on the Sunshine Coast? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, fully insured. Get a free quote.',
     },
     nearbySuburbs: ['Caloundra', 'Baringa', 'Kawana Waters', 'Mooloolaba', 'Maroochydore', 'Buderim', 'Nambour', 'Coolum Beach', 'Noosa Heads'],
-    contentUpdated: '2026-11-22',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you service the hinterland as well as the beaches?',
@@ -3672,7 +3672,7 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning', 'Geelong'],
-    contentUpdated: '2026-11-25',
+    contentUpdated: '2026-12-24',
       tagline: 'Trusted, trained and thorough across Geelong, the Bellarine and the Surf Coast',
     },
     intro: {
@@ -3686,7 +3686,7 @@ export const suburbs: Suburb[] = [
     trust: {
       h2: 'Trusted cleaners across Geelong & the Bellarine',
       paragraphs: [
-        'Geelong is home to around 290,000 residents \u2014 anchored by Corio Bay, Deakin University, the waterfront and a fast-growing population spreading across the Bellarine Peninsula and the Surf Coast. We work with families, students, downsizers and short-stay hosts across the region.',
+        'Geelong is anchored by Corio Bay, Deakin University, the waterfront and a fast-growing population spreading across the Bellarine Peninsula and the Surf Coast. We work with families, students, downsizers and short-stay hosts across the region.',
         'Our team also services Newtown, Highton, Belmont, Ocean Grove, Barwon Heads, Torquay and Lara \u2014 with eco-friendly products, police-checked cleaners and a satisfaction guarantee on every clean.',
       ],
       points: [
@@ -3779,7 +3779,7 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Torquay'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Surf Coast',
     },
     intro: {
@@ -3854,7 +3854,7 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Ocean Grove'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
@@ -3929,7 +3929,7 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Barwon Heads'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
@@ -4000,7 +4000,7 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Drysdale'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
@@ -4071,7 +4071,7 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Leopold'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across Leopold & the Bellarine',
     },
     intro: {
@@ -4142,7 +4142,7 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Jan Juc'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
       tagline: 'Trusted, Trained and Thorough — across the Surf Coast',
     },
     intro: {
@@ -4254,7 +4254,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Newtown? Call NATURO GROUP on 1300 876 472. Eco-friendly, heritage-home specialists, police-checked & insured.',
     },
     nearbySuburbs: ['Geelong', 'Manifold Heights', 'Geelong West', 'South Geelong', 'East Geelong', 'Highton', 'Belmont', 'Herne Hill'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Are your cleaners experienced with Victorian and Edwardian homes?',
@@ -4333,7 +4333,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in East Geelong? Call NATURO GROUP on 1300 876 472. Eco-friendly, heritage-aware, police-checked & insured.',
     },
     nearbySuburbs: ['Geelong', 'Newtown', 'South Geelong', 'Belmont', 'Highton', 'Wandana Heights', 'Manifold Heights'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you clean weatherboard cottages without damaging period finishes?',
@@ -4412,7 +4412,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in South Geelong? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured.',
     },
     nearbySuburbs: ['Geelong', 'East Geelong', 'Newtown', 'Manifold Heights', 'Geelong West', 'Belmont', 'Herne Hill'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean apartments and terraces, not just houses?',
@@ -4491,7 +4491,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Geelong West? Call NATURO GROUP on 1300 876 472. Eco-friendly, plant-based products, police-checked & insured.',
     },
     nearbySuburbs: ['Geelong', 'Manifold Heights', 'Herne Hill', 'Newtown', 'South Geelong', 'Hamlyn Heights', 'Bell Park'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'What makes your products a good fit for Geelong West?',
@@ -4570,7 +4570,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Belmont? Call NATURO GROUP on 1300 876 472. Eco-friendly, family-friendly, police-checked & insured.',
     },
     nearbySuburbs: ['Geelong', 'Highton', 'East Geelong', 'Wandana Heights', 'Grovedale', 'Waurn Ponds', 'South Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can cleans be scheduled around school drops and after-school sport?',
@@ -4649,7 +4649,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Highton? Call NATURO GROUP on 1300 876 472. Eco-friendly, premium-home specialists, police-checked & insured.',
     },
     nearbySuburbs: ['Geelong', 'Belmont', 'Wandana Heights', 'East Geelong', 'Waurn Ponds', 'Grovedale', 'Newtown'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Are your products safe on stone benchtops and premium timber?',
@@ -4728,7 +4728,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Wandana Heights? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Highton', 'Belmont', 'East Geelong', 'Waurn Ponds', 'Grovedale', 'Geelong', 'Newtown'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Will your products streak the windows in a bay-view home?',
@@ -4736,7 +4736,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Do you clean larger elevated family homes with multiple levels?',
-        a: 'Yes. Many Wandana Heights homes are elevated, split-level or extended, and we scope each job on the actual layout rather than a generic room count. Stairs, landings, upper-level bathrooms and living areas are all included. Because the size and condition vary so much street to street, the fairest way to see your price is the free instant online quote, which takes about 60 seconds.',
+        a: 'Yes. Many Wandana Heights homes are elevated, split-level or extended, and we scope each job on the actual layout rather than a generic room count. Stairs, landings, upper-level bathrooms and living areas are all included. Because the size and condition vary so much street to street, the fairest way to see your price is the free online quote. The form takes about 60 seconds.',
       },
       {
         q: 'Which suburbs around Wandana Heights do you cover?',
@@ -4807,7 +4807,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Manifold Heights? Call NATURO GROUP on 1300 876 472. Eco-friendly, heritage-home specialists, police-checked & insured.',
     },
     nearbySuburbs: ['Newtown', 'Geelong West', 'Herne Hill', 'South Geelong', 'Geelong', 'Hamlyn Heights', 'Bell Park'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'How do you clean period homes without damaging original features?',
@@ -4882,7 +4882,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Herne Hill? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Geelong West', 'Manifold Heights', 'Hamlyn Heights', 'Bell Park', 'Geelong', 'Newtown', 'Bell Post Hill'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean 1960s brick homes and older family residences?',
@@ -4957,7 +4957,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Hamlyn Heights? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Herne Hill', 'Geelong West', 'Bell Park', 'Bell Post Hill', 'Norlane', 'Geelong', 'Manifold Heights'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you clean during school holidays when the house is busy?',
@@ -4965,7 +4965,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much does a regular clean cost in Hamlyn Heights?',
-        a: 'The final price varies, because a three-bedroom Hamlyn Heights brick veneer and a larger extended family home are different jobs. Price depends on the size of your home, its current condition and how often you book, with regular fortnightly or weekly cleans working out lower per visit. The online quote is free and instant, and no phone call is required.',
+        a: 'The final price varies, because a three-bedroom Hamlyn Heights brick veneer and a larger extended family home are different jobs. Price depends on the size of your home, its current condition and how often you book, with regular fortnightly or weekly cleans working out lower per visit. The online quote form is free, takes about 60 seconds, and no phone call is required.',
       },
       {
         q: 'Do you clean brick veneers, units and townhouses alike?',
@@ -5036,7 +5036,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Bell Park? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Hamlyn Heights', 'Norlane', 'Geelong West', 'Herne Hill', 'Bell Post Hill', 'Corio', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean older fibro and weatherboard homes?',
@@ -5111,11 +5111,11 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Bell Post Hill? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Hamlyn Heights', 'Herne Hill', 'Bell Park', 'North Shore', 'Corio', 'Geelong West', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you handle larger homes on bigger blocks?',
-        a: 'Yes. Bell Post Hill is popular with families wanting more space, and larger floor plans simply need more time rather than a different service. We scope the clean on the actual number of bedrooms, bathrooms and living areas, so nothing gets rushed. Because size and condition vary, the free instant online quote is the quickest way to see what your home costs.',
+        a: 'Yes. Bell Post Hill is popular with families wanting more space, and larger floor plans simply need more time rather than a different service. We scope the clean on the actual number of bedrooms, bathrooms and living areas, so nothing gets rushed. Because size and condition vary, the free online quote is the quickest way to see what your home costs.',
       },
       {
         q: 'Can cleans be scheduled around school and weekend sport?',
@@ -5186,7 +5186,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Norlane? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured.',
     },
     nearbySuburbs: ['Corio', 'North Shore', 'Bell Park', 'Hamlyn Heights', 'Geelong West', 'Bell Post Hill', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean rental properties and homes in Norlane\'s older estates?',
@@ -5265,7 +5265,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in North Shore? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Norlane', 'Corio', 'Bell Park', 'Hamlyn Heights', 'Bell Post Hill', 'Lara', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean window sills and tracks as part of a visit?',
@@ -5340,7 +5340,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Corio? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured.',
     },
     nearbySuburbs: ['Norlane', 'North Shore', 'Bell Park', 'Hamlyn Heights', 'Lara', 'Bell Post Hill', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean brand new estate homes in Corio as well as established houses?',
@@ -5352,7 +5352,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can I book a clean that suits my budget and schedule?',
-        a: 'Yes. Corio households book everything from weekly cleans to fortnightly visits and one-off deep cleans, and you can set the frequency that suits you with no lock-in contract. Cost depends on the size of your home, its condition and how often you book. The online quote is free and instant, and you never have to call to get a price.',
+        a: 'Yes. Corio households book everything from weekly cleans to fortnightly visits and one-off deep cleans, and you can set the frequency that suits you with no lock-in contract. Cost depends on the size of your home, its condition and how often you book. The online quote form is free and takes about 60 seconds, and you never have to call to get a price.',
       },
       {
         q: 'Do you do bond cleans for Corio rentals?',
@@ -5419,7 +5419,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Lara? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured \u2014 for Lara\'s growing community.',
     },
     nearbySuburbs: ['Geelong', 'Corio', 'North Shore', 'Norlane', 'Ocean Grove', 'Werribee', 'Little River'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you clean while we are commuting to Melbourne?',
@@ -5498,7 +5498,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Curlewis? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Drysdale', 'Clifton Springs', 'Portarlington', 'Ocean Grove', 'Barwon Heads', 'Leopold', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean rural residential and lifestyle blocks around Curlewis?',
@@ -5565,7 +5565,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Armstrong Creek?',
-      sub: 'Eco-friendly products, police-checked cleaners and instant online booking — sorted in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and a free online quote form that takes about 60 seconds.',
       trust: 'Trusted by Armstrong Creek families, new-home owners and the Geelong south corridor.',
     },
     seo: {
@@ -5573,7 +5573,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Armstrong Creek? Call NATURO GROUP on 1300 876 472. Eco-friendly & police-checked, for Geelong\'s fastest-growing suburb.',
     },
     nearbySuburbs: ['Grovedale', 'Waurn Ponds', 'Mount Duneed', 'Highton', 'Belmont', 'Ocean Grove', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean in the Warralily and Oakleigh estates?',
@@ -5644,7 +5644,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Grovedale?',
-      sub: 'Eco-friendly products, police-checked cleaners and instant online booking — done in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and a free online quote form that takes about 60 seconds.',
       trust: 'Trusted by Grovedale families, retirees and south Geelong homeowners.',
     },
     seo: {
@@ -5652,7 +5652,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Grovedale? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured.',
     },
     nearbySuburbs: ['Waurn Ponds', 'Highton', 'Belmont', 'Armstrong Creek', 'Mount Duneed', 'Geelong', 'Torquay'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Will I get the same cleaner every fortnight in Grovedale?',
@@ -5723,7 +5723,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Waurn Ponds?',
-      sub: 'Eco-friendly products, police-checked cleaners and instant online booking — sorted in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and a free online quote form that takes about 60 seconds.',
       trust: 'Trusted by Waurn Ponds families, students and south Geelong homeowners.',
     },
     seo: {
@@ -5731,7 +5731,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Waurn Ponds? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked & insured. Regular, deep clean & end-of-lease services.',
     },
     nearbySuburbs: ['Grovedale', 'Highton', 'Armstrong Creek', 'Mount Duneed', 'Belmont', 'Geelong', 'Torquay'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you do end-of-lease cleans for student rentals near the Deakin campus?',
@@ -5802,7 +5802,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Mount Duneed?',
-      sub: 'Eco-friendly products, police-checked cleaners and instant online booking — sorted in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and a free online quote form that takes about 60 seconds.',
       trust: 'Trusted by Mount Duneed families, new-home owners and the southern Geelong corridor.',
     },
     seo: {
@@ -5810,7 +5810,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Mount Duneed? Call NATURO GROUP on 1300 876 472. Eco-friendly & police-checked, for Geelong\'s south near Torquay.',
     },
     nearbySuburbs: ['Armstrong Creek', 'Grovedale', 'Waurn Ponds', 'Highton', 'Torquay', 'Jan Juc', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean brand-new homes before handover in Mount Duneed estates?',
@@ -5889,7 +5889,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Ballarat? Call NATURO GROUP on 1300 876 472. Eco-friendly, heritage-home friendly. Police-checked, fully insured.',
     },
     nearbySuburbs: ['Ballarat Central', 'Ballarat East', 'Ballarat North', 'Lake Wendouree', 'Wendouree', 'Soldiers Hill', 'Black Hill', 'Nerrina', 'Brown Hill', 'Mount Pleasant', 'Mount Clear', 'Mount Helen', 'Sebastopol', 'Delacombe', 'Alfredton', 'Lucas', 'Buninyong', 'Cardigan', 'Smythes Creek', 'Miners Rest', 'Invermay', 'Warrenheip'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you clean heritage and Federation homes without damaging period detail?',
@@ -6284,7 +6284,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Newcomb? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners for regular, deep clean and end-of-lease work.',
     },
     nearbySuburbs: ['Whittington', 'St Albans Park', 'Moolap', 'Thomson', 'East Geelong', 'Leopold', 'Breakwater', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you clean while I am out doing the shopping in Newcomb?',
@@ -6296,7 +6296,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean cost in Newcomb?',
-        a: 'It depends on the size of your home, the condition it is in and how often you book, so a fortnightly clean in a small Newcomb unit and a one-off deep clean in a four-bedroom house are very different jobs. Rather than quote a figure blind, we offer a free instant online quote that gives you the number in about 60 seconds with no phone call needed.',
+        a: 'It depends on the size of your home, the condition it is in and how often you book, so a fortnightly clean in a small Newcomb unit and a one-off deep clean in a four-bedroom house are very different jobs. Rather than quote a figure blind, we offer a free online quote. The form takes about 60 seconds, with no phone call needed.',
       },
       {
         q: 'Do you do end-of-lease cleans for Newcomb rentals?',
@@ -6362,7 +6362,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Whittington? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners for regular, deep and end-of-lease cleans.',
     },
     nearbySuburbs: ['Newcomb', 'St Albans Park', 'Thomson', 'Breakwater', 'Moolap', 'East Geelong', 'Belmont', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Will I get the same cleaner each visit in Whittington?',
@@ -6370,7 +6370,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can I book a smaller clean rather than the whole house?',
-        a: 'Yes, and it is a common request in Whittington. Some households book us for kitchen, bathrooms and floors only, or ask us to skip rooms that are rarely used. It is a normal way to work with us and nobody needs to explain why. The online quote lets you set the scope and shows the figure straight away.',
+        a: 'Yes, and it is a common request in Whittington. Some households book us for kitchen, bathrooms and floors only, or ask us to skip rooms that are rarely used. It is a normal way to work with us and nobody needs to explain why. The online quote form lets you set the scope before we quote.',
       },
       {
         q: 'Do you clean rental properties in Whittington?',
@@ -6436,11 +6436,11 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in St Albans Park? Call NATURO GROUP on 1300 876 472.',
     },
     nearbySuburbs: ['Newcomb', 'Whittington', 'Moolap', 'Leopold', 'Thomson', 'Breakwater', 'Belmont', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you charge more for a larger family home in St Albans Park?',
-        a: 'Cost depends on the size of the home, its condition and how often you book, so a larger St Albans Park house with several bathrooms takes longer than a compact one. There is no separate suburb loading. The free instant online quote asks a few questions about your home and returns the figure in about 60 seconds, with no phone call needed.',
+        a: 'Cost depends on the size of the home, its condition and how often you book, so a larger St Albans Park house with several bathrooms takes longer than a compact one. There is no separate suburb loading. The free online quote form asks a few questions about your home and takes about 60 seconds, with no phone call needed.',
       },
       {
         q: 'Can you clean while the kids are home during school holidays?',
@@ -6514,7 +6514,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Thomson? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners for regular, deep clean and end-of-lease work.',
     },
     nearbySuburbs: ['Breakwater', 'Whittington', 'Newcomb', 'East Geelong', 'South Geelong', 'Belmont', 'St Albans Park', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Does living near industrial land in Thomson change how you clean?',
@@ -6526,7 +6526,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a Thomson clean cost?',
-        a: 'The final price depends on how big your home is, what condition it is in and how often you book. Rather than guess, use the free instant online quote. It takes about 60 seconds, asks a few questions about your Thomson home and gives you the figure on the spot, with no phone call and no obligation.',
+        a: 'The final price depends on how big your home is, what condition it is in and how often you book. Rather than guess, use the free online quote. The form takes about 60 seconds and asks a few questions about your Thomson home, with no phone call and no obligation.',
       },
       {
         q: 'Can you do an end-of-lease clean in Thomson at short notice?',
@@ -6588,7 +6588,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Moolap? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners for regular, deep clean and end-of-lease work.',
     },
     nearbySuburbs: ['Newcomb', 'St Albans Park', 'Whittington', 'Leopold', 'Thomson', 'Curlewis', 'East Geelong', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Does being near the bay in Moolap affect the cleaning?',
@@ -6604,7 +6604,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What will a clean in Moolap cost me?',
-        a: 'It depends on the size of your home, the condition it is in and how often you book. The free instant online quote is the fastest way to find out. It takes about 60 seconds, needs no phone call and gives you a figure you can think about with no obligation.',
+        a: 'It depends on the size of your home, the condition it is in and how often you book. The free online quote is the fastest way to find out. The form takes about 60 seconds, needs no phone call and carries no obligation.',
       },
       {
         q: 'Can you handle deep cleans and end-of-lease cleans in Moolap?',
@@ -6666,7 +6666,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Breakwater? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners for regular, deep and end-of-lease work.',
     },
     nearbySuburbs: ['Thomson', 'Whittington', 'Belmont', 'South Geelong', 'East Geelong', 'Newcomb', 'St Albans Park', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you book cleans around shift work in Breakwater?',
@@ -6682,7 +6682,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much does a Breakwater clean cost?',
-        a: 'It comes down to the size of your home, the condition it is in and how often you book. The free instant online quote takes about 60 seconds, asks a few questions about your Breakwater home and gives you the number straight away, with no phone call and no obligation to proceed.',
+        a: 'It comes down to the size of your home, the condition it is in and how often you book. The free online quote form takes about 60 seconds and asks a few questions about your Breakwater home, with no phone call and no obligation to proceed.',
       },
       {
         q: 'Do you do end-of-lease cleans in Breakwater?',
@@ -6745,7 +6745,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in North Geelong? Call NATURO GROUP on 1300 876 472.',
     },
     nearbySuburbs: ['Rippleside', 'Herne Hill', 'Bell Park', 'Geelong West', 'North Shore', 'Norlane', 'Geelong', 'Hamlyn Heights'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Does living near industrial land change how you clean a North Geelong home?',
@@ -6753,7 +6753,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can you clean a unit or townhouse rather than a whole house?',
-        a: 'Yes. A good share of North Geelong is units, villas and townhouses, and they are very common bookings for us. Smaller homes usually need less time, so a regular clean can be a straightforward way to keep on top of things. The free online quote takes your home size into account and gives you a figure without a phone call.',
+        a: 'Yes. A good share of North Geelong is units, villas and townhouses, and they are very common bookings for us. Smaller homes usually need less time, so a regular clean can be a straightforward way to keep on top of things. The free online quote takes your home size into account, with no phone call needed.',
       },
       {
         q: 'Do you do end-of-lease cleans for North Geelong rentals?',
@@ -6819,7 +6819,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Rippleside? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners, careful with period homes.',
     },
     nearbySuburbs: ['North Geelong', 'Geelong West', 'Herne Hill', 'Manifold Heights', 'Bell Park', 'North Shore', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Are your cleaners experienced with older character homes in Rippleside?',
@@ -6835,7 +6835,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can you clean an apartment or townhouse with a bay outlook?',
-        a: 'Yes. Rippleside has a mix of apartments and townhouses alongside its older homes, and they are common bookings. Smaller floorplans generally need less time, and a fortnightly visit is often enough to keep things in order. What it costs depends on size, condition and frequency, and the free online quote gives you a figure with no phone call.',
+        a: 'Yes. Rippleside has a mix of apartments and townhouses alongside its older homes, and they are common bookings. Smaller floorplans generally need less time, and a fortnightly visit is often enough to keep things in order. What it costs depends on size, condition and frequency, and the free online quote needs no phone call.',
       },
       {
         q: 'Do you clean before a property goes on the market?',
@@ -6897,7 +6897,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Fyansford? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners for new homes and heritage cottages alike.',
     },
     nearbySuburbs: ['Herne Hill', 'Hamlyn Heights', 'Manifold Heights', 'Newtown', 'Highton', 'Ceres', 'Batesford', 'Geelong West'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you clean both the newer homes and the older cottages in Fyansford?',
@@ -6971,7 +6971,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Ceres? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners for acreage and lifestyle properties.',
     },
     nearbySuburbs: ['Fyansford', 'Batesford', 'Highton', 'Wandana Heights', 'Newtown', 'Waurn Ponds', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you travel out to acreage properties in Ceres?',
@@ -6995,7 +6995,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How is the cost worked out for a large rural home?',
-        a: 'It comes down to the size of the home, its current condition and how often you would like us. Ceres homes are often larger than their suburban equivalents, so the free instant online quote is the quickest way to see a realistic figure. It takes about 60 seconds and there is no phone call required.',
+        a: 'It comes down to the size of the home, its current condition and how often you would like us. Ceres homes are often larger than their suburban equivalents, so the free online quote is the quickest way to see a realistic figure. It takes about 60 seconds and there is no phone call required.',
       },
     ],
   },
@@ -7049,7 +7049,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Batesford? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners for township and semi-rural homes.',
     },
     nearbySuburbs: ['Fyansford', 'Ceres', 'Lovely Banks', 'Bell Post Hill', 'Hamlyn Heights', 'Highton', 'Geelong', 'Bannockburn'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you actually service a township as small as Batesford?',
@@ -7123,7 +7123,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Lovely Banks? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners for new estate and acreage homes.',
     },
     nearbySuburbs: ['Bell Post Hill', 'Corio', 'Norlane', 'Lara', 'Batesford', 'Hamlyn Heights', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean both the new estate homes and the older acreage in Lovely Banks?',
@@ -7147,7 +7147,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What determines the cost of a clean out here?',
-        a: 'The size of the home, its current condition and how often you book. Lovely Banks homes are often larger than the Geelong average, so a quick guess over the phone would not be much use to you. The free instant online quote takes about 60 seconds, needs no phone call, and there are no lock-in contracts once you start.',
+        a: 'The size of the home, its current condition and how often you book. Lovely Banks homes are often larger than the Geelong average, so a quick guess over the phone would not be much use to you. The free online quote form takes about 60 seconds, needs no phone call, and there are no lock-in contracts once you start.',
       },
     ],
   },
@@ -7202,7 +7202,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Marshall? Call NATURO GROUP on 1300 876 472.',
     },
     nearbySuburbs: ['Belmont', 'Grovedale', 'Charlemont', 'Armstrong Creek', 'Waurn Ponds', 'Highton', 'Leopold', 'South Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you clean while I am at work and catching the train from Marshall?',
@@ -7214,7 +7214,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean in Marshall cost?',
-        a: 'It depends on the size of your home, the condition it is in and how often you book. The free instant online quote gives you a price for your specific Marshall home in about a minute, with no phone call and no obligation. There are no lock-in contracts if you decide to book.',
+        a: 'It depends on the size of your home, the condition it is in and how often you book. The free online quote form takes about a minute and we price your specific Marshall home from it, with no phone call and no obligation. There are no lock-in contracts if you decide to book.',
       },
       {
         q: 'Do you do end-of-lease cleans for Marshall rentals?',
@@ -7280,7 +7280,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Charlemont? Call NATURO GROUP on 1300 876 472. Eco-friendly, new-build first cleans, regular and deep cleans by police-checked cleaners.',
     },
     nearbySuburbs: ['Armstrong Creek', 'Mount Duneed', 'Marshall', 'Grovedale', 'Waurn Ponds', 'Belmont', 'Connewarre', 'Torquay'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you do a first clean after builder handover on a new Charlemont home?',
@@ -7296,7 +7296,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean in Charlemont cost?',
-        a: 'It depends on the size of the home, its condition and how often you book. A brand new four bedroom Charlemont house needing a post-construction detail is a different job to an ongoing fortnightly clean. The free online quote gives you a figure in about a minute with no phone call and no obligation.',
+        a: 'It depends on the size of the home, its condition and how often you book. A brand new four bedroom Charlemont house needing a post-construction detail is a different job to an ongoing fortnightly clean. The free online quote form takes about a minute, with no phone call and no obligation.',
       },
       {
         q: 'Can you clean before settlement or on moving day in Charlemont?',
@@ -7354,7 +7354,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Wallington? Call NATURO GROUP on 1300 876 472. Eco-friendly, acreage and lifestyle homes cleaned by police-checked, insured cleaners.',
     },
     nearbySuburbs: ['Ocean Grove', 'Drysdale', 'Curlewis', 'Barwon Heads', 'Leopold', 'Connewarre', 'Clifton Springs', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Are your products safe for a Wallington property on tank water and a septic system?',
@@ -7366,7 +7366,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Do you charge extra to travel out to a rural Wallington address?',
-        a: 'Wallington is within our regular Bellarine service area, so it is booked the same way as any other suburb. What the clean costs depends on the size and condition of the home and how often you book, not on how far down the road you are. The free online quote gives you a figure in about a minute.',
+        a: 'Wallington is within our regular Bellarine service area, so it is booked the same way as any other suburb. What the clean costs depends on the size and condition of the home and how often you book, not on how far down the road you are. The free online quote form takes about a minute.',
       },
       {
         q: 'Our house is much bigger than a standard suburban home. Can you still quote it online?',
@@ -7432,7 +7432,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Connewarre? Call NATURO GROUP on 1300 876 472.',
     },
     nearbySuburbs: ['Barwon Heads', 'Ocean Grove', 'Wallington', 'Armstrong Creek', 'Mount Duneed', 'Marshall', 'Leopold', 'Torquay'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'We back onto paddocks and wetland. Can you keep dust and mud under control?',
@@ -7448,7 +7448,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean in Connewarre cost?',
-        a: 'It depends on the size of your home, the condition it is in and how often you book, so we do not advertise a set price. The free instant online quote covers Connewarre properties and gives you a figure in about a minute, with no phone call needed. There are no lock-in contracts if you decide to go ahead.',
+        a: 'It depends on the size of your home, the condition it is in and how often you book, so we do not advertise a set price. The free online quote form covers Connewarre properties and takes about a minute, with no phone call needed. There are no lock-in contracts if you decide to go ahead.',
       },
       {
         q: 'Can you clean between guests or before family come to stay?',
@@ -7506,7 +7506,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Clifton Springs? Call NATURO GROUP on 1300 876 472.',
     },
     nearbySuburbs: ['Drysdale', 'Curlewis', 'Portarlington', 'Leopold', 'Wallington', 'Ocean Grove', 'St Leonards', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can a Home Care Package pay for cleaning in Clifton Springs?',
@@ -7585,7 +7585,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Portarlington? Call NATURO GROUP on 1300 876 472.',
     },
     nearbySuburbs: ['Indented Head', 'St Leonards', 'Drysdale', 'Curlewis', 'Leopold', 'Ocean Grove', 'Marcus Hill', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Can you clean a Portarlington holiday house between guests?',
@@ -7605,7 +7605,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean in Portarlington cost?',
-        a: 'It depends on the size of your Portarlington home, its current condition and how often you book, so each home is quoted. The free quote form online gives you the figure in about a minute with no phone call and no obligation. Booking itself takes around 60 seconds, and a first clean is usually 2 to 5 business days away.',
+        a: 'It depends on the size of your Portarlington home, its current condition and how often you book, so each home is quoted. The free quote form online takes about a minute, with no phone call and no obligation. Booking itself takes around 60 seconds, and a first clean is usually 2 to 5 business days away.',
       },
       {
         q: 'Which other Bellarine towns does the same team cover?',
@@ -7663,7 +7663,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in St Leonards? Call NATURO GROUP on 1300 876 472.',
     },
     nearbySuburbs: ['Indented Head', 'Portarlington', 'Drysdale', 'Marcus Hill', 'Queenscliff', 'Curlewis', 'Ocean Grove', 'Leopold'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Our shack has been shut up all winter. Can you open it up for summer?',
@@ -7683,7 +7683,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a St Leonards clean cost?',
-        a: 'There is no fixed figure, because it depends on the size of the house, the condition it is in when we arrive and how often you book. A shack opened after winter takes longer than a home cleaned fortnightly. The free online quote gives you a price for your St Leonards property in about a minute, with no phone call needed.',
+        a: 'There is no fixed figure, because it depends on the size of the house, the condition it is in when we arrive and how often you book. A shack opened after winter takes longer than a home cleaned fortnightly. The free online quote form for your St Leonards property takes about a minute, with no phone call needed.',
       },
     ],
   },
@@ -7737,7 +7737,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Indented Head? Call NATURO GROUP on 1300 876 472.',
     },
     nearbySuburbs: ['St Leonards', 'Portarlington', 'Drysdale', 'Curlewis', 'Marcus Hill', 'Leopold', 'Ocean Grove', 'Queenscliff'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Will the products leave a smell in a house that stays closed up?',
@@ -7811,7 +7811,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Point Lonsdale? Call NATURO GROUP on 1300 876 472.',
     },
     nearbySuburbs: ['Queenscliff', 'Ocean Grove', 'Barwon Heads', 'Marcus Hill', 'Drysdale', 'St Leonards', 'Indented Head', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Sand and salt get into everything here. Can you deal with that?',
@@ -7889,7 +7889,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Queenscliff? Call NATURO GROUP on 1300 876 472. Eco-friendly, police-checked, insured cleaners, gentle on heritage finishes.',
     },
     nearbySuburbs: ['Point Lonsdale', 'Marcus Hill', 'St Leonards', 'Ocean Grove', 'Barwon Heads', 'Drysdale', 'Indented Head', 'Geelong'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Our home is a period property. Will your products damage original finishes?',
@@ -7913,7 +7913,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How do I get a price?',
-        a: 'Use the free quote online. It gives you a figure for your Queenscliff home in about a minute with no phone call and no obligation, because the cost depends on the size of the property, its condition and how often you book. Booking takes about 60 seconds, and a first clean is usually 2 to 5 business days away.',
+        a: 'Use the free quote form online. It takes about a minute, with no phone call and no obligation, and we quote your Queenscliff home from it, because the cost depends on the size of the property, its condition and how often you book. Booking takes about 60 seconds, and a first clean is usually 2 to 5 business days away.',
       },
     ],
   },
@@ -7967,7 +7967,7 @@ export const suburbs: Suburb[] = [
       description: 'Need house cleaning in Marcus Hill? Call NATURO GROUP on 1300 876 472.',
     },
     nearbySuburbs: ['Drysdale', 'Point Lonsdale', 'Queenscliff', 'Ocean Grove', 'Curlewis', 'Leopold', 'St Leonards', 'Barwon Heads'],
-    contentUpdated: '2026-08-27',
+    contentUpdated: '2026-12-24',
     localFaqs: [
       {
         q: 'Do you clean acreage and lifestyle properties out here?',
@@ -10375,7 +10375,7 @@ export const suburbs: Suburb[] = [
       h2: "House cleaning in Werribee and Wyndham",
       paragraphs: [
         "Werribee sits on the Werribee River, 32 kilometres south-west of Melbourne and about 45 kilometres from Geelong, roughly halfway between the two. It is the centre of the City of Wyndham, had about 50,000 residents at the 2021 census, and has grown quickly since the 1990s as part of the Melbourne to Geelong growth corridor. NATURO GROUP now has cleaners living in Werribee, and we are taking on new clients here.",
-        "That growth shows in the homes we are asked to clean: established streets in the original township, newer houses in the estates around it, and apartments in the taller buildings now going up in the town centre. There is no flat rate. We quote on the home in front of us, so an apartment and a four-bedroom family house are each priced for what they are.",
+        "That growth shows in the homes we are asked to clean: established streets in the original township, newer houses in the estates around it, and apartments in the taller buildings now going up in the town centre. We quote on the home in front of us, so an apartment and a four-bedroom family house are each priced for what they are.",
       ],
     },
     trust: {

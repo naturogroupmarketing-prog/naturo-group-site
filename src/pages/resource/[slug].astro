@@ -27,6 +27,13 @@ const formattedDate = new Date(post.publishedDate).toLocaleDateString('en-AU', {
   day: 'numeric',
 });
 
+// Shown only when the guide's content was genuinely changed after it was
+// published (posts.ts updatedDate). Never the build date.
+const formattedUpdated =
+  post.updatedDate && post.updatedDate !== post.publishedDate
+    ? new Date(post.updatedDate).toLocaleDateString('en-AU', { year: 'numeric', month: 'long', day: 'numeric' })
+    : null;
+
 const schema = [
   {
     '@context': 'https://schema.org',
@@ -117,6 +124,12 @@ const schema = [
         <span>By {site.name}</span>
         <span aria-hidden="true">·</span>
         <time datetime={post.publishedDate}>{formattedDate}</time>
+        {formattedUpdated && (
+          <>
+            <span aria-hidden="true">·</span>
+            <span>Updated <time datetime={post.updatedDate}>{formattedUpdated}</time></span>
+          </>
+        )}
         <span aria-hidden="true">·</span>
         <span>{post.readMinutes} min read</span>
       </div>

@@ -6,7 +6,7 @@ import { chooseYourClean } from '../data/site';
   <div class="pricing-head">
     <h2 class="pricing-h2">Choose your clean</h2>
     <p class="pricing-sub">
-      Choose the service that fits, then get a fast, obligation-free price. Eco-friendly products, police-checked cleaners, flexible scheduling.
+      Choose the service that fits, then get a fast, obligation-free quote for your home. Eco-friendly products, police-checked cleaners, flexible scheduling.
     </p>
   </div>
 
@@ -48,7 +48,15 @@ import { chooseYourClean } from '../data/site';
           </div>
           <p class="pricing-card-desc">{card.bullets[0]}</p>
           <div class="pricing-prompt-block">
-            <p class="pricing-prompt-sub">Fast, free &amp; no obligation</p>
+            {card.priceFrom > 0 ? (
+              <>
+                <p class="pricing-prompt-label">Starting from</p>
+                <p class="pricing-prompt">${Number.isInteger(card.priceFrom) ? card.priceFrom : card.priceFrom.toFixed(2)}</p>
+                <p class="pricing-prompt-sub">including GST</p>
+              </>
+            ) : (
+              <p class="pricing-prompt-sub">Fast, free &amp; no obligation</p>
+            )}
           </div>
           <ul class="pricing-features">
             {card.bullets.slice(1).map((b) => (
@@ -159,6 +167,7 @@ import { chooseYourClean } from '../data/site';
   .pricing-card:hover .pricing-card-name,
   .pricing-card:hover .pricing-card-desc,
   .pricing-card:hover .pricing-prompt,
+  .pricing-card:hover .pricing-prompt-label,
   .pricing-card:hover .pricing-prompt-sub,
   .pricing-card:hover .pricing-features li {
     color: #ffffff;

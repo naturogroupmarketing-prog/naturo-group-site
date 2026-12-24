@@ -93,7 +93,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
     ],
     process: [
-      { step: '1', title: 'Quick quote', desc: 'Tell us about your home in 60 seconds — get instant pricing.' },
+      { step: '1', title: 'Quick quote', desc: 'Tell us about your home in about 60 seconds. We usually reply within the hour during business hours.' },
       { step: '2', title: 'Pick a time', desc: 'Choose your day, frequency and any extras.' },
       { step: '3', title: 'Meet your cleaner', desc: 'Trained, police-checked &mdash; with consistent teams where possible.' },
       { step: '4', title: 'Enjoy the difference', desc: 'Come home to a spotless space. We adjust as you go.' },

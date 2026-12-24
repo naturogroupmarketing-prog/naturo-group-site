@@ -5,11 +5,23 @@ import { isNotYetServed } from './service-areas';
 // Starting prices, all including GST. Set by the owner on 24 Dec 2026:
 // regular = 2-hour weekly or fortnightly visit (BookingKoala + Xero),
 // deep clean and end-of-lease = owner's stated starting prices.
-// The same in every area we service. Change them here only.
+// The same in every area we service. Change them here only: the suburb
+// pages, the service cards, the /pricing/ page and the Organization markup
+// all read these.
+export const startingPriceValues = {
+  regular: 160.82,
+  regularMonthly: 169.29,
+  regularThreeHour: 241.24,
+  deep: 375,
+  endOfLease: 530,
+};
+const money = (n: number) => `$${Number.isInteger(n) ? n : n.toFixed(2)}`;
 export const startingPrices = {
-  regular: '$160.82',
-  deep: '$375',
-  endOfLease: '$530',
+  regular: money(startingPriceValues.regular),
+  regularMonthly: money(startingPriceValues.regularMonthly),
+  regularThreeHour: money(startingPriceValues.regularThreeHour),
+  deep: money(startingPriceValues.deep),
+  endOfLease: money(startingPriceValues.endOfLease),
 };
 export const startingPriceLine =
   `Our starting prices are the same in every area we service: a regular clean from ${startingPrices.regular} including GST for a 2-hour weekly or fortnightly visit, a deep clean from ${startingPrices.deep} including GST and an end-of-lease clean from ${startingPrices.endOfLease} including GST.`;
@@ -299,7 +311,7 @@ export const pricingCards = [
   {
     name: 'Deep Clean',
     slug: 'deep-clean',
-    priceFrom: 0,
+    priceFrom: startingPriceValues.deep,
     label: 'Starting from',
     bullets: [
       'For homes not professionally cleaned in over 30 days.',
@@ -314,7 +326,7 @@ export const pricingCards = [
   {
     name: 'Regular Clean',
     slug: 'house-cleaning',
-    priceFrom: 0,
+    priceFrom: startingPriceValues.regular,
     label: 'Starting from',
     bullets: [
       'Recurring weekly or fortnightly clean for everyday homes.',
@@ -330,7 +342,7 @@ export const pricingCards = [
   {
     name: 'End of Lease',
     slug: 'end-of-lease',
-    priceFrom: 0,
+    priceFrom: startingPriceValues.endOfLease,
     label: 'Starting from',
     bullets: [
       'Full bond clean for landlords and tenants at handover.',
@@ -346,8 +358,7 @@ export const pricingCards = [
 
 // Display cards for the "Choose your clean" section (homepage, services
 // index, suburb + service pages). Decoupled from `pricingCards` — which
-// still drives the /services routing and nav — so this section can run a
-// lead-gen layout (no prices, prompt the user for their details) and swap
+// still drives the /services routing and nav — so this section can swap
 // the third card to a specialist card (NDIS / DVA / aged care / insurance)
 // without affecting the End of Lease service page or its links.
 export const chooseYourClean = [
@@ -582,7 +593,7 @@ export const faqs = [
   },
   {
     q: 'How much does it cost to clean my house?',
-    a: 'The cost of cleaning your house depends on factors such as the size of your home, the type of cleaning service required, and any additional requests. For a personalised quote, please contact us or click on Get a Free Quote.',
+    a: `${startingPriceLine} The final price depends on the size and condition of your home and how often you book, so every home is quoted, and the quote is free.`,
   },
   {
     q: 'Are cleaning supplies provided?',
@@ -712,6 +723,7 @@ export const footerLocations = Object.fromEntries(
 
 export const footerInfoLinks = [
   { label: 'How does it work', href: '/how-it-works/' },
+  { label: 'Pricing', href: '/pricing/' },
   { label: 'Meet the Team', href: '/team/' },
   { label: 'Reviews', href: '/reviews/' },
   { label: 'Become a Cleaner', href: '/career/' },

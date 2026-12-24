@@ -410,6 +410,7 @@ export const posts: BlogPost[] = [
       'support coordinator cleaning',
     ],
     publishedDate: '2026-04-27',
+    updatedDate: '2026-12-24',
     readMinutes: 8,
     heroImage: '/images/phone-woman.webp',
     intro:
@@ -535,6 +536,7 @@ export const posts: BlogPost[] = [
       'rental exit clean',
     ],
     publishedDate: '2026-04-27',
+    updatedDate: '2026-12-24',
     readMinutes: 9,
     heroImage: '/images/banner-staff.webp',
     intro:
@@ -847,6 +849,7 @@ export const posts: BlogPost[] = [
       'geelong bond back guarantee',
     ],
     publishedDate: '2026-05-06',
+    updatedDate: '2026-12-24',
     readMinutes: 9,
     heroImage: '/images/hero-bathroom.webp',
     intro:
@@ -1032,7 +1035,7 @@ export const posts: BlogPost[] = [
       'ndis cleaning cost port macquarie',
     ],
     publishedDate: '2026-10-30',
-    updatedDate: '2026-11-22',
+    updatedDate: '2026-12-24',
     readMinutes: 6,
     heroImage: '/images/hero-kitchen.webp',
     intro:
@@ -1190,6 +1193,7 @@ export const posts: BlogPost[] = [
       'geelong house cleaner price',
     ],
     publishedDate: '2026-05-06',
+    updatedDate: '2026-12-24',
     readMinutes: 7,
     heroImage: '/images/hero-kitchen.webp',
     intro:
@@ -1315,6 +1319,7 @@ export const posts: BlogPost[] = [
       'ndis support coordinator geelong cleaning',
     ],
     publishedDate: '2026-05-06',
+    updatedDate: '2026-12-24',
     readMinutes: 8,
     heroImage: '/images/hero-bathroom.webp',
     intro:
@@ -1515,6 +1520,7 @@ export const posts: BlogPost[] = [
       'port macquarie bond clean checklist',
     ],
     publishedDate: '2026-05-07',
+    updatedDate: '2026-12-24',
     readMinutes: 9,
     heroImage: '/images/hero-bathroom-wide.webp',
     intro:
@@ -1675,6 +1681,7 @@ export const posts: BlogPost[] = [
       'port macquarie cleaning services',
     ],
     publishedDate: '2026-05-07',
+    updatedDate: '2026-12-24',
     readMinutes: 7,
     heroImage: '/images/hero-kitchen.webp',
     intro:
@@ -1715,7 +1722,6 @@ export const posts: BlogPost[] = [
           'Pets — hair and dander require extra vacuuming time and specialist products',
           'Frequency — weekly and fortnightly cleans are typically cheaper per visit than monthly or one-off',
           'Add-ons — oven cleaning, internal windows, fridge, balcony and outdoor furniture cleaning',
-          'Products — companies using eco-certified products typically price slightly higher but are safer for kids, pets and marine environments near the Hastings River',
         ],
       },
       { type: 'h2', text: 'Hourly rate vs fixed-price: which is better?' },
@@ -1794,6 +1800,7 @@ export const posts: BlogPost[] = [
       'ndis domestic cleaning port macquarie',
     ],
     publishedDate: '2026-05-07',
+    updatedDate: '2026-12-24',
     readMinutes: 8,
     heroImage: '/images/hero-bathroom.webp',
     intro:
@@ -1930,6 +1937,7 @@ export const posts: BlogPost[] = [
       'reliable cleaners geelong',
     ],
     publishedDate: '2026-10-11',
+    updatedDate: '2026-12-24',
     readMinutes: 6,
     heroImage: '/images/hero-kitchen.webp',
     intro:

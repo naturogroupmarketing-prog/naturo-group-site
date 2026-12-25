@@ -1,5 +1,8 @@
 ---
 import { includesChecklist } from '../data/site';
+import PanelIcon from './PanelIcon.astro';
+
+const icons = ['sofa', 'sink', 'washer'] as const;
 
 // Where each card's arrow goes. Oven and fridge cleaning are on the deep clean
 // page; no service page covers laundry, so that one goes to the quote form.
@@ -16,31 +19,8 @@ const link = ['/services/house-cleaning/', '/services/deep-clean/', '/contact-us
   <div class="inc-grid">
     {includesChecklist.map((g, i) => (
       <div class="inc-card">
-        <svg class="inc-icon" aria-hidden="true" width="56" height="56" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          {i === 0 && (
-            <>
-              <path d="M10 21v-6a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5v6" />
-              <path d="M12 29v-4a4 4 0 0 0-8 0v9a3 3 0 0 0 3 3h34a3 3 0 0 0 3-3v-9a4 4 0 0 0-8 0v4z" />
-              <path d="M24 10v19M10 37v3M38 37v3" />
-            </>
-          )}
-          {i === 1 && (
-            <>
-              <path d="M5 27h38v3a11 11 0 0 1-11 11H16A11 11 0 0 1 5 30z" />
-              <path d="M24 27V13a6 6 0 0 1 12 0v3" />
-              <path d="M19 21h10M36 20.5v1.5" />
-            </>
-          )}
-          {i === 2 && (
-            <>
-              <rect x="8" y="5" width="32" height="38" rx="5" />
-              <path d="M8 14h32M14 9.5h4M34 9.5h.01" />
-              <circle cx="24" cy="28" r="9.5" />
-              <path d="M15 29c3-2.6 6-2.6 9 0s6 2.6 9 0" />
-            </>
-          )}
-        </svg>
         <h3 class="inc-card-title">{g.group}</h3>
+        <div class="inc-icon"><PanelIcon name={icons[i]} /></div>
         <ul class="inc-list">
           {g.items.map((item) => <li>{item}</li>)}
         </ul>
@@ -77,8 +57,8 @@ const link = ['/services/house-cleaning/', '/services/deep-clean/', '/contact-us
     min-height: 500px;
     background-color: #fff;
     border-radius: 28px;
-    /* 10px at the foot centres the last row on the arrow. */
-    padding: 52px 28px 10px;
+    /* 14px at the foot centres the last row on the arrow. */
+    padding: 52px 28px 14px;
     box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
     transition: transform 0.25s ease, box-shadow 0.25s ease;
   }
@@ -103,11 +83,10 @@ const link = ['/services/house-cleaning/', '/services/deep-clean/', '/contact-us
   }
   .inc-go svg { display: block; }
   .inc-card:hover .inc-go { background-color: #dcdce1; }
-  .inc-icon { display: block; width: 68px; height: 68px; margin-left: -5px; color: #3a5dff; }
-  /* Keeps the line weight it had at 56px. */
-  .inc-icon { stroke-width: 1.5; }
+  /* Centred between the name and the list, as on the price panels. */
+  .inc-icon { flex: 1; display: flex; align-items: center; justify-content: center; }
   .inc-card-title {
-    margin: 20px 0 12px;
+    margin: 0 0 12px;
     font-family: inherit;
     font-size: 28px;
     font-weight: 600;
@@ -116,9 +95,9 @@ const link = ['/services/house-cleaning/', '/services/deep-clean/', '/contact-us
     color: rgba(0, 0, 0, 0.88);
   }
   /* The list sits at the foot, level with the arrow. */
-  .inc-list { list-style: none; margin: auto 0 0; padding: 0; }
+  .inc-list { list-style: none; margin: 0; padding: 0; }
   .inc-list li {
-    padding: 17px 0;
+    padding: 13px 0;
     font-size: 17px;
     font-weight: 400;
     line-height: 1.2354;

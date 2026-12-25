@@ -1,0 +1,71 @@
+---
+// Panel icons, drawn to the recipe of "Choose your clean" (PricingCards.astro):
+// 104px, fine line, one blue throughout.
+interface Props {
+  name: 'sofa' | 'sink' | 'washer' | 'shield' | 'clock' | 'sparkle' | 'umbrella' | 'medal';
+}
+const { name } = Astro.props;
+---
+
+<svg class="panel-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="104" height="104" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+  {name === 'sofa' && (
+    <>
+      <path d="M10 21v-6a5 5 0 0 1 5-5h18a5 5 0 0 1 5 5v6" />
+      <path d="M12 29v-4a4 4 0 0 0-8 0v9a3 3 0 0 0 3 3h34a3 3 0 0 0 3-3v-9a4 4 0 0 0-8 0v4z" />
+      <path d="M10 37v3M38 37v3" />
+      <rect x="25.500" y="18.500" width="8" height="8" rx="1.800" transform="rotate(14 29.500 22.500)" fill="currentColor" stroke="none" />
+    </>
+  )}
+  {name === 'sink' && (
+    <>
+      <path d="M5 27h38v3a11 11 0 0 1-11 11H16A11 11 0 0 1 5 30z" />
+      <path d="M20 27V12a6 6 0 0 1 12 0v2" />
+      <path d="M15 21h10" />
+      <path d="M32 17.200c1.700 2.200 2.600 3.500 2.600 4.700a2.600 2.600 0 0 1-5.200 0c0-1.200.9-2.500 2.600-4.700z" fill="currentColor" stroke="none" />
+    </>
+  )}
+  {name === 'washer' && (
+    <>
+      <rect x="8" y="5" width="32" height="38" rx="5" />
+      <path d="M8 14h32M14 9.500h5" />
+      <circle cx="24" cy="28" r="9.500" />
+      <path d="M17 28.500c2.300-1.900 4.700-1.900 7 0s4.700 1.900 7 0a7 7 0 0 1-14 0z" fill="currentColor" stroke="none" />
+    </>
+  )}
+  {name === 'shield' && (
+    <>
+      <path d="M24 5L9 10.500V22c0 9.500 6.300 17 15 20.500C32.700 39 39 31.500 39 22V10.500z" />
+      <path d="M17 24l5 5 9.500-10.500" stroke="currentColor" />
+    </>
+  )}
+  {name === 'clock' && (
+    <>
+      <circle cx="24" cy="24" r="18" />
+      <path d="M24 13v11l7.500 4.500" stroke="currentColor" />
+    </>
+  )}
+  {name === 'sparkle' && (
+    <>
+      <path d="M20 8c1.500 9 4 11.500 13 13-9 1.500-11.500 4-13 13-1.500-9-4-11.500-13-13 9-1.500 11.500-4 13-13z" />
+      <path d="M36 29c.7 4.200 1.800 5.300 6 6-4.200.7-5.300 1.800-6 6-.7-4.200-1.800-5.300-6-6 4.200-.7 5.300-1.800 6-6z" fill="currentColor" stroke="none" />
+    </>
+  )}
+  {name === 'umbrella' && (
+    <>
+      <path d="M24 9V6" />
+      <path d="M24 9C13.500 9 6 16.500 5.500 26c3-2.800 6.200-2.800 9.200 0 3-2.800 6.300-2.800 9.300 0 3-2.800 6.300-2.800 9.300 0 3-2.800 6.200-2.800 9.200 0C42 16.500 34.500 9 24 9z" />
+      <path d="M24 26v12.500a3.500 3.500 0 0 0 7 0V37" stroke="currentColor" />
+    </>
+  )}
+  {name === 'medal' && (
+    <>
+      <circle cx="24" cy="19" r="12" />
+      <path d="M16 28l-3 13 7-3.500L24 43l4-5.500 7 3.500-3-13" />
+      <path d="M24 12l2.300 4.600 5.100.7-3.700 3.600.9 5.100L24 23.600l-4.600 2.400.9-5.100-3.700-3.600 5.100-.7L24 12z" fill="currentColor" stroke="none" />
+    </>
+  )}
+</svg>
+
+<style>
+  .panel-icon { display: block; color: #3a5dff; }
+</style>

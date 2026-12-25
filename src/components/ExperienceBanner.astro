@@ -2,6 +2,7 @@
 import { ctaPrimary, ctaPhone, site } from '../data/site';
 ---
 
+<div class="banner-wrap">
 <section class="experience-banner">
   <img
     class="experience-bg-img"
@@ -29,8 +30,11 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
     </div>
   </div>
 </section>
+</div>
 
 <style>
+  /* Carries the cream of the sections above and below behind the corners. */
+  .banner-wrap { background-color: #f8f7f4; }
   .experience-banner {
     position: relative;
     min-height: clamp(520px, 70vh, 720px);

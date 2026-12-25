@@ -26,8 +26,8 @@ const popularLinks = [
         That page seems to have been put away.
       </h1>
       <p class="mt-5 text-lg text-[var(--color-slate)]">
-        The page you tried to open doesn\u2019t exist (or it has moved). Try one of the links below
-        \u2014 or get a free quote for your home in 60 seconds.
+        The page you tried to open doesn’t exist (or it has moved). Try one of the links below
+        — or get a free quote for your home in 60 seconds.
       </p>
       <div class="cta-row mt-7 flex flex-wrap items-center justify-center gap-3">
         <a class="btn-primary" href={ctaPrimary.href} data-quote-cta>{ctaPrimary.text}</a>
@@ -49,7 +49,7 @@ const popularLinks = [
               href={l.href}
               data-quote-cta={l.href === "/contact-us/" && l.label === "Get a free quote" ? "" : undefined}
             >
-              {l.label} \u2192
+              {l.label} →
             </a>
           </li>
         ))}

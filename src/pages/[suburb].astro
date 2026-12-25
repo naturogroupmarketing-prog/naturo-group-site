@@ -8,6 +8,9 @@ import FounderBlock from '../components/FounderBlock.astro';
 import Providers from '../components/Providers.astro';
 import FAQ from '../components/FAQ.astro';
 import BookCTA from '../components/BookCTA.astro';
+import TrustedAcrossAU from '../components/TrustedAcrossAU.astro';
+import FinalCTA from '../components/FinalCTA.astro';
+import HeroDots from '../components/HeroDots.astro';
 import SixtySecondsAway from '../components/SixtySecondsAway.astro';
 import Testimonials from '../components/Testimonials.astro';
 import AppPromo from '../components/AppPromo.astro';
@@ -380,10 +383,10 @@ const schema = [
         loading="eager"
         decoding="async"
       />
-      {heroFiller.map((src, i) => (
+      {heroFiller.map((src) => (
         <div
           class="hero-slide"
-          style={`background-image: url(${src}); animation-delay: ${(i + 1) * 5}s;`}
+          style={`background-image: url(${src});`}
         />
       ))}
     </div>
@@ -423,6 +426,7 @@ const schema = [
       </div>
     </div>
   </section>
+  <HeroDots holds={[5000, 5000, 5000, 5000]} labels={['cleaning in progress', suburb.name, 'kitchen', 'cleaner at the bookshelf']} />
 
   <!-- Visible breadcrumb trail.
        The BreadcrumbList JSON-LD above described a hierarchy the page never
@@ -508,55 +512,7 @@ const schema = [
   />
   {!notYet && <BookCTA location={suburb.name} />}
 
-  {!notYet && (
-  <!-- Localised TrustedAcrossAU -->
-  <section class="loc-section">
-    <div class="container-site loc-top">
-      <div class="loc-head">
-        <h2 class="loc-h2" set:html={suburb.trust.h2}></h2>
-      </div>
-      <div class="loc-copy">
-        {suburb.trust.paragraphs.map((p) => (
-          <p set:html={p} />
-        ))}
-      </div>
-    </div>
-
-    <div class="container-site">
-      <div class="loc-grid">
-        {suburb.trust.points.map((p) => (
-          <div class="loc-card">
-            <div class="loc-icon" aria-hidden="true">
-              {p.icon === 'shield' && (
-                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M24 5L10 10v12c0 9 6 16 14 19 8-3 14-10 14-19V10L24 5z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-                  <path d="M17 23l5 5 9-10" stroke="#ff5f1f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-              )}
-              {p.icon === 'clock' && (
-                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <circle cx="24" cy="24" r="17" stroke="currentColor" stroke-width="2"/>
-                  <line x1="24" y1="14" x2="24" y2="24" stroke="#ff5f1f" stroke-width="2.4" stroke-linecap="round"/>
-                  <line x1="24" y1="24" x2="31" y2="28" stroke="#ff5f1f" stroke-width="2.4" stroke-linecap="round"/>
-                  <circle cx="24" cy="24" r="1.6" fill="currentColor"/>
-                </svg>
-              )}
-              {p.icon === 'sparkle' && (
-                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M22 6l3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-                  <path d="M36 26l1.5 4 4 1.5-4 1.5L36 37l-1.5-4-4-1.5 4-1.5L36 26z" fill="#ff5f1f"/>
-                  <path d="M14 34l1 3 3 1-3 1-1 3-1-3-3-1 3-1 1-3z" fill="#ff5f1f"/>
-                </svg>
-              )}
-            </div>
-            <h3 class="loc-card-title">{p.title}</h3>
-            <p class="loc-card-body">{p.body}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-  )}
+  {!notYet && <TrustedAcrossAU heading={suburb.trust.h2} paragraphs={suburb.trust.paragraphs} points={suburb.trust.points} />}
 
   {!notYet && <SixtySecondsAway />}
   <Testimonials location={notYet ? undefined : suburb.name} items={localTestimonials} ratingKey={ratingKeyForRegion(suburb.region)} />
@@ -676,28 +632,13 @@ const schema = [
 
   {!notYet && (
   <!-- Localised FinalCTA -->
-  <section class="finalcta-wrap">
-    <div class="container-site">
-      <div class="finalcta-card">
-        <div class="finalcta-inner">
-          <h2 class="finalcta-h2">{suburb.finalCta.h2Pre} <span class="finalcta-accent">{suburb.finalCta.h2Highlight}</span> {suburb.finalCta.h2Post}</h2>
-          <p class="finalcta-sub" set:html={suburb.finalCta.sub}></p>
-          <div class="finalcta-ctas">
-            <a href={ctaPrimary.href} data-quote-cta class="finalcta-btn-primary">
-              <span>{ctaPrimary.text}</span>
-              <span class="finalcta-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-            </a>
-            <a href={site.phoneHref} class="finalcta-btn-secondary">
-              <span>{ctaPhone.text}</span>
-              <span class="finalcta-btn-sec-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-            </a>
-          </div>
-          <p class="finalcta-fineprint">Satisfaction guaranteed. No lock-in contracts. Cancel anytime.</p>
-          <p class="finalcta-trust">{suburb.finalCta.trust}</p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <FinalCTA
+    headingLead={`${suburb.finalCta.h2Pre} `}
+    headingAccent={suburb.finalCta.h2Highlight}
+    headingTail={` ${suburb.finalCta.h2Post}`}
+    sub={suburb.finalCta.sub}
+    trust={suburb.finalCta.trust}
+  />
   )}
 </Layout>
 
@@ -863,9 +804,6 @@ const schema = [
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    opacity: 0;
-    animation: heroFade 20s infinite;
-    will-change: opacity;
   }
   /* Bookshelf slide: same cuts as the home page hero, so the cleaner stays in
      frame and clear of the headline at every width. */
@@ -903,15 +841,6 @@ const schema = [
   .hero-slide-img {
     object-fit: cover;
     object-position: center;
-  }
-  @keyframes heroFade {
-    0%, 21% { opacity: 1; }
-    25%, 96% { opacity: 0; }
-    100% { opacity: 1; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .hero-slide { animation: none; }
-    .hero-slide:first-child { opacity: 1; }
   }
   .hero-partners { margin-top: 40px; }
   .hero-partners-label {
@@ -1115,107 +1044,6 @@ const schema = [
     line-height: 1.3;
   }
 
-  /* ---------- Localised TrustedAcrossAU ---------- */
-  .loc-section {
-    background-color: #f6f8fa;
-    padding: clamp(88px, 10vw, 128px) 0;
-  }
-  .loc-top {
-    display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
-    gap: clamp(32px, 6vw, 80px);
-    align-items: start;
-    margin-bottom: clamp(40px, 5vw, 56px);
-  }
-  @media (max-width: 860px) {
-    .loc-top { grid-template-columns: 1fr; gap: 24px; }
-  }
-  .loc-head { text-align: left; }
-  .loc-h2 {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(32px, 4.5vw, 52px);
-    font-weight: 300;
-    line-height: 1.1;
-    letter-spacing: -0.015em;
-    color: #0f172a;
-    margin: 0;
-  }
-  @media (max-width: 768px) {
-    .loc-h2 { font-size: 32px; line-height: 1.2; }
-  }
-  .loc-copy { text-align: left; }
-  .loc-copy p {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(15px, 1.2vw, 17px);
-    font-weight: 400;
-    line-height: 1.5;
-    color: rgb(91, 94, 102);
-    margin: 0 0 14px;
-  }
-  .loc-copy p:last-child { margin-bottom: 0; }
-  .loc-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-  @media (max-width: 900px) {
-    .loc-grid { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (max-width: 600px) {
-    .loc-grid { grid-template-columns: 1fr; }
-  }
-  .loc-card {
-    background-color: #ffffff;
-    border: 1px solid rgba(15, 23, 42, 0.08);
-    border-radius: 14px;
-    padding: 28px 26px;
-    box-shadow:
-      0 1px 2px rgba(15, 23, 42, 0.04),
-      0 4px 16px rgba(15, 23, 42, 0.05);
-    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-  }
-  .loc-card:hover {
-    transform: translateY(-3px);
-    background-color: #3a5dff;
-    border-color: #3a5dff;
-    box-shadow:
-      0 2px 4px rgba(15, 23, 42, 0.06),
-      0 18px 36px rgba(58, 93, 255, 0.32);
-  }
-  .loc-card:hover .loc-card-title,
-  .loc-card:hover .loc-card-body { color: #ffffff; }
-  .loc-card:hover .loc-icon { color: #ffffff; }
-  .loc-icon {
-    width: 48px;
-    height: 48px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: flex-start;
-    margin-bottom: 16px;
-    color: #3a5dff;
-    transition: color 0.25s ease;
-  }
-  .loc-icon svg { width: 48px; height: 48px; display: block; }
-  .loc-card-title {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(18px, 1.6vw, 20px);
-    font-weight: 500;
-    line-height: 1.25;
-    letter-spacing: -0.005em;
-    color: #0f172a;
-    margin: 0 0 8px;
-    transition: color 0.25s ease;
-  }
-  .loc-card-body {
-    font-family: "Poppins", sans-serif;
-    font-size: 15px;
-    font-weight: 300;
-    line-height: 1.6;
-    color: rgb(71, 85, 105);
-    margin: 0;
-    transition: color 0.25s ease;
-  }
-
   /* ---------- Service Area Map ---------- */
   .map-section {
     background-color: #ffffff;
@@ -1381,152 +1209,4 @@ const schema = [
     text-decoration: underline;
   }
 
-  /* ---------- Localised FinalCTA ---------- */
-  .finalcta-wrap { padding: clamp(48px, 6vw, 80px) 0; }
-  .finalcta-card {
-    position: relative;
-    /* Match loc-card / pricing-card / Features (14px) — keep the suburb
-       page's localised FinalCTA visually consistent with the trust card
-       grid above it instead of using the old 32px outlier. */
-    border-radius: 14px;
-    overflow: hidden;
-    isolation: isolate;
-    background-color: #c73a92;
-    background-image:
-      radial-gradient(ellipse 140% 120% at 80% 20%, #ff8a3c 0%, rgba(255, 138, 60, 0) 55%),
-      radial-gradient(ellipse 140% 120% at 20% 80%, #6b3acc 0%, rgba(107, 58, 204, 0) 60%),
-      linear-gradient(135deg, #5b3acc 0%, #c73a92 50%, #ff7a5c 100%);
-    padding: clamp(72px, 10vw, 128px) clamp(24px, 5vw, 56px);
-  }
-  .finalcta-card::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.22 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-    opacity: 0.6;
-    mix-blend-mode: overlay;
-    pointer-events: none;
-    z-index: 0;
-  }
-  .finalcta-inner { position: relative; text-align: center; z-index: 1; }
-  .finalcta-h2 {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(40px, 5.2vw, 66px);
-    font-weight: 300;
-    line-height: 1.08;
-    letter-spacing: -0.015em;
-    color: #ffffff;
-    margin: 0 auto 24px;
-    max-width: 900px;
-  }
-  .finalcta-accent { color: #ffffff; font-weight: 300; }
-  .finalcta-sub {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(16px, 1.3vw, 18px);
-    font-weight: 400;
-    line-height: 1.65;
-    color: rgba(255, 255, 255, 0.92);
-    margin: 0 auto 36px;
-    max-width: 620px;
-  }
-  .finalcta-ctas {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    justify-content: center;
-    margin-bottom: 20px;
-  }
-  .finalcta-btn-primary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    background: linear-gradient(135deg, #4a6bff 0%, #2748f2 100%);
-    color: #ffffff;
-    border: 1px solid transparent;
-    border-radius: 999px;
-    padding: 6px 6px 6px 20px;
-    font-size: 14px;
-    font-weight: 500;
-    font-family: "Poppins", sans-serif;
-    line-height: 1;
-    min-height: 44px;
-    box-shadow: 0 4px 14px rgba(37, 72, 240, 0.32);
-    transition: box-shadow 0.2s ease, transform 0.2s ease;
-    text-decoration: none;
-  }
-  .finalcta-btn-primary:hover {
-    box-shadow: 0 8px 22px rgba(37, 72, 240, 0.45);
-    transform: translateY(-1px);
-  }
-  .finalcta-btn-primary .finalcta-btn-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    width: 32px;
-    height: 32px;
-    border-radius: 999px;
-    background-color: #ffffff;
-    border: 1px solid #ffffff;
-    color: #1C244B;
-    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
-  }
-  .finalcta-btn-primary .finalcta-btn-icon svg { display: block; width: 14px; height: 14px; }
-  .finalcta-btn-primary:hover .finalcta-btn-icon {
-    background-color: transparent;
-    border-color: rgba(255, 255, 255, 0.6);
-    color: #ffffff;
-  }
-  .finalcta-btn-secondary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    background-color: rgba(255, 255, 255, 0.06);
-    color: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.75);
-    backdrop-filter: blur(2px);
-    border-radius: 999px;
-    padding: 6px 6px 6px 20px;
-    font-size: 15px;
-    font-weight: 500;
-    font-family: "Poppins", sans-serif;
-    line-height: 1;
-    min-height: 44px;
-    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-    text-decoration: none;
-  }
-  .finalcta-btn-secondary .finalcta-btn-sec-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    width: 32px;
-    height: 32px;
-    border-radius: 999px;
-    border: 1px solid rgba(255, 255, 255, 0.6);
-    color: currentColor;
-    transition: border-color 0.2s, color 0.2s;
-  }
-  .finalcta-btn-secondary .finalcta-btn-sec-icon svg { display: block; width: 14px; height: 14px; }
-  .finalcta-btn-secondary:hover {
-    background-color: #ffffff;
-    color: #1C244B;
-    border-color: #ffffff;
-  }
-  .finalcta-fineprint {
-    font-family: "Poppins", sans-serif;
-    font-size: 13px;
-    font-weight: 400;
-    color: rgba(255, 255, 255, 0.78);
-    margin: 0 0 8px;
-  }
-  .finalcta-trust {
-    font-family: "Poppins", sans-serif;
-    font-size: 14px;
-    font-weight: 500;
-    color: #ffffff;
-    margin: 0;
-  }
 </style>

@@ -1,0 +1,152 @@
+---
+// Apple-style slide control for a hero: a dot per slide, the current one
+// stretching into a pill that fills as its slide runs. Goes straight after the
+// `.hero` section, on its own white strip. Pressing the pill pauses or plays.
+// It also drives the slides themselves (the hero's `.hero-slide` layers), so
+// the pill and the pictures can never drift apart.
+interface Props {
+  /** How long each slide runs, in ms, counted from the start of its fade-in. */
+  holds: number[];
+  labels: string[];
+}
+const { holds, labels } = Astro.props;
+---
+
+<div class="hero-dots" role="group" aria-label="Pictures" data-holds={holds.join(',')}>
+  {labels.map((label, i) => (
+    <button type="button" class:list={['hero-dot', { 'is-on': i === 0 }]} data-label={`Show picture ${i + 1}: ${label}`} aria-label={`Show picture ${i + 1}: ${label}`} aria-current={i === 0 ? 'true' : undefined}>
+      <span class="hero-dot-track"><span class="hero-dot-fill"></span></span>
+    </button>
+  ))}
+</div>
+
+<style is:global>
+  /* The slides are stacked. The next one fades in on top of the current one,
+     which stays fully opaque underneath, so the page never shows through. */
+  .hero-slides { isolation: isolate; }
+  .hero-slides > .hero-slide { opacity: 0; }
+  .hero-slides > .hero-slide:first-child { opacity: 1; }
+</style>
+
+<style>
+  /* Sizes and colours measured from Apple's: 8px dots, 16px apart, a 48px
+     pill, on a 48px white strip. */
+  .hero-dots {
+    display: flex;
+    justify-content: center;
+    height: 48px;
+    background: #ffffff;
+  }
+  .hero-dot {
+    padding: 0 8px;
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .hero-dot-track {
+    display: block;
+    width: 8px;
+    height: 8px;
+    overflow: hidden;
+    background: #858585;
+    border-radius: 999px;
+    transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s ease;
+  }
+  .hero-dot:not(.is-on):hover .hero-dot-track { background: #1d1d1f; }
+  .hero-dot.is-on .hero-dot-track { width: 48px; }
+  .hero-dot-fill {
+    display: block;
+    height: 100%;
+    background: #000000;
+    border-radius: 999px;
+    opacity: 0;
+  }
+  .hero-dot.is-on .hero-dot-fill { opacity: 1; }
+  .hero-dot:focus-visible { outline: 2px solid #0071e3; outline-offset: -8px; border-radius: 999px; }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-dot-track { transition: none; }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.hero-dots').forEach((nav) => {
+    const hero = nav.previousElementSibling;
+    const slides = [...(hero?.querySelectorAll<HTMLElement>('.hero-slides > .hero-slide') ?? [])];
+    const dots = [...nav.querySelectorAll<HTMLButtonElement>('.hero-dot')];
+    if (slides.length < 2 || slides.length !== dots.length || !slides[0].animate) return;
+
+    const holds = nav.dataset.holds!.split(',').map(Number);
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const FADE = reduced ? 0 : 1500;
+    let current = 0;
+    let layer = 0;
+    let paused = reduced; // nothing moves by itself when motion is turned off
+    let fade: Animation | undefined;
+    let clock: Animation | undefined; // the pill's fill is the slideshow's timer
+
+    const tell = (el: HTMLElement, name: string) => el.dispatchEvent(new CustomEvent(name));
+
+    const name = () => dots.forEach((d, n) => {
+      d.setAttribute('aria-label', n === current ? (paused ? 'Play slideshow' : 'Pause slideshow') : d.dataset.label!);
+    });
+
+    const run = (i: number, ms: number) => {
+      clock?.cancel();
+      clock = dots[i].querySelector('.hero-dot-fill')!.animate(
+        [{ transform: 'translateX(calc(-100% + 8px))' }, { transform: 'translateX(0)' }],
+        { duration: ms, fill: 'forwards' },
+      );
+      clock.onfinish = () => show((i + 1) % slides.length);
+      if (paused || document.hidden) clock.pause();
+    };
+
+    // The current slide fully covers the rest now: clear them.
+    const settle = () => {
+      if (fade) { fade.onfinish = null; fade.cancel(); fade = undefined; }
+      slides.forEach((s, n) => {
+        if (n === current) return;
+        s.style.opacity = '0';
+        tell(s, 'slide:hide');
+      });
+    };
+
+    const show = (i: number) => {
+      if (i === current) return;
+      // Clicked again mid-fade: complete that fade first, so there is always
+      // one fully opaque picture underneath.
+      if (fade) settle();
+      current = i;
+      dots.forEach((d, n) => {
+        d.classList.toggle('is-on', n === i);
+        if (n === i) d.setAttribute('aria-current', 'true');
+        else d.removeAttribute('aria-current');
+      });
+      name();
+      const slide = slides[i];
+      slide.style.zIndex = String(++layer);
+      slide.style.opacity = '1';
+      tell(slide, 'slide:show');
+      fade = slide.animate([{ opacity: 0 }, { opacity: 1 }], { duration: FADE, easing: 'ease-in-out' });
+      fade.onfinish = settle;
+      run(i, holds[i]);
+    };
+
+    const sync = () => {
+      const stop = paused || document.hidden;
+      name();
+      if (stop) clock?.pause();
+      else clock?.play();
+      tell(slides[current], stop ? 'slide:pause' : 'slide:resume');
+    };
+
+    dots.forEach((d, i) => d.addEventListener('click', () => {
+      if (i !== current) return show(i);
+      paused = !paused;
+      sync();
+    }));
+    document.addEventListener('visibilitychange', sync);
+
+    run(0, holds[0]);
+    sync();
+  });
+</script>

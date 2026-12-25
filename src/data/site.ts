@@ -569,13 +569,13 @@ export const founder = {
 };
 
 export const providers = [
-  { name: 'CCI', logo: '/images/partners/5.jpg' },
-  { name: 'NRMA', logo: '/images/partners/4.png' },
-  { name: 'Prudence Rehab', logo: '/images/partners/3.png' },
-  { name: 'ipar', logo: '/images/partners/2.png' },
-  { name: 'Allianz', logo: '/images/partners/1.png' },
-  { name: 'phsa', logo: '/images/partners/7.png' },
-  { name: 'QBE', logo: '/images/partners/6.png' },
+  { name: 'CCI', logo: '/images/partners/cci.webp', w: 118, h: 48 },
+  { name: 'NRMA', logo: '/images/partners/nrma.webp', w: 76, h: 59 },
+  { name: 'Prudence Rehab', logo: '/images/partners/prudence-rehab.webp', w: 137, h: 40 },
+  { name: 'ipar', logo: '/images/partners/ipar.webp', w: 118, h: 47 },
+  { name: 'Allianz', logo: '/images/partners/allianz.webp', w: 150, h: 42 },
+  { name: 'phsa', logo: '/images/partners/phsa.webp', w: 88, h: 40 },
+  { name: 'QBE', logo: '/images/partners/qbe.webp', w: 118, h: 37 },
 ];
 
 export const faqs = [

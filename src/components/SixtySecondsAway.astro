@@ -2,7 +2,12 @@
 import { ctaPrimary, ctaPhone, site } from '../data/site';
 ---
 
+<div class="banner-wrap">
 <section class="sixty-section">
+  <picture>
+    <source media="(max-width: 640px)" srcset="/images/pearl-booking-garden-phone.webp" width="1160" height="1200" />
+    <img class="sixty-bg" src="/images/pearl-booking-garden.webp" alt="Illustration of an older couple having tea in their garden: she smiles as she books a clean on her phone, and he looks over from his newspaper" width="2560" height="1440" loading="lazy" decoding="async" />
+  </picture>
   <div class="sixty-overlay"></div>
   <div class="container-site relative sixty-inner">
     <div class="sixty-content">
@@ -20,15 +25,15 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
     </div>
   </div>
 </section>
+</div>
 
 <style>
+  /* Carries the cream of the sections above and below behind the corners. */
+  .banner-wrap { background-color: #f8f7f4; }
   .sixty-section {
     position: relative;
     min-height: clamp(520px, 70vh, 720px);
-    background-image: url("/images/phone-woman.webp");
-    background-position: center center;
-    background-size: cover;
-    background-repeat: no-repeat;
+    background-color: #26301f;
     display: flex;
     align-items: center;
     overflow: hidden;
@@ -38,11 +43,20 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
     /* padding-block only — see BookCTA.astro for rationale. */
     padding-block: clamp(80px, 9vw, 112px);
   }
+  /* Set so her whole hat stays in frame. */
+  .sixty-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 100% 22%;
+  }
+  /* Shade behind the words only, so the garden stays bright. */
   .sixty-overlay {
     position: absolute;
     inset: 0;
-    background-image: linear-gradient(90deg, rgb(151, 151, 151) 30%, rgba(151, 151, 151, 0) 82%);
-    opacity: 0.91;
+    background-image: linear-gradient(90deg, rgba(20, 28, 20, 0.7) 0%, rgba(20, 28, 20, 0.52) 26%, rgba(20, 28, 20, 0) 50%);
     pointer-events: none;
   }
   .sixty-inner {
@@ -50,10 +64,8 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
     z-index: 1;
     width: 100%;
   }
-  /* Mobile/tablet: keep the original horizontal grey gradient. Only
-     adjust min-height + padding-block. */
-  @media (max-width: 860px) {
-    .sixty-section { min-height: 480px; padding-block: clamp(56px, 9vw, 96px); }
+  @media (min-width: 2100px) {
+    .sixty-section { min-height: 900px; }
   }
   .sixty-content {
     max-width: 605px;
@@ -178,6 +190,33 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
     background-color: #3a5dff;
     border-color: #3a5dff;
     color: #ffffff;
+  }
+  /* Three short lines, clear of the couple. */
+  @media (min-width: 1069px) {
+    .sixty-h2 { max-width: 9.4em; }
+    .sixty-h2-break { display: none; }
+  }
+  /* Tablets and phones: heading on top, the couple below, buttons at the foot. */
+  @media (max-width: 1068px) {
+    .sixty-section { min-height: calc(54vw + 80px); align-items: stretch; padding-block: 28px 32px; }
+    .sixty-bg {
+      inset: auto 0 0;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      -webkit-mask-image: linear-gradient(transparent 0%, #000 14%);
+      mask-image: linear-gradient(transparent 0%, #000 14%);
+    }
+    .sixty-overlay { background-image: linear-gradient(180deg, rgba(20, 28, 20, 0) 78%, rgba(20, 28, 20, 0.5) 100%); }
+    .sixty-inner { display: flex; }
+    .sixty-content { display: flex; flex-direction: column; justify-content: space-between; width: 100%; max-width: none; }
+  }
+  @media (max-width: 640px) {
+    .sixty-section { min-height: calc(103vw + 118px); }
+    .sixty-bg {
+      aspect-ratio: 1160 / 1200;
+      -webkit-mask-image: linear-gradient(transparent 0%, rgba(0, 0, 0, 0.35) 5%, #000 13%);
+      mask-image: linear-gradient(transparent 0%, rgba(0, 0, 0, 0.35) 5%, #000 13%);
+    }
   }
 </style>
 

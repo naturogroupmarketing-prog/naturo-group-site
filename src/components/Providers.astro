@@ -2,81 +2,74 @@
 import { providers } from '../data/site';
 interface Props { location?: string }
 const { location = 'Australia' } = Astro.props;
-const loop = [...providers, ...providers];
+// Three sets, so the row still fills a very wide screen as it moves.
+const sets = [0, 1, 2];
 ---
 
-<section class="providers-section">
-  <div class="container-site providers-head">
-    <h2 class="providers-h2">Trusted Cleaning Services in {location} - Partnering with the Best</h2>
-    <p class="providers-sub">We are also providers for NDIS, Aged Care (CHSP), and DVA.</p>
+<!-- White tiles on the light cream, as in "Choose your clean"
+     (PricingCards.astro), in one slow moving row. -->
+<section class="providers-section" aria-labelledby="providers-h2">
+  <div class="providers-head">
+    <h2 id="providers-h2" class="providers-h2">Trusted cleaning services in {location}. <br />Partnering with the best.</h2>
   </div>
-  <!-- Marquee lives OUTSIDE the container so the logos can fade out
-       softly at the viewport edges (matching the Testimonials pattern)
-       instead of being abruptly clipped by container-site's padding. -->
   <div class="providers-marquee">
     <div class="providers-track">
-      {loop.map((p) => (
-        <img src={p.logo} alt={p.name} width="150" height="150" loading="lazy" />
-      ))}
+      {sets.map((n) => providers.map((p) => (
+        <div class="providers-tile" aria-hidden={n > 0 ? 'true' : undefined}>
+          <img src={p.logo} alt={n > 0 ? '' : p.name} width={p.w} height={p.h} loading="lazy" decoding="async" />
+        </div>
+      )))}
     </div>
   </div>
 </section>
 
 <style>
   .providers-section {
-    background-color: #ffffff;
-    padding: clamp(64px, 8vw, 96px) 0;
+    background-color: #f8f7f4;
+    padding: clamp(70px, 7.8vw, 100px) 0 clamp(68px, 8.4vw, 108px);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
   }
-  .providers-h2 {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(32px, 4.5vw, 52px);
-    font-weight: 300;
-    line-height: 1.1;
-    letter-spacing: -0.015em;
-    color: #000;
-    margin: 0 0 8px;
+  .providers-head {
+    max-width: var(--container-max);
+    margin: 0 auto 20px;
+    padding-inline: 1.25rem;
   }
-  @media (max-width: 768px) {
-    .providers-h2 { font-size: 28px; line-height: 1.2; }
-  }
-  .providers-sub {
-    font-family: "Poppins", sans-serif;
-    font-size: 18px;
-    font-weight: 300;
-    line-height: 21.6px;
-    color: #000;
-    margin: 0 0 32px;
-  }
-  .providers-head { margin-bottom: 8px; }
-  .providers-marquee {
-    overflow: hidden;
-    width: 100%;
-    /* Fade the logos in/out at the viewport edges so they never look
-       like they\u2019re being chopped off by the page boundary. */
-    mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
-    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
-  }
+  /* Size and typeface come from the section-heading rule in global.css. */
+  .providers-h2 { color: #1d1d1f; margin: 0; }
+  /* The padding leaves room for the tiles' shadow. */
+  .providers-marquee { overflow: hidden; padding: 20px 0; }
   .providers-track {
     display: flex;
-    align-items: center;
-    gap: clamp(32px, 6vw, 60px);
-    animation: providers-scroll 30s linear infinite;
     width: max-content;
-    /* Small inline padding so the first/last logo isn\u2019t glued to the
-       fade-out edge on small screens. */
-    padding-inline: 16px;
+    animation: providers-scroll 48s linear infinite;
   }
+  .providers-marquee:hover .providers-track { animation-play-state: paused; }
+  /* A margin, not a gap, so each set is exactly a third of the row and the
+     loop has no jump. */
+  .providers-tile {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 240px;
+    height: 150px;
+    margin-right: 20px;
+    background-color: #ffffff;
+    border-radius: 28px;
+    box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
+  }
+  /* Shown at the size the logos were supplied; any bigger and they blur. */
+  .providers-tile img { display: block; height: auto; }
+  @keyframes providers-scroll {
+    to { transform: translateX(-33.3333%); }
+  }
+  @media (max-width: 734px) {
+    .providers-head { margin-bottom: 8px; }
+    .providers-tile { width: 200px; height: 126px; margin-right: 16px; }
+  }
+  /* No movement: swipe the row instead. */
   @media (prefers-reduced-motion: reduce) {
     .providers-track { animation: none; }
-  }
-  .providers-track img {
-    height: clamp(130px, 20vw, 210px);
-    width: clamp(130px, 20vw, 210px);
-    object-fit: contain;
-    flex-shrink: 0;
-  }
-  @keyframes providers-scroll {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
+    .providers-marquee { overflow-x: auto; }
   }
 </style>

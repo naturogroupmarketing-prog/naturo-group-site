@@ -1,5 +1,6 @@
 ---
 import { site, ctaPrimary, ctaPhone } from '../data/site';
+import HeroDots from './HeroDots.astro';
 
 const slides = [
   '/images/hero-cleaner-kitchen.webp',
@@ -64,6 +65,9 @@ const slides = [
     </div>
   </div>
 </section>
+<!-- The octopus clip lasts 6.6s; the next slide starts fading in at 6.3s, so
+     the clip never sits frozen on its last frame. -->
+<HeroDots holds={[8000, 6300, 8000]} labels={['cleaner in the kitchen', 'octopus', 'cleaner at the bookshelf']} />
 
 <style>
   .hero {
@@ -229,42 +233,14 @@ const slides = [
     pointer-events: none;
   }
 
-  /* ------------------------------------------------------------------
-     Hero crossfade.
-
-     The slides are stacked, so the obvious approach — every slide runs
-     the same fade on a staggered delay — leaves a gap: mid-crossfade
-     both layers sit near 50% opacity, and stacked alpha compositing
-     means coverage is only 1-(1-.5)(1-.5) = 75%. Measured on the old
-     version it bottomed out at 69%, so the page background bled through
-     three times a loop. The overlay is transparent over the right of
-     the hero, so that read as a white flash every ~5s.
-
-     Fix: keep something fully opaque at all times. Slide 1 is the
-     permanent base; slide 2 fades in on top of it; slide 3 fades in on
-     top of that; then slide 3 fades back out to reveal slide 1 again.
-     Slide 2 is reset to 0 while it sits hidden beneath an opaque slide
-     3, so the reset is never seen. Coverage stays at exactly 1 for the
-     whole loop, which is what makes the fades read as smooth.
-
-     Timings assume the 3 slides above on a 22.3s loop: the two pictures
-     hold alone for 6.5s each, every crossfade is 1.5s, and slide 3 starts
-     fading in 6.3s into the 6.6s octopus clip, so the clip never sits
-     frozen on its last frame. If these change, update LOOP and START in
-     the script below to match.
-     ------------------------------------------------------------------ */
+  /* The crossfade itself is run by HeroDots.astro. */
   .hero-slide {
     position: absolute;
     inset: 0;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    opacity: 0;
   }
-  /* Base layer — always visible. The layers above hide it when opaque,
-     and it's what slide 3 fades back to at the end of the loop. Also
-     means the correct image is painted on first load, with no flash. */
-  .hero-slide:nth-child(1) { opacity: 1; }
   /* Slide 3, the bookshelf: keep the floor, her shoes and the cat in frame,
      with a little extra shade behind the text on this slide only (the gold
      frame, table and books sit right under the headline and tagline). */
@@ -306,33 +282,6 @@ const slides = [
       background: radial-gradient(ellipse 90% 30% at 30% 66%, rgba(22, 32, 48, 0.74) 0%, rgba(22, 32, 48, 0.52) 60%, rgba(22, 32, 48, 0) 100%);
     }
   }
-  .hero-slide:nth-child(2),
-  .hero-slide:nth-child(3) {
-    animation-duration: 22.3s;
-    animation-iteration-count: infinite;
-    animation-timing-function: ease-in-out;
-    will-change: opacity;
-  }
-  .hero-slide:nth-child(2) { animation-name: heroSlide2; }
-  .hero-slide:nth-child(3) { animation-name: heroSlide3; }
-
-  @keyframes heroSlide2 {
-    0%, 29.148%  { opacity: 0; }  /* 0-6.5s   slide 1 showing alone */
-    35.874%      { opacity: 1; }  /* 8.0s     faded in over slide 1 */
-    64.126%      { opacity: 1; }  /* 14.3s    slide 3 now covers it */
-    64.798%, 100%{ opacity: 0; }  /* reset while hidden underneath */
-  }
-  @keyframes heroSlide3 {
-    0%, 57.399%  { opacity: 0; }  /* 12.8s */
-    64.126%      { opacity: 1; }  /* 14.3s    faded in over slide 2 */
-    93.274%      { opacity: 1; }  /* 20.8s */
-    100%         { opacity: 0; }  /* 22.3s    faded out to slide 1 */
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .hero-slide { animation: none; }
-    .hero-slide:nth-child(1) { opacity: 1; }
-  }
-
   /* Slide 2 plays the octopus opening and ending of the reel, joined. The slide's
      background still shows underneath until the clip is ready (and on
      reduced-motion / data-saver, where the clip is never loaded). */
@@ -375,72 +324,36 @@ const slides = [
 </style>
 
 <script>
-  // Plays the octopus clip in slide 2, restarted each time that slide starts
-  // to fade in (6.5s into the 22.3s loop — see the keyframes above).
+  // Plays the octopus clip each time slide 2 comes up (HeroDots.astro sends
+  // these events). Until it has downloaded, the slide's still picture shows.
   const video = document.querySelector<HTMLVideoElement>('.hero-video');
   const slide = video?.parentElement;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const saveData = (navigator as any).connection?.saveData === true;
 
-  if (video && slide && !reduced && !saveData && typeof slide.getAnimations === 'function') {
-    const LOOP = 22300;
-    const START = 6500;
-    let timer: number | undefined;
-
-    const play = () => {
-      if (video.readyState < 3) return; // not downloaded yet: the still shows this time
+  if (video && slide && !reduced && !saveData) {
+    slide.addEventListener('slide:show', () => {
+      if (video.readyState < 3) return;
       video.currentTime = 0;
-      video.play().then(() => {
-        video.classList.add('is-playing');
-      }).catch(() => {});
-    };
-
-    // Where the slideshow is in its 22.3s loop, read from the CSS animation itself
-    // so the clip can never drift out of step with the crossfade.
-    const phase = () => {
-      const anim = slide.getAnimations()[0];
-      return anim && anim.currentTime != null ? Number(anim.currentTime) % LOOP : null;
-    };
-
-    const schedule = () => {
-      window.clearTimeout(timer);
-      const now = phase();
-      if (now == null) return;
-      let wait = START - now;
-      if (wait <= 0) wait += LOOP;
-      timer = window.setTimeout(check, wait);
-    };
-
-    const check = () => {
-      const now = phase();
-      if (now == null) return;
-      const late = now - START;
-      if (late >= -60 && late < 500) {
-        play();
-        timer = window.setTimeout(schedule, 1000);
-      } else {
-        schedule(); // slideshow was paused or throttled: wait for the next turn
-      }
-    };
-
-    const start = () => {
-      video.muted = true;
-      video.src = (window.matchMedia('(max-width: 640px)').matches ? video.dataset.tall : video.dataset.wide) || '';
-      video.load();
-      schedule();
-    };
-
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) {
-        // Back to the still picture until the slide's next turn.
-        window.clearTimeout(timer);
-        video.pause();
-        video.classList.remove('is-playing');
-      } else schedule();
+      video.classList.add('is-playing');
+      video.play().catch(() => video.classList.remove('is-playing'));
+    });
+    slide.addEventListener('slide:hide', () => {
+      video.pause();
+      video.classList.remove('is-playing');
+    });
+    slide.addEventListener('slide:pause', () => video.pause());
+    slide.addEventListener('slide:resume', () => {
+      if (video.classList.contains('is-playing') && !video.ended) video.play().catch(() => {});
     });
 
     // Fetch the clip only after the page itself has loaded.
-    if (document.readyState === 'complete') start();
-    else window.addEventListener('load', start, { once: true });
+    const load = () => {
+      video.muted = true;
+      video.src = (window.matchMedia('(max-width: 640px)').matches ? video.dataset.tall : video.dataset.wide) || '';
+      video.load();
+    };
+    if (document.readyState === 'complete') load();
+    else window.addEventListener('load', load, { once: true });
   }
 </script>

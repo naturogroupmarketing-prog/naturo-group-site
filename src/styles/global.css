@@ -417,7 +417,7 @@ section {
     gap: 8px;
   }
   /* Inside a panel there is less room. */
-  body :is(.founder-ctas, .finalcta-ctas, .experience-ctas, .bookcta-ctas, .sixty-ctas)[class] {
+  body :is(.founder-ctas, .experience-ctas, .bookcta-ctas, .sixty-ctas)[class] {
     --pair-font: 12px;
     --pair-gap: 6px;
     --pair-pad: 12px;
@@ -425,7 +425,6 @@ section {
     gap: 6px;
   }
   body .founder-ctas[class] { margin-right: -20px; }
-  body .finalcta-ctas[class] { margin-inline: -20px; }
   body .footer-ctas[class] { width: auto; }
   body :is(.hero-cta-stack, .svc-hero-cta-stack, .ct-hero-ctas, .ph-ctas, .experience-ctas, .founder-ctas, .bookcta-ctas, .sixty-ctas, .finalcta-ctas, .footer-ctas)[class] > a[href][class] {
     gap: var(--pair-gap);

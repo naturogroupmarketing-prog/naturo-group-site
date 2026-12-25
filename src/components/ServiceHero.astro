@@ -14,6 +14,8 @@ interface Props {
 const { eyebrow = '', heading, tagline, primaryCta } = Astro.props;
 const place = Astro.url.pathname.includes('geelong')
   ? { src: '/images/suburbs/house-cleaning-geelong.jpg', label: 'Geelong waterfront bollards' }
+  : Astro.url.pathname.includes('port-macquarie')
+  ? { src: '/images/suburbs/cleaners-port-macquarie.jpg', label: 'Town Beach, Port Macquarie' }
   : undefined;
 ---
 

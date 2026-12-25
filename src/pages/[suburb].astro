@@ -140,19 +140,19 @@ const mapEmbedSrc =
   suburb.mapEmbedSrc ??
   `https://www.google.com/maps?q=${encodeURIComponent(`${suburb.name}, ${suburb.state}, Australia`)}&output=embed`;
 
-// Human-readable "Last updated" label. Only rendered when the suburb
-// actually declares contentUpdated — see the field's note in suburbs.ts on
-// why we never fall back to the build date.
+// The area's own photo, shown as the second hero slide.
+const townPhotos: Record<string, { src: string; label: string }> = {
+  'house-cleaners-port-macquarie': { src: '/images/suburbs/cleaners-port-macquarie.jpg', label: 'Town Beach, Port Macquarie' },
+  'cleaners-byron-bay': { src: '/images/suburbs/cleaners-byron-bay.jpg', label: 'Cape Byron Lighthouse, Byron Bay' },
+};
+const townPhoto = /Geelong|Bellarine|Surf Coast/.test(suburb.region)
+  ? { src: '/images/suburbs/house-cleaning-geelong.jpg', label: 'Geelong waterfront bollards' }
+  : townPhotos[suburb.slug];
+
+// For schema dateModified only: the visible "Last updated" line was removed on
+// 25 Dec 2026 (owner). Never falls back to the build date, see suburbs.ts.
 // A not-yet page's wording changed when the notice went on, so it carries that date.
 const updatedISO = isNotYetServed(suburb.slug) ? '2026-11-22' : suburb.contentUpdated;
-const updatedLabel = updatedISO
-  ? new Date(`${updatedISO}T00:00:00Z`).toLocaleDateString('en-AU', {
-      day: 'numeric',
-      month: 'long',
-      year: 'numeric',
-      timeZone: 'UTC',
-    })
-  : null;
 
 // Some suburbs share a name with their region (Geelong sits in "Geelong &
 // Bellarine"), which made the answer block read "in Geelong, Geelong &
@@ -371,7 +371,7 @@ const schema = [
     tagline={notYet ? `We don't have cleaners in ${suburb.name} yet. Leave your details and we'll let you know if we start here.` : suburb.hero.tagline}
     primary={notYet ? { ...ctaPrimary, text: 'Register your interest', quote: true } : undefined}
     secondary={notYet ? null : undefined}
-    place={/Geelong|Bellarine|Surf Coast/.test(suburb.region) ? { src: '/images/suburbs/house-cleaning-geelong.jpg', label: 'Geelong waterfront bollards' } : undefined}
+    place={townPhoto}
     imageAlt={`NATURO GROUP cleaner in a kitchen, house cleaning in ${suburb.name}`}
   />
 
@@ -388,11 +388,6 @@ const schema = [
         <li class="crumbs-item crumbs-region">{suburb.region}</li>
         <li class="crumbs-item" aria-current="page">{suburb.name}</li>
       </ol>
-      {updatedLabel && (
-        <p class="crumbs-updated">
-          Last updated <time datetime={updatedISO}>{updatedLabel}</time>
-        </p>
-      )}
     </div>
   </nav>
 
@@ -642,20 +637,6 @@ const schema = [
   }
   /* The region tier is a label, not a link — it has no page of its own. */
   .crumbs-region { color: #6e6e73; }
-  .crumbs .container-site {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px 16px;
-  }
-  .crumbs-updated {
-    margin: 0;
-    font-family: var(--font-sans);
-    font-size: 12px;
-    font-weight: 400;
-    color: #6e6e73;
-  }
   @media (max-width: 480px) {
     .crumbs { padding: 12px 0; }
     .crumbs-list { font-size: 12px; gap: 6px; }

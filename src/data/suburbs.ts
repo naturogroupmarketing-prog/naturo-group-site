@@ -1,4 +1,3 @@
-import { ratingsVerifiedOn, verifiedRatings } from './site';
 // Single source of truth for every suburb / location landing page.
 // Each entry powers /src/pages/[suburb].astro via getStaticPaths().
 // Slugs MUST match those in src/data/site.ts → footerLocations so the footer
@@ -110,12 +109,12 @@ export interface Suburb {
   phoneHref?: string;
   /**
    * ISO date (YYYY-MM-DD) this suburb's own copy was last genuinely
-   * rewritten — NOT the last build. Drives the visible "Last updated" line
-   * and schema dateModified.
+   * rewritten — NOT the last build. Drives schema dateModified and the
+   * sitemap lastmod.
    *
    * Only set this when the page's actual content changed. Google treats a
    * date that moves without the content moving as a spam signal, so the
-   * field stays undefined (and the line stays hidden) rather than
+   * field stays undefined rather than
    * defaulting to the build timestamp.
    */
   contentUpdated?: string;
@@ -138,9 +137,9 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning', 'Port Macquarie'],
-      // The one line an ad-clicker reads under the H1. The PMQ ads promise this
-      // rating, so it must be on the page — and it must be the verified figure.
-      tagline: `Rated ${verifiedRatings.portMacquarie!.ratingValue}/5 from ${verifiedRatings.portMacquarie!.reviewCount} Google reviews, as at ${ratingsVerifiedOn}`,
+      // Same line as the home page (owner, 25 Dec 2026). The PMQ ads, paused
+      // 20 Dec 2026, quote the Google rating: it is in the reviews section.
+      tagline: 'Trusted, Trained and Thorough',
     },
     intro: {
       kicker: 'House cleaning in Port Macquarie',

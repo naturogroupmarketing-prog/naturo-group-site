@@ -1785,7 +1785,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Byron Bay',
-      h2: 'Best house cleaning in Byron Bay & the Northern Rivers',
+      h2: 'House cleaning in Byron Bay & the Northern Rivers',
       paragraphs: [
         'Byron Bay homes blend beach lifestyle with high-end finishes \u2014 polished concrete floors, recycled timber, salt-exposed glass and outdoor living spaces that take a beating from sand and sun. NATURO GROUP\u2019s Byron cleaners use plant-based, non-toxic products that match the values of the community and protect the natural materials in your home.',
         'From Wategos and Suffolk Park to Belongil, Tallow Beach and Ewingsdale, our trained, police-checked team services owner-occupied homes, holiday lets, surf retreats and short-stay properties across the Byron Shire \u2014 with the consistency that demanding turnovers and Airbnb reviews require.',
@@ -1858,7 +1858,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning on the Central Coast',
-      h2: 'Best house cleaning across the Central Coast',
+      h2: 'House cleaning across the Central Coast',
       paragraphs: [
         'The Central Coast is a region of beaches, lakes and family suburbs an hour north of Sydney. Homes here range from waterfront houses around Brisbane Water to weatherboard cottages in older Gosford streets and modern builds in growth corridors like Warnervale and Hamlyn Terrace. NATURO GROUP\u2019s Central Coast team uses eco-friendly products that are safe for the lake catchments and gentle on coastal finishes.',
         'From Gosford and Terrigal to Avoca Beach, Woy Woy, The Entrance and Tuggerah, our trained, police-checked cleaners service family homes, holiday rentals and retirement villages \u2014 with the reliability busy commuter households need.',
@@ -1936,7 +1936,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Lismore',
-      h2: 'Best house cleaning in Lismore & the Northern Rivers',
+      h2: 'House cleaning in Lismore & the Northern Rivers',
       paragraphs: [
         'Lismore is a green, river-fed regional city with a strong arts and university community \u2014 and a recent flood history that has changed the way locals think about homes, materials and recovery. NATURO GROUP\u2019s Lismore cleaners use plant-based products that are gentle on freshly renovated joinery, polished concrete and replaced subfloors.',
         'From the CBD heritage streetscape to Goonellabah, North Lismore and East Lismore, our trained, police-checked team services owner-occupied homes, student rentals and aged-care residences \u2014 with the empathy this community deserves.',
@@ -2014,7 +2014,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Newcastle',
-      h2: 'Best house cleaning in Newcastle & the Hunter',
+      h2: 'House cleaning in Newcastle & the Hunter',
       paragraphs: [
         'Newcastle homes range from heritage terraces in Cooks Hill and The Hill to modern apartments along the harbour and family houses out through Adamstown, Charlestown and New Lambton. NATURO GROUP\u2019s Newcastle cleaners use eco-friendly products that are kind to coastal finishes, period detail and the people who live with them.',
         'From Newcastle East and Merewether to Hamilton, Mayfield and the Junction, our trained, police-checked team services apartments, family homes and rental turnovers \u2014 with the consistency a working harbour city expects.',
@@ -2092,7 +2092,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Sutherland',
-      h2: 'Best house cleaning in Sutherland & the Shire',
+      h2: 'House cleaning in Sutherland & the Shire',
       paragraphs: [
         'Sutherland Shire wraps from Cronulla\u2019s surf beaches across the Georges River to the Royal National Park \u2014 a region of family suburbs, weatherboard cottages, modern townhouses and harbour-edge homes. NATURO GROUP\u2019s Shire cleaners use eco-friendly products that are safe for the kids, the dog and the koi pond.',
         'From Sutherland and Miranda to Cronulla, Caringbah, Engadine and Gymea, our trained, police-checked team services family homes, units and downsizers \u2014 with the consistency local Shire households expect.',
@@ -2170,7 +2170,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Sydney',
-      h2: 'Best house cleaning across Sydney',
+      h2: 'House cleaning across Sydney',
       paragraphs: [
         'Sydney homes span everything from inner-city apartments in Surry Hills and Pyrmont to harbourside terraces in Balmain and family houses across the Hills, the Inner West and the Eastern Suburbs. NATURO GROUP\u2019s Sydney cleaners use eco-friendly products that suit dense apartment living and protect period finishes alike.',
         'From the CBD and North Sydney to Parramatta, Bondi, the Inner West and the Northern Beaches, our trained, police-checked team services apartments, family homes and end-of-lease handovers \u2014 with the reliability a city this size demands.',
@@ -2244,7 +2244,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Tweed Heads',
-      h2: 'Best house cleaning in Tweed Heads & the Tweed Coast',
+      h2: 'House cleaning in Tweed Heads & the Tweed Coast',
       paragraphs: [
         'Tweed Heads sits right on the NSW\u2013QLD border, where the Tweed River meets the Pacific. Homes here mix high-rise apartments along the river, beachside houses through Kingscliff and Cabarita, and rural-residential blocks in the green Tweed hinterland. NATURO GROUP\u2019s Tweed cleaners use eco-friendly products that are kind to the river, the ocean and the people who live by them.',
         'From Tweed Heads and Banora Point to Kingscliff, Pottsville, Cabarita and Murwillumbah, our trained, police-checked team services holiday rentals, retiree apartments and family homes \u2014 with the consistency cross-border living demands.',
@@ -2322,7 +2322,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Parramatta',
-      h2: 'Best house cleaning in Parramatta & Western Sydney',
+      h2: 'House cleaning in Parramatta & Western Sydney',
       paragraphs: [
         'Parramatta is Sydney\u2019s second CBD \u2014 a fast-growing river city of high-rise apartments, restored Victorian terraces and family suburbs out through North Parramatta, Westmead and Harris Park. NATURO GROUP\u2019s Parramatta cleaners use eco-friendly products that suit small apartments, modern townhouses and heritage homes alike.',
         'From the Parramatta CBD and Westmead to Harris Park, Granville, Rosehill and North Parramatta, our trained, police-checked team services apartments, family homes and end-of-lease handovers \u2014 with the consistency a working professional city expects.',
@@ -2396,7 +2396,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Wollongong',
-      h2: 'Best house cleaning in Wollongong & the Illawarra',
+      h2: 'House cleaning in Wollongong & the Illawarra',
       paragraphs: [
         'Wollongong sits between the Illawarra escarpment and the Pacific, a coastal city of beach suburbs, university student housing and family neighbourhoods stretching from Helensburgh to Shellharbour. NATURO GROUP\u2019s Wollongong cleaners use eco-friendly products that are gentle on coastal finishes and safe for the catchment.',
         'From North Wollongong and Wollongong CBD to Thirroul, Bulli, Corrimal, Figtree and Mount Keira, our trained, police-checked team services family homes, student rentals and apartments \u2014 with the reliability locals expect.',
@@ -2474,7 +2474,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning on the Northern Beaches',
-      h2: 'Best house cleaning across the Northern Beaches',
+      h2: 'House cleaning across the Northern Beaches',
       paragraphs: [
         'Sydney\u2019s Northern Beaches stretch 30km from Manly to Palm Beach \u2014 a peninsula of surf beaches, leafy headlands and homes that range from beachfront houses on Avalon to Federation cottages in Newport. NATURO GROUP\u2019s Northern Beaches cleaners use eco-friendly products that protect the Pittwater catchment and the lifestyle you live by it.',
         'From Manly and Dee Why to Collaroy, Mona Vale, Avalon, Newport and Palm Beach, our trained, police-checked team services family homes, holiday lets and harbourside houses \u2014 with the consistency this stretch of coast expects.',
@@ -2548,7 +2548,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning on the Eastern Beaches',
-      h2: 'Best house cleaning across Sydney\u2019s Eastern Beaches',
+      h2: 'House cleaning across Sydney\u2019s Eastern Beaches',
       paragraphs: [
         'Sydney\u2019s Eastern Beaches run from Bondi south through Bronte, Tamarama and Coogee to Maroubra \u2014 a string of headlands, ocean pools and dense apartment blocks within walking distance of the surf. NATURO GROUP\u2019s Eastern Beaches cleaners use eco-friendly products that suit small-footprint apartments and the saltwater finishes that come with them.',
         'From Bondi and Bronte to Tamarama, Clovelly, Coogee and Maroubra, our trained, police-checked team services apartments, terrace houses and end-of-lease handovers \u2014 with the consistency a transient, beach-loving community expects.',
@@ -2622,7 +2622,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Bondi',
-      h2: 'Best house cleaning in Bondi & the Eastern Suburbs',
+      h2: 'House cleaning in Bondi & the Eastern Suburbs',
       paragraphs: [
         'Bondi is dense, salty and stylish \u2014 a postcode of art-deco apartments, beachfront houses and renovated terraces between Bondi Junction and the Icebergs. NATURO GROUP\u2019s Bondi cleaners use eco-friendly products that suit small apartments, sensitive guests and the iconic stretch of ocean at the end of the street.',
         'From Bondi Beach and North Bondi to Tamarama, Bronte, Bondi Junction and Bellevue Hill, our trained, police-checked team services apartments, terrace houses, holiday lets and end-of-lease properties \u2014 with the speed and consistency this market expects.',
@@ -2696,7 +2696,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Manly',
-      h2: 'Best house cleaning in Manly & the Northern Beaches',
+      h2: 'House cleaning in Manly & the Northern Beaches',
       paragraphs: [
         'Manly is the gateway to Sydney\u2019s Northern Beaches \u2014 a peninsula of beachfront apartments, Federation cottages and renovated terraces a ferry ride from the CBD. NATURO GROUP\u2019s Manly cleaners use eco-friendly products that suit beachside living and the small-footprint apartments that come with it.',
         'From Manly Beach and Shelly Beach to Fairlight, Balgowlah, Seaforth and Freshwater, our trained, police-checked team services apartments, family homes, holiday lets and end-of-lease properties \u2014 with the reliability ferry-commuter life demands.',
@@ -2774,7 +2774,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Mosman',
-      h2: 'Best house cleaning in Mosman & the Lower North Shore',
+      h2: 'House cleaning in Mosman & the Lower North Shore',
       paragraphs: [
         'Mosman is a leafy harbourside suburb of Federation homes, contemporary architectural builds and high-end apartments overlooking Sydney Harbour and Middle Harbour. NATURO GROUP\u2019s Mosman cleaners use eco-friendly products that protect natural-stone benchtops, marble bathrooms and the harbour catchment they back onto.',
         'From Mosman Junction and Beauty Point to Balmoral, Clifton Gardens and The Spit, our trained, police-checked team services premium homes, harbourfront houses and apartments \u2014 with the discretion and consistency the suburb expects.',
@@ -2848,7 +2848,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Hunters Hill',
-      h2: 'Best house cleaning in Hunters Hill & the Lower North Shore',
+      h2: 'House cleaning in Hunters Hill & the Lower North Shore',
       paragraphs: [
         'Hunters Hill is the oldest garden suburb in Australia \u2014 a leafy peninsula of sandstone heritage homes, restored Victorian villas and contemporary architectural builds wrapped by the Lane Cove and Parramatta Rivers. NATURO GROUP\u2019s Hunters Hill cleaners use eco-friendly products that protect heritage timber, sandstone and the river catchment.',
         'From Hunters Hill village and Woolwich to Henley, Gladesville and Boronia Park, our trained, police-checked team services heritage homes, apartments and family houses \u2014 with the care heritage features demand.',
@@ -2926,7 +2926,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Vaucluse',
-      h2: 'Best house cleaning in Vaucluse & the Eastern Suburbs',
+      h2: 'House cleaning in Vaucluse & the Eastern Suburbs',
       paragraphs: [
         'Vaucluse is one of Sydney\u2019s most prestigious harbourside addresses \u2014 a suburb of architectural homes, sandstone walls and gardens overlooking Sydney Harbour and the South Head approaches. NATURO GROUP\u2019s Vaucluse cleaners use eco-friendly products that protect natural stone, marble, premium joinery and the harbour catchment they back onto.',
         'From Vaucluse village and Watsons Bay to Rose Bay, Bellevue Hill and Dover Heights, our trained, police-checked team services premium homes, harbourfront houses and apartments \u2014 with the discretion and consistency the postcode demands.',
@@ -3003,7 +3003,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Brisbane',
-      h2: 'Best house cleaning across Brisbane',
+      h2: 'House cleaning across Brisbane',
       paragraphs: [
         'Brisbane homes range from Queenslander cottages with timber floors and breezeways to inner-city apartments along the river and modern family houses across the suburbs. NATURO GROUP\u2019s Brisbane cleaners use eco-friendly products that suit the subtropical climate, polished timber and the river catchment.',
         'From the CBD and South Bank to West End, New Farm, Paddington, Toowong and Bulimba, our trained, police-checked team services apartments, Queenslanders and family homes \u2014 with the consistency a fast-growing capital demands.',
@@ -3081,7 +3081,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Cairns',
-      h2: 'Best house cleaning in Cairns & Far North Queensland',
+      h2: 'House cleaning in Cairns & Far North Queensland',
       paragraphs: [
         'Cairns sits on the doorstep of the Great Barrier Reef and the Daintree \u2014 a tropical city of high-rise apartments, beachside houses through the Northern Beaches and rainforest-edge homes in the foothills. NATURO GROUP\u2019s Cairns cleaners use reef-safe, plant-based products that handle the humidity and protect the World Heritage waters next door.',
         'From the Cairns CBD and the Esplanade to Trinity Beach, Palm Cove, Edge Hill, Whitfield and Smithfield, our trained, police-checked team services apartments, family homes and short-stay properties \u2014 with the consistency a tropical tourist city expects.',
@@ -3159,7 +3159,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning on the Gold Coast',
-      h2: 'Best house cleaning across the Gold Coast',
+      h2: 'House cleaning across the Gold Coast',
       paragraphs: [
         'The Gold Coast is 70km of beaches, high-rise apartments, canal estates and hinterland villages \u2014 from Coolangatta in the south to Hope Island in the north. NATURO GROUP\u2019s Gold Coast cleaners use eco-friendly products that suit beachside apartments, salt-air glass and the canals you live on.',
         'From Surfers Paradise and Broadbeach to Burleigh Heads, Palm Beach, Mermaid Beach, Robina and Coolangatta, our trained, police-checked team services apartments, beach houses, holiday lets and family homes \u2014 with the speed busy turnover seasons demand.',
@@ -3237,7 +3237,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Ipswich',
-      h2: 'Best house cleaning in Ipswich & the West Moreton',
+      h2: 'House cleaning in Ipswich & the West Moreton',
       paragraphs: [
         'Ipswich is one of Queensland\u2019s oldest cities \u2014 a fast-growing river city of heritage timber houses, contemporary family suburbs and rural-residential blocks 40 minutes west of Brisbane. NATURO GROUP\u2019s Ipswich cleaners use eco-friendly products that suit Queenslander timber, modern builds and the Bremer River catchment.',
         'From central Ipswich to Booval, Karalee, Ripley, Springfield and Yamanto, our trained, police-checked team services family homes, rentals and end-of-lease properties \u2014 with the reliability fast-growth corridors demand.',
@@ -3315,7 +3315,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning on the Sunshine Coast',
-      h2: 'Best house cleaning across the Sunshine Coast',
+      h2: 'House cleaning across the Sunshine Coast',
       paragraphs: [
         'The Sunshine Coast stretches from Caloundra to Noosa \u2014 a region of beach suburbs, hinterland villages and modern family estates. NATURO GROUP\u2019s Sunshine Coast cleaners use eco-friendly products that protect coastal finishes, the marine park and the people who love them both.',
         'Our Sunshine Coast cleaners travel up to about 50 kilometres, which takes in the coast from Caloundra to Noosa Heads and the hinterland behind it. If you are not sure whether your street is inside that, ask us and we will tell you. Our trained, police-checked team services beach houses, family homes and holiday lets \u2014 with the consistency busy turnover seasons demand.',
@@ -3393,7 +3393,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Toowoomba',
-      h2: 'Best house cleaning in Toowoomba & the Darling Downs',
+      h2: 'House cleaning in Toowoomba & the Darling Downs',
       paragraphs: [
         'Toowoomba sits on the edge of the Great Dividing Range \u2014 the \u201cGarden City\u201d of Queensland, with heritage Federation homes, Queenslander cottages and modern family suburbs spread across a 700m-elevation plateau. NATURO GROUP\u2019s Toowoomba cleaners use eco-friendly products that protect period detail and suit the cooler highland climate.',
         'From central Toowoomba and East Toowoomba to Rangeville, Centenary Heights, Glenvale and Highfields, our trained, police-checked team services family homes, rentals and aged-care residences \u2014 with the reliability locals expect.',
@@ -3471,7 +3471,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Townsville',
-      h2: 'Best house cleaning in Townsville & North Queensland',
+      h2: 'House cleaning in Townsville & North Queensland',
       paragraphs: [
         'Townsville is North Queensland\u2019s biggest city \u2014 a tropical port and garrison town anchored by Castle Hill, The Strand and the gateway to Magnetic Island. Homes range from Queenslanders in North Ward to modern family houses in Annandale, Kirwan and Mount Louisa. NATURO GROUP\u2019s Townsville cleaners use eco-friendly products that handle the dry-tropics climate and protect the reef next door.',
         'From North Ward and the Strand to Annandale, Kirwan, Mount Louisa, Idalia and Aitkenvale, our trained, police-checked team services family homes, defence-housing properties and short-stay apartments \u2014 with the consistency garrison-town life demands.',
@@ -3553,7 +3553,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Melbourne',
-      h2: 'Best house cleaning across Melbourne',
+      h2: 'House cleaning across Melbourne',
       paragraphs: [
         'Melbourne homes span everything from CBD apartments and Carlton terraces to bayside houses in Brighton and family suburbs across the east, north and south-east. NATURO GROUP\u2019s Melbourne cleaners use eco-friendly products that suit period detail, modern apartments and the four-seasons-in-a-day climate.',
         'From the CBD and South Yarra to Richmond, Fitzroy, Brighton, Hawthorn, Brunswick and St Kilda, our trained, police-checked team services apartments, terraces and family homes \u2014 with the consistency a city this size demands.',
@@ -3733,7 +3733,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Torquay',
-      h2: 'Best house cleaning in Torquay & the Surf Coast',
+      h2: 'House cleaning in Torquay & the Surf Coast',
       paragraphs: [
         'Torquay is the gateway to the Great Ocean Road — a vibrant surf town of beach houses, holiday lets and permanent family homes that take on salt air, sand and summer crowds. NATURO GROUP\'s local Torquay cleaners use eco-friendly, non-toxic products that protect timber decking, natural stone and the coastal finishes that Surf Coast homes are known for.',
         'From the Torquay CBD and Zeally Bay to Jan Juc, Bells Beach and the surrounding Surf Coast Shire, our trained, police-checked team services owner-occupied homes, short-stay properties and end-of-lease rentals — with the reliability and discretion that Surf Coast living demands.',
@@ -3807,7 +3807,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Ocean Grove',
-      h2: 'Best house cleaning in Ocean Grove & the Bellarine',
+      h2: 'House cleaning in Ocean Grove & the Bellarine',
       paragraphs: [
         'Ocean Grove is one of the Bellarine Peninsula\'s most popular seaside towns — a relaxed community of beach houses, new family estates and holiday properties that sit between the ocean and the Barwon River. NATURO GROUP\'s local cleaners use eco-friendly products that suit the natural materials and coastal lifestyle of Ocean Grove homes.',
         'From the Ocean Grove township and The Bluff to Wallington and Collendina, our trained, police-checked team services family homes, short-stay rentals and end-of-lease properties — with the consistency and care that Bellarine living deserves.',
@@ -3881,7 +3881,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Barwon Heads',
-      h2: 'Best house cleaning in Barwon Heads & surrounds',
+      h2: 'House cleaning in Barwon Heads & surrounds',
       paragraphs: [
         'Barwon Heads is one of Victoria\'s most charming coastal villages — a tight-knit community of beach cottages, holiday homes and permanent residences at the mouth of the Barwon River. NATURO GROUP\'s local cleaners bring eco-friendly, non-toxic products that respect the natural environment and the character of Barwon Heads homes.',
         'From the village centre and Thirteenth Beach to Bridge Road and the surrounding estuary, our trained, police-checked team services family homes, holiday lets and short-stay properties with care and consistency.',
@@ -3951,7 +3951,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Drysdale',
-      h2: 'Best house cleaning in Drysdale & the Bellarine',
+      h2: 'House cleaning in Drysdale & the Bellarine',
       paragraphs: [
         'Drysdale is the commercial and community hub of the Bellarine Peninsula — a growing town of established family homes, new estates and properties that attract both long-term residents and retirees relocating from Melbourne and Geelong. NATURO GROUP\'s cleaners use eco-friendly products suited to the mix of older period homes and modern builds across Drysdale and Clifton Springs.',
         'Our trained, police-checked team services homes across Drysdale, Clifton Springs, Portarlington and surrounding Bellarine townships — with flexible scheduling and a consistent team you can trust.',
@@ -4021,7 +4021,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Leopold',
-      h2: 'Best house cleaning in Leopold & surrounds',
+      h2: 'House cleaning in Leopold & surrounds',
       paragraphs: [
         'Leopold sits at the gateway to the Bellarine Peninsula — a fast-growing suburb of modern family homes, established streets and new estates that connect Geelong to Ocean Grove, Barwon Heads and Drysdale. NATURO GROUP\'s cleaners use eco-friendly, non-toxic products suited to the modern homes and family lifestyle that Leopold is known for.',
         'Our trained, police-checked team services homes across Leopold, Wallington and the surrounding Bellarine — with flexible weekly, fortnightly or one-off cleaning schedules that fit around busy family routines.',
@@ -4091,7 +4091,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Jan Juc',
-      h2: 'Best house cleaning in Jan Juc & the Surf Coast',
+      h2: 'House cleaning in Jan Juc & the Surf Coast',
       paragraphs: [
         'Jan Juc is a laid-back surf suburb tucked between Torquay and Bells Beach — a relaxed community of beach houses, family homes and holiday properties that attract surfers, families and weekenders from Melbourne. NATURO GROUP\'s local cleaners use eco-friendly products that suit the coastal lifestyle and the natural materials common in Jan Juc homes.',
         'Our trained, police-checked team services homes across Jan Juc and the broader Surf Coast — with consistent, reliable cleaning that fits the way you live.',
@@ -5776,7 +5776,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Ballarat',
-      h2: 'Best house cleaning in Ballarat & the Central Highlands',
+      h2: 'House cleaning in Ballarat & the Central Highlands',
       paragraphs: [
         'Ballarat is one of Victoria\u2019s great regional cities \u2014 a gold-rush town turned thriving regional centre, with heritage Victorian homes, restored cottages around Lake Wendouree and modern family suburbs in Alfredton, Lucas and Sebastopol. NATURO GROUP\u2019s Ballarat cleaners use eco-friendly products that protect period joinery and suit the cooler highland climate.',
         'From central Ballarat and Lake Wendouree to Alfredton, Lucas, Sebastopol, Mount Pleasant and Wendouree, our trained, police-checked team services heritage homes, family houses and rentals \u2014 with the reliability locals expect.',
@@ -5854,7 +5854,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Dandenong',
-      h2: 'Best house cleaning in Dandenong & the South-East',
+      h2: 'House cleaning in Dandenong & the South-East',
       paragraphs: [
         'Dandenong is the multicultural heart of Melbourne\u2019s south-east \u2014 a fast-growing city of weatherboard family homes, brick veneer suburban houses and modern townhouses on the doorstep of the Dandenong Ranges. NATURO GROUP\u2019s Dandenong cleaners use eco-friendly products that suit busy multigenerational households and the family pets that come with them.',
         'From Dandenong CBD and Dandenong North to Noble Park, Springvale, Keysborough and Endeavour Hills, our trained, police-checked team services family homes, rentals and aged-care residences \u2014 with the consistency locals expect.',
@@ -5932,7 +5932,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Mornington',
-      h2: 'Best house cleaning in Mornington & the Peninsula',
+      h2: 'House cleaning in Mornington & the Peninsula',
       paragraphs: [
         'Mornington sits on the bay-side of the Mornington Peninsula \u2014 a community of beachside cottages, modern family homes and weekenders overlooking Port Phillip Bay. NATURO GROUP\u2019s Mornington cleaners use eco-friendly products that suit coastal finishes and the bay catchment.',
         'From Mornington and Mount Martha to Mount Eliza, Frankston South, Safety Beach, Dromana and Rosebud, our trained, police-checked team services family homes, weekenders and holiday lets \u2014 with the consistency Peninsula life demands.',
@@ -6010,7 +6010,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Narre Warren',
-      h2: 'Best house cleaning in Narre Warren & the City of Casey',
+      h2: 'House cleaning in Narre Warren & the City of Casey',
       paragraphs: [
         'Narre Warren is the heart of Melbourne\u2019s south-east growth corridor \u2014 a fast-growing community of family homes, modern townhouses and brand-new estates around Westfield Fountain Gate. NATURO GROUP\u2019s Narre Warren cleaners use eco-friendly products that suit busy multigenerational households and the family pets that come with them.',
         'From Narre Warren and Narre Warren South to Berwick, Cranbourne, Hampton Park and Hallam, our trained, police-checked team services family homes, rentals and end-of-lease properties \u2014 with the reliability growth-corridor life demands.',
@@ -6088,7 +6088,7 @@ export const suburbs: Suburb[] = [
     },
     intro: {
       kicker: 'House cleaning in Toorak',
-      h2: 'Best house cleaning in Toorak & the Inner South-East',
+      h2: 'House cleaning in Toorak & the Inner South-East',
       paragraphs: [
         'Toorak is Melbourne\u2019s most prestigious address \u2014 a leafy suburb of grand period homes, restored Edwardian and Victorian villas and contemporary architectural builds along Toorak Road and Domain Park. NATURO GROUP\u2019s Toorak cleaners use eco-friendly products that protect natural stone, marble, premium joinery and the gardens they sit in.',
         'From Toorak village and Toorak Road to South Yarra, Armadale, Malvern and Hawksburn, our trained, police-checked team services premium homes, period villas and apartments \u2014 with the discretion and consistency the postcode demands.',

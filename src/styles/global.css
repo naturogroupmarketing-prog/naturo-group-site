@@ -401,3 +401,54 @@ section {
 @media (prefers-reduced-motion: reduce) {
   .qf-progress-fill { transition: none; }
 }
+
+/* ── Quote + phone buttons on phones ──
+   One rule for every section's pair: side by side, as on a computer, and
+   still 44px tall to tap. The selectors outrank each section's own styles. */
+@media (max-width: 500px) {
+  body :is(.hero-cta-stack, .svc-hero-cta-stack, .ct-hero-ctas, .ph-ctas, .experience-ctas, .founder-ctas, .bookcta-ctas, .sixty-ctas, .finalcta-ctas, .footer-ctas)[class] {
+    --pair-font: 13px;
+    --pair-gap: 8px;
+    --pair-pad: 14px;
+    --pair-icon: 26px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  /* Inside a panel there is less room. */
+  body :is(.founder-ctas, .finalcta-ctas, .experience-ctas, .bookcta-ctas, .sixty-ctas)[class] {
+    --pair-font: 12px;
+    --pair-gap: 6px;
+    --pair-pad: 12px;
+    --pair-icon: 24px;
+    gap: 6px;
+  }
+  body .founder-ctas[class] { margin-right: -20px; }
+  body .finalcta-ctas[class] { margin-inline: -20px; }
+  body .footer-ctas[class] { width: auto; }
+  body :is(.hero-cta-stack, .svc-hero-cta-stack, .ct-hero-ctas, .ph-ctas, .experience-ctas, .founder-ctas, .bookcta-ctas, .sixty-ctas, .finalcta-ctas, .footer-ctas)[class] > a[href][class] {
+    gap: var(--pair-gap);
+    min-height: 44px;
+    padding: 6px 6px 6px var(--pair-pad);
+    font-size: var(--pair-font);
+    white-space: nowrap;
+  }
+  body :is(.hero-cta-stack, .svc-hero-cta-stack, .ct-hero-ctas, .ph-ctas, .experience-ctas, .founder-ctas, .bookcta-ctas, .sixty-ctas, .finalcta-ctas, .footer-ctas)[class] > a[href][class] > [class*="-icon"] {
+    width: var(--pair-icon);
+    height: var(--pair-icon);
+  }
+}
+/* The same for the plain text pairs (FAQs, Team, 404, Thank you). */
+@media (max-width: 500px) {
+  body .cta-row[class] { flex-direction: row; gap: 8px; }
+  body .cta-row[class] > a[href][class] { width: auto; min-height: 44px; padding-inline: 14px; font-size: 13px; white-space: nowrap; }
+}
+@media (max-width: 374px) {
+  body .svc-hero-cta-stack[class] { --pair-gap: 6px; --pair-pad: 12px; gap: 6px; }
+  body :is(.founder-ctas, .finalcta-ctas, .experience-ctas, .bookcta-ctas, .sixty-ctas)[class] { --pair-gap: 5px; --pair-pad: 10px; }
+}
+/* A longer label ("Request a Site Quote") still shares the row on small phones. */
+@media (max-width: 389px) {
+  body .finalcta-ctas.is-long[class] { --pair-font: 11px; --pair-gap: 5px; --pair-pad: 11px; }
+}

@@ -80,7 +80,7 @@ const schema = [
       <p class="text-[var(--color-slate)] mb-7">
         We respond to most enquiries within an hour during business hours.
       </p>
-      <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3">
+      <div class="cta-row flex flex-row flex-wrap items-center justify-center gap-3">
         <a class="btn-primary" href={ctaPrimary.href} data-quote-cta>{ctaPrimary.text}</a>
         <a class="btn-secondary" href="/contact-us/">Contact us</a>
       </div>
@@ -138,7 +138,6 @@ const schema = [
   .ph-ctas {
     margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
   }
-  @media (max-width: 500px) { .ph-ctas { flex-direction: column; align-items: stretch; } }
   .ph-btn-primary {
     display: inline-flex; align-items: center; justify-content: space-between; gap: 10px;
     background: linear-gradient(135deg, #4a6bff 0%, #2748f2 100%); color: #ffffff; border: 1px solid transparent;

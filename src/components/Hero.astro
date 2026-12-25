@@ -166,6 +166,12 @@ const slides = [
     letter-spacing: 0.005em;
     margin-bottom: 6px;
   }
+  /* Beside the cleaner, long headings wrap before they reach her face. On
+     phones the words sit below it, so the full width is free. */
+  @media (min-width: 641px) {
+    .hero-h1 { max-width: min(482px, 43.5vw); text-wrap: balance; }
+    .hero-h1-kicker { white-space: nowrap; }
+  }
   .hero-tagline {
     font-family: "Poppins", sans-serif;
     font-weight: 400;

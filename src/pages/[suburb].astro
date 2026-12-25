@@ -368,7 +368,7 @@ const schema = [
   <Hero
     kicker={notYet ? 'House cleaning in' : suburb.hero.h1Lines[0]}
     heading={notYet ? `${suburb.name}<br />not in your area yet` : `${suburb.hero.h1Lines[1]}<br />${suburb.hero.h1Lines[2]}`}
-    tagline={notYet ? `We don't have cleaners in ${suburb.name} yet. Leave your details and we'll let you know if we start here.` : suburb.hero.tagline}
+    tagline={notYet ? `We don't have cleaners in ${suburb.name} yet. Leave your details and we'll let you know if we start here.` : undefined}
     primary={notYet ? { ...ctaPrimary, text: 'Register your interest', quote: true } : undefined}
     secondary={notYet ? null : undefined}
     place={townPhoto}

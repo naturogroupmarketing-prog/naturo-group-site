@@ -5,13 +5,12 @@ import Hero from './Hero.astro';
 interface Props {
   eyebrow?: string;
   heading: string;
-  tagline?: string;
   /** Replaces the default "Get a Free Quote" button. The default opens the
    *  residential quote popup, which is wrong on pages with their own form. */
   primaryCta?: { href: string; text: string };
 }
 
-const { eyebrow = '', heading, tagline, primaryCta } = Astro.props;
+const { eyebrow = '', heading, primaryCta } = Astro.props;
 const place = Astro.url.pathname.includes('geelong')
   ? { src: '/images/suburbs/house-cleaning-geelong.jpg', label: 'Geelong waterfront bollards' }
   : Astro.url.pathname.includes('port-macquarie')
@@ -19,4 +18,4 @@ const place = Astro.url.pathname.includes('geelong')
   : undefined;
 ---
 
-<Hero kicker={eyebrow} heading={heading} tagline={tagline} primary={primaryCta} place={place} />
+<Hero kicker={eyebrow} heading={heading} primary={primaryCta} place={place} />

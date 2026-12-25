@@ -39,7 +39,6 @@ export interface Suburb {
   hero: {
     /** Three lines for the H1, joined with <br />. */
     h1Lines: [string, string, string];
-    tagline: string;
   };
   intro: {
     kicker: string;
@@ -137,9 +136,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning', 'Port Macquarie'],
-      // Same line as the home page (owner, 25 Dec 2026). The PMQ ads, paused
-      // 20 Dec 2026, quote the Google rating: it is in the reviews section.
-      tagline: 'Trusted, Trained and Thorough',
     },
     intro: {
       kicker: 'House cleaning in Port Macquarie',
@@ -225,7 +221,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Wauchope'],
-      tagline: 'Trusted, Trained and Thorough — across the Hastings Valley',
     },
     intro: {
       kicker: 'House cleaning in Wauchope',
@@ -304,7 +299,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Lake Cathie'],
-      tagline: 'Trusted, Trained and Thorough — on the Mid North Coast',
     },
     intro: {
       kicker: 'House cleaning in Lake Cathie',
@@ -383,7 +377,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Bonny Hills'],
-      tagline: 'Trusted, Trained and Thorough — on the Mid North Coast',
     },
     intro: {
       kicker: 'House cleaning in Bonny Hills',
@@ -462,7 +455,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Laurieton'],
-      tagline: 'Trusted, Trained and Thorough — on Camden Haven',
     },
     intro: {
       kicker: 'House cleaning in Laurieton',
@@ -541,7 +533,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'North Haven'],
-      tagline: 'Trusted, Trained and Thorough — on the Camden Haven',
     },
     intro: {
       kicker: 'House cleaning in North Haven',
@@ -620,7 +611,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Dunbogan'],
-      tagline: 'Trusted, Trained and Thorough — on the Camden Haven',
     },
     intro: {
       kicker: 'House cleaning in Dunbogan',
@@ -699,7 +689,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Camden Head'],
-      tagline: 'Trusted, Trained and Thorough — on the Mid North Coast',
     },
     intro: {
       kicker: 'House cleaning in Camden Head',
@@ -778,7 +767,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Telegraph Point'],
-      tagline: 'Trusted, Trained and Thorough — in the Hastings Valley',
     },
     intro: {
       kicker: 'House cleaning in Telegraph Point',
@@ -857,7 +845,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Sancrox'],
-      tagline: 'Trusted, Trained and Thorough — near Port Macquarie',
     },
     intro: {
       kicker: 'House cleaning in Sancrox',
@@ -936,7 +923,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Kendall'],
-      tagline: 'Trusted, Trained and Thorough — in the Manning Valley',
     },
     intro: {
       kicker: 'House cleaning in Kendall',
@@ -1015,7 +1001,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Comboyne'],
-      tagline: 'Trusted, Trained and Thorough — on the Comboyne Plateau',
     },
     intro: {
       kicker: 'House cleaning in Comboyne',
@@ -1094,7 +1079,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Beechwood'],
-      tagline: 'Trusted, Trained and Thorough — in the Hastings Valley',
     },
     intro: {
       kicker: 'House cleaning in Beechwood',
@@ -1173,7 +1157,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Bago'],
-      tagline: 'Trusted, Trained and Thorough — near Wauchope NSW',
     },
     intro: {
       kicker: 'House cleaning in Bago',
@@ -1252,7 +1235,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Rollands Plains'],
-      tagline: 'Trusted, Trained and Thorough — in the Hastings Hinterland',
     },
     intro: {
       kicker: 'House cleaning in Rollands Plains',
@@ -1331,7 +1313,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Pembrooke'],
-      tagline: 'Trusted, Trained and Thorough — near Wauchope NSW',
     },
     intro: {
       kicker: 'House cleaning in Pembrooke',
@@ -1410,7 +1391,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Kew Port Macquarie'],
-      tagline: 'House cleaners in Kew Port Macquarie — trusted, trained and thorough on the Mid North Coast',
     },
     intro: {
       kicker: 'House cleaning in Kew NSW',
@@ -1489,7 +1469,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Lakewood'],
-      tagline: 'Trusted, Trained and Thorough — near Port Macquarie',
     },
     intro: {
       kicker: 'House cleaning in Lakewood',
@@ -1568,7 +1547,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'King Creek'],
-      tagline: 'Trusted, Trained and Thorough — near Port Macquarie',
     },
     intro: {
       kicker: 'House cleaning in King Creek',
@@ -1647,7 +1625,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Settlement Point'],
-      tagline: 'Trusted, Trained and Thorough — on the Hastings River',
     },
     intro: {
       kicker: 'House cleaning in Settlement Point',
@@ -1726,7 +1703,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-port-macquarie.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Lighthouse Beach'],
-      tagline: 'Trusted, Trained and Thorough — on the Mid North Coast',
     },
     intro: {
       kicker: 'House cleaning in Lighthouse Beach',
@@ -1806,7 +1782,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-byron-bay.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Byron Bay'],
-      tagline: 'Trusted, Trained and Thorough — across the Northern Rivers',
     },
     intro: {
       kicker: 'House cleaning in Byron Bay',
@@ -1880,7 +1855,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-central-coast.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners on the', 'Central Coast'],
-      tagline: 'Trusted, Trained and Thorough — across the Central Coast',
     },
     intro: {
       kicker: 'House cleaning on the Central Coast',
@@ -1959,7 +1933,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-lismore.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Lismore'],
-      tagline: 'Trusted, Trained and Thorough — across the Northern Rivers',
     },
     intro: {
       kicker: 'House cleaning in Lismore',
@@ -2038,7 +2011,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-newcastle.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Newcastle'],
-      tagline: 'Trusted, Trained and Thorough — across the Hunter Region',
     },
     intro: {
       kicker: 'House cleaning in Newcastle',
@@ -2117,7 +2089,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-sutherland.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Sutherland Shire'],
-      tagline: 'Trusted, Trained and Thorough — across the Shire',
     },
     intro: {
       kicker: 'House cleaning in Sutherland',
@@ -2196,7 +2167,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-sydney.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Sydney'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Sydney',
     },
     intro: {
       kicker: 'House cleaning in Sydney',
@@ -2271,7 +2241,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-tweed-heads.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Tweed Heads'],
-      tagline: 'Trusted, Trained and Thorough — across the Tweed Coast',
     },
     intro: {
       kicker: 'House cleaning in Tweed Heads',
@@ -2350,7 +2319,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-parramatta.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Parramatta'],
-      tagline: 'Trusted, Trained and Thorough — across Western Sydney',
     },
     intro: {
       kicker: 'House cleaning in Parramatta',
@@ -2425,7 +2393,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-wollongong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Wollongong'],
-      tagline: 'Trusted, Trained and Thorough — across the Illawarra',
     },
     intro: {
       kicker: 'House cleaning in Wollongong',
@@ -2504,7 +2471,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-in-northern-beaches.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners on the', 'Northern Beaches'],
-      tagline: 'Trusted, Trained and Thorough — from Manly to Palm Beach',
     },
     intro: {
       kicker: 'House cleaning on the Northern Beaches',
@@ -2579,7 +2545,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-in-eastern-beaches.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners on the', 'Eastern Beaches'],
-      tagline: 'Trusted, Trained and Thorough — Bondi to Maroubra',
     },
     intro: {
       kicker: 'House cleaning on the Eastern Beaches',
@@ -2654,7 +2619,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-bondi.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Bondi'],
-      tagline: 'Trusted, Trained and Thorough — at Australia\u2019s most famous beach',
     },
     intro: {
       kicker: 'House cleaning in Bondi',
@@ -2729,7 +2693,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-manly.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Manly'],
-      tagline: 'Trusted, Trained and Thorough — at the gateway to the Northern Beaches',
     },
     intro: {
       kicker: 'House cleaning in Manly',
@@ -2808,7 +2771,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-mosman.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Mosman'],
-      tagline: 'Trusted, Trained and Thorough — across Sydney\u2019s Lower North Shore',
     },
     intro: {
       kicker: 'House cleaning in Mosman',
@@ -2883,7 +2845,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-hunters-hill.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Hunters Hill'],
-      tagline: 'Trusted, Trained and Thorough — on Sydney\u2019s historic peninsula',
     },
     intro: {
       kicker: 'House cleaning in Hunters Hill',
@@ -2962,7 +2923,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-vaucluse.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Vaucluse'],
-      tagline: 'Trusted, Trained and Thorough — on Sydney\u2019s harbour edge',
     },
     intro: {
       kicker: 'House cleaning in Vaucluse',
@@ -3040,7 +3000,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-brisbane.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Brisbane'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Brisbane',
     },
     intro: {
       kicker: 'House cleaning in Brisbane',
@@ -3119,7 +3078,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-cairns.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Cairns'],
-      tagline: 'Trusted, Trained and Thorough — across Far North Queensland',
     },
     intro: {
       kicker: 'House cleaning in Cairns',
@@ -3198,7 +3156,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-gold-coast.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners on the', 'Gold Coast'],
-      tagline: 'Trusted, Trained and Thorough — Coolangatta to Surfers Paradise',
     },
     intro: {
       kicker: 'House cleaning on the Gold Coast',
@@ -3277,7 +3234,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-ipswich.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Ipswich'],
-      tagline: 'Trusted, Trained and Thorough — across Ipswich and the West Moreton',
     },
     intro: {
       kicker: 'House cleaning in Ipswich',
@@ -3356,7 +3312,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-sunshine-coast.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners on the', 'Sunshine Coast'],
-      tagline: 'Trusted, Trained and Thorough — Caloundra to Noosa',
     },
     intro: {
       kicker: 'House cleaning on the Sunshine Coast',
@@ -3435,7 +3390,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-toowoomba.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Toowoomba'],
-      tagline: 'Trusted, Trained and Thorough — across the Darling Downs',
     },
     intro: {
       kicker: 'House cleaning in Toowoomba',
@@ -3514,7 +3468,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-townsville.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Townsville'],
-      tagline: 'Trusted, Trained and Thorough — across North Queensland',
     },
     intro: {
       kicker: 'House cleaning in Townsville',
@@ -3597,7 +3550,6 @@ export const suburbs: Suburb[] = [
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Melbourne'],
     contentUpdated: '2026-08-27',
-      tagline: 'Trusted, Trained and Thorough — across Greater Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Melbourne',
@@ -3672,7 +3624,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning', 'Geelong'],
-      tagline: 'Trusted, trained and thorough across Geelong, the Bellarine and the Surf Coast',
     },
     intro: {
       kicker: 'House cleaning in Geelong',
@@ -3779,7 +3730,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Torquay'],
-      tagline: 'Trusted, Trained and Thorough — across the Surf Coast',
     },
     intro: {
       kicker: 'House cleaning in Torquay',
@@ -3854,7 +3804,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Ocean Grove'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Ocean Grove',
@@ -3929,7 +3878,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Barwon Heads'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Barwon Heads',
@@ -4000,7 +3948,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Drysdale'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Drysdale',
@@ -4071,7 +4018,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Leopold'],
-      tagline: 'Trusted, Trained and Thorough — across Leopold & the Bellarine',
     },
     intro: {
       kicker: 'House cleaning in Leopold',
@@ -4142,7 +4088,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Jan Juc'],
-      tagline: 'Trusted, Trained and Thorough — across the Surf Coast',
     },
     intro: {
       kicker: 'House cleaning in Jan Juc',
@@ -4214,7 +4159,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning in', 'Newtown Geelong'],
-      tagline: 'House cleaning in Newtown Geelong — trusted, trained and thorough across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Newtown Geelong',
@@ -4293,7 +4237,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning in', 'East Geelong'],
-      tagline: 'House cleaning in East Geelong — trusted, trained and thorough across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in East Geelong',
@@ -4372,7 +4315,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning in', 'South Geelong'],
-      tagline: 'House cleaning in South Geelong — trusted, trained and thorough across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in South Geelong',
@@ -4451,7 +4393,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning in', 'Geelong West'],
-      tagline: 'House cleaning in Geelong West — trusted, trained and thorough across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Geelong West',
@@ -4530,7 +4471,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning in', 'Belmont Geelong'],
-      tagline: 'House cleaning in Belmont Geelong — trusted, trained and thorough across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Belmont Geelong',
@@ -4609,7 +4549,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Highton'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Highton',
@@ -4688,7 +4627,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Wandana Heights'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Wandana Heights',
@@ -4767,7 +4705,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Manifold Heights'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Manifold Heights',
@@ -4842,7 +4779,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Herne Hill'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Herne Hill',
@@ -4917,7 +4853,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Hamlyn Heights'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Hamlyn Heights',
@@ -4996,7 +4931,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Bell Park'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Bell Park',
@@ -5071,7 +5005,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Bell Post Hill'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Bell Post Hill',
@@ -5146,7 +5079,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Norlane'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Norlane',
@@ -5225,7 +5157,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning in', 'North Shore Geelong'],
-      tagline: 'House cleaning in North Shore Geelong — trusted, trained and thorough across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in North Shore Geelong',
@@ -5300,7 +5231,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Corio'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Corio',
@@ -5379,7 +5309,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Lara'],
-      tagline: 'Trusted, Trained and Thorough — between Geelong and Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Lara',
@@ -5458,7 +5387,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Curlewis'],
-      tagline: 'Trusted, Trained and Thorough — on the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Curlewis',
@@ -5533,7 +5461,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Armstrong Creek'],
-      tagline: 'Trusted, Trained and Thorough — Geelong\'s fastest-growing suburb',
     },
     intro: {
       kicker: 'House cleaning in Armstrong Creek',
@@ -5612,7 +5539,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Grovedale'],
-      tagline: 'Trusted, Trained and Thorough — south Geelong',
     },
     intro: {
       kicker: 'House cleaning in Grovedale',
@@ -5691,7 +5617,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Waurn Ponds'],
-      tagline: 'Trusted, Trained and Thorough — Deakin University corridor',
     },
     intro: {
       kicker: 'House cleaning in Waurn Ponds',
@@ -5770,7 +5695,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Mount Duneed'],
-      tagline: 'Trusted, Trained and Thorough — Geelong\'s southern growth corridor',
     },
     intro: {
       kicker: 'House cleaning in Mount Duneed',
@@ -5849,7 +5773,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-ballarat.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Ballarat'],
-      tagline: 'Trusted, Trained and Thorough — across the Central Highlands',
     },
     intro: {
       kicker: 'House cleaning in Ballarat',
@@ -5928,7 +5851,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-dandenong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Dandenong'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Dandenong',
     },
     intro: {
       kicker: 'House cleaning in Dandenong',
@@ -6007,7 +5929,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-mornington.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Mornington'],
-      tagline: 'Trusted, Trained and Thorough — across the Mornington Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Mornington',
@@ -6086,7 +6007,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-narre-warren.png',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Narre Warren'],
-      tagline: 'Trusted, Trained and Thorough — across the City of Casey',
     },
     intro: {
       kicker: 'House cleaning in Narre Warren',
@@ -6165,7 +6085,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/cleaners-toorak.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Toorak'],
-      tagline: 'Trusted, Trained and Thorough — across Inner South-East Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Toorak',
@@ -6244,7 +6163,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Newcomb'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Newcomb',
@@ -6322,7 +6240,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Whittington'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Whittington',
@@ -6396,7 +6313,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'St Albans Park'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in St Albans Park',
@@ -6474,7 +6390,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Thomson'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Thomson',
@@ -6548,7 +6463,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Moolap'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Moolap',
@@ -6626,7 +6540,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Breakwater'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Breakwater',
@@ -6705,7 +6618,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaning in', 'North Geelong'],
-      tagline: 'House cleaning in North Geelong — trusted, trained and thorough across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in North Geelong',
@@ -6779,7 +6691,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Rippleside'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Rippleside',
@@ -6857,7 +6768,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Fyansford'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Fyansford',
@@ -6931,7 +6841,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Ceres'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Ceres',
@@ -7009,7 +6918,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Batesford'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Batesford',
@@ -7083,7 +6991,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Lovely Banks'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Lovely Banks',
@@ -7162,7 +7069,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Marshall'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Marshall',
@@ -7240,7 +7146,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Charlemont'],
-      tagline: 'Trusted, Trained and Thorough — across Greater Geelong',
     },
     intro: {
       kicker: 'House cleaning in Charlemont',
@@ -7314,7 +7219,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Wallington'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Wallington',
@@ -7392,7 +7296,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Connewarre'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Connewarre',
@@ -7466,7 +7369,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Clifton Springs'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Clifton Springs',
@@ -7545,7 +7447,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Portarlington'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Portarlington',
@@ -7623,7 +7524,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'St Leonards'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in St Leonards',
@@ -7697,7 +7597,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Indented Head'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Indented Head',
@@ -7771,7 +7670,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Point Lonsdale'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Point Lonsdale',
@@ -7849,7 +7747,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Queenscliff'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Queenscliff',
@@ -7927,7 +7824,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/images/suburbs/house-cleaning-geelong.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Marcus Hill'],
-      tagline: 'Trusted, Trained and Thorough — across the Bellarine Peninsula',
     },
     intro: {
       kicker: 'House cleaning in Marcus Hill',
@@ -8005,7 +7901,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Carlton'],
-      tagline: 'Trusted, Trained and Thorough — across Inner North Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Carlton',
@@ -8087,7 +7982,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Carlton North'],
-      tagline: 'Trusted, Trained and Thorough — across Inner North Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Carlton North',
@@ -8169,7 +8063,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Fitzroy'],
-      tagline: 'Trusted, Trained and Thorough — across Inner North Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Fitzroy',
@@ -8251,7 +8144,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Fitzroy North'],
-      tagline: 'Trusted, Trained and Thorough — across Inner North Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Fitzroy North',
@@ -8333,7 +8225,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Collingwood'],
-      tagline: 'Trusted, Trained and Thorough — across Inner North Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Collingwood',
@@ -8415,7 +8306,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Richmond'],
-      tagline: 'Trusted, Trained and Thorough — across Inner East Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Richmond',
@@ -8497,7 +8387,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Cremorne'],
-      tagline: 'Trusted, Trained and Thorough — across Inner East Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Cremorne',
@@ -8579,7 +8468,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'South Yarra'],
-      tagline: 'Trusted, Trained and Thorough — across Inner South-East Melbourne',
     },
     intro: {
       kicker: 'House cleaning in South Yarra',
@@ -8661,7 +8549,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Prahran'],
-      tagline: 'Trusted, Trained and Thorough — across Inner South-East Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Prahran',
@@ -8743,7 +8630,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Windsor'],
-      tagline: 'Trusted, Trained and Thorough — across Inner South-East Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Windsor',
@@ -8825,7 +8711,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'St Kilda'],
-      tagline: 'Trusted, Trained and Thorough — across Bayside Melbourne',
     },
     intro: {
       kicker: 'House cleaning in St Kilda',
@@ -8907,7 +8792,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Albert Park'],
-      tagline: 'Trusted, Trained and Thorough — across Bayside Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Albert Park',
@@ -8989,7 +8873,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Port Melbourne'],
-      tagline: 'Trusted, Trained and Thorough — across Bayside Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Port Melbourne',
@@ -9071,7 +8954,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'South Melbourne'],
-      tagline: 'Trusted, Trained and Thorough — across Inner South Melbourne',
     },
     intro: {
       kicker: 'House cleaning in South Melbourne',
@@ -9153,7 +9035,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Southbank'],
-      tagline: 'Trusted, Trained and Thorough — across Melbourne CBD & Southbank',
     },
     intro: {
       kicker: 'House cleaning in Southbank',
@@ -9235,7 +9116,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Docklands'],
-      tagline: 'Trusted, Trained and Thorough — across Melbourne CBD & Southbank',
     },
     intro: {
       kicker: 'House cleaning in Docklands',
@@ -9317,7 +9197,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'North Melbourne'],
-      tagline: 'Trusted, Trained and Thorough — across Inner North Melbourne',
     },
     intro: {
       kicker: 'House cleaning in North Melbourne',
@@ -9399,7 +9278,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'West Melbourne'],
-      tagline: 'Trusted, Trained and Thorough — across Melbourne CBD & Southbank',
     },
     intro: {
       kicker: 'House cleaning in West Melbourne',
@@ -9481,7 +9359,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Parkville'],
-      tagline: 'Trusted, Trained and Thorough — across Inner North Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Parkville',
@@ -9563,7 +9440,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'East Melbourne'],
-      tagline: 'Trusted, Trained and Thorough — across Melbourne CBD & Southbank',
     },
     intro: {
       kicker: 'House cleaning in East Melbourne',
@@ -9645,7 +9521,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Hawthorn'],
-      tagline: 'Trusted, Trained and Thorough — across Inner East Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Hawthorn',
@@ -9727,7 +9602,6 @@ export const suburbs: Suburb[] = [
     ogImage: '/og-default.jpg',
     hero: {
       h1Lines: ['Eco-Friendly', 'House Cleaners in', 'Brunswick'],
-      tagline: 'Trusted, Trained and Thorough — across Inner North Melbourne',
     },
     intro: {
       kicker: 'House cleaning in Brunswick',
@@ -9815,7 +9689,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/suburbs/cleaners-port-macquarie.jpg",
     hero: {
       h1Lines: ["House Cleaners", "in Thrumster", "and Sovereign Hills"],
-      tagline: "Regular fortnightly cleans, nine kilometres from our Port Macquarie base",
     },
     intro: {
       kicker: "House cleaning in Thrumster",
@@ -9893,7 +9766,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/suburbs/house-cleaning-geelong.jpg",
     hero: {
       h1Lines: ["House Cleaners", "in Bannockburn", "Golden Plains"],
-      tagline: "Regular cleans from our Geelong team, 23 kilometres up the Midland Highway",
     },
     intro: {
       kicker: "House cleaning in Bannockburn",
@@ -9971,7 +9843,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/suburbs/cleaners-port-macquarie.jpg",
     hero: {
       h1Lines: ["House Cleaners", "in Kempsey", "and the Macleay"],
-      tagline: "Our Wednesday run from Port Macquarie, 50 kilometres south",
     },
     intro: {
       kicker: "House cleaning in Kempsey",
@@ -10049,7 +9920,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/suburbs/cleaners-port-macquarie.jpg",
     hero: {
       h1Lines: ["House Cleaners", "in", "Crescent Head"],
-      tagline: "Regular cleans for homes in the surf village, from our Port Macquarie team",
     },
     intro: {
       kicker: "House cleaning in Crescent Head",
@@ -10127,7 +9997,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/suburbs/cleaners-port-macquarie.jpg",
     hero: {
       h1Lines: ["House Cleaners", "in South West", "Rocks"],
-      tagline: "One-off and regular cleans on our Macleay Valley run",
     },
     intro: {
       kicker: "House cleaning in South West Rocks",
@@ -10205,7 +10074,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/suburbs/cleaners-port-macquarie.jpg",
     hero: {
       h1Lines: ["House Cleaners", "in", "Forster"],
-      tagline: "Regular monthly cleans from our Mid North Coast team",
     },
     intro: {
       kicker: "House cleaning in Forster",
@@ -10283,7 +10151,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/suburbs/cleaners-sunshine-coast.png",
     hero: {
       h1Lines: ["House Cleaners", "in Baringa", "Sunshine Coast"],
-      tagline: "Regular cleans from our Sunshine Coast cleaners",
     },
     intro: {
       kicker: "House cleaning in Baringa",
@@ -10367,7 +10234,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/hero-staff-bathroom.webp",
     hero: {
       h1Lines: ["Eco-Friendly", "House Cleaning", "Werribee"],
-      tagline: "Local cleaners now taking new clients in Werribee, Hoppers Crossing, Point Cook and Wyndham Vale",
     },
     intro: {
       kicker: "House cleaning in Werribee",
@@ -10456,7 +10322,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/hero-kitchen.webp",
     hero: {
       h1Lines: ["Eco-Friendly", "House Cleaning", "Point Cook"],
-      tagline: "Weekday house cleaning from local cleaners based in nearby Werribee",
     },
     intro: {
       kicker: "House cleaning in Point Cook",
@@ -10538,7 +10403,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/hero-bathroom.webp",
     hero: {
       h1Lines: ["Eco-Friendly", "House Cleaning", "Hoppers Crossing"],
-      tagline: "Local cleaners from Werribee, five minutes up the road",
     },
     intro: {
       kicker: "House cleaning in Hoppers Crossing",
@@ -10623,7 +10487,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/experience-staff.webp",
     hero: {
       h1Lines: ["Eco-Friendly", "House Cleaning", "Tarneit"],
-      tagline: "Whole-house cleaning for Tarneit family homes, from cleaners based in Werribee",
     },
     intro: {
       kicker: "House cleaning in Tarneit",
@@ -10705,7 +10568,6 @@ export const suburbs: Suburb[] = [
     ogImage: "/images/hero-bathroom-wide.webp",
     hero: {
       h1Lines: ["Eco-Friendly", "House Cleaning", "Wyndham Vale"],
-      tagline: "Regular cleans for Wyndham Vale and Manor Lakes, from cleaners five kilometres away in Werribee",
     },
     intro: {
       kicker: "House cleaning in Wyndham Vale",

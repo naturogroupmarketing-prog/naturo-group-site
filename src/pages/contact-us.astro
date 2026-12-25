@@ -21,11 +21,11 @@ const states = ['NSW', 'QLD', 'VIC', 'Other'];
 const contactFaqs = [
   {
     q: 'How fast will you reply?',
-    a: 'Phones are answered live during business hours. Emails and form submissions get a personal reply within the hour, Monday to Friday. Out-of-hours messages are answered first thing the next business morning.',
+    a: 'Calls are answered by Elizabeth, our AI receptionist, including after hours. If you would rather speak with a person, tell her and a member of our team will call you back during business hours. We usually reply to emails and form submissions within the hour during business hours, Monday to Friday. Emails and forms sent after hours are answered the next business morning.',
   },
   {
     q: 'Can I get a price without filling out the form?',
-    a: 'Yes — call 1300 876 472 and our coordinator will quote you on the call (about 2 minutes), or use Get a Free Quote for an immediate online estimate based on bedrooms, bathrooms and frequency.',
+    a: 'Yes. Our starting prices are on the pricing page. For a price for your own home, call 1300 876 472 with your address, bedrooms and bathrooms, and our team will come back to you with a quote.',
   },
   {
     q: 'I\u2019m an NDIS or insurance plan manager — who do I talk to?',
@@ -89,21 +89,21 @@ const methodCards = [
   {
     label: 'Call',
     title: site.phone,
-    body: 'Quotes, rebooking and urgent enquiries — answered live during business hours.',
+    body: 'Quotes, rebooking and urgent enquiries. Our AI receptionist answers after hours too, and can ask our team to call you back.',
     href: site.phoneHref,
     cta: 'Call now',
   },
   {
     label: 'Email',
     title: site.email,
-    body: 'Send your address, bedrooms and preferred date. We reply within the hour.',
+    body: 'Send your address, bedrooms and preferred date. We usually reply within the hour during business hours.',
     href: site.emailHref,
     cta: 'Send email',
   },
   {
     label: 'Free quote',
-    title: '60-second quote',
-    body: 'Skip the back-and-forth. Get a price based on your home in under a minute.',
+    title: 'Get a Free Quote',
+    body: 'Tell us about your home in about a minute and our team will come back with your price.',
     href: ctaPrimary.href,
     cta: 'Get a quote',
   },
@@ -112,13 +112,13 @@ const methodCards = [
 
 <Layout
   title="Contact Us"
-  description="Talk to the Naturo Group team. Phone, email, plan-manager billing and online quotes for eco-friendly cleaning across NSW, QLD and VIC. Replies within the hour."
+  description="Talk to the Naturo Group team. Phone, email, plan-manager billing and online quotes for eco-friendly cleaning across NSW, QLD and VIC."
   schema={schema}
 >
   <!-- 1. Hero — same gradient + composition as homepage Hero -->
   <Hero
     kicker="Contact us"
-    heading="Talk to a real<br />human, fast."
+    heading="How can<br />we help?"
     primary={{ ...ctaPhone, icon: 'phone' }}
     secondary={{ href: '#contact-form', text: 'Send a message', icon: 'arrow' }}
   />
@@ -127,13 +127,14 @@ const methodCards = [
   <section class="ct-intro-section">
     <div class="container-site ct-intro-inner">
       <div class="ct-intro-col ct-intro-col-left">
-        <h2 class="ct-intro-h2">A real coordinator on the other end &mdash; not a chatbot.</h2>
+        <h2 class="ct-intro-h2">A local team behind every clean.</h2>
       </div>
       <div class="ct-intro-col ct-intro-col-right">
         <p class="ct-intro-body">
           Whether you&rsquo;re booking a regular clean, sorting NDIS paperwork or chasing an
-          insurance scope, your message lands with a human who can actually answer. No tickets,
-          no automated replies, no &ldquo;please hold while we transfer you.&rdquo;
+          insurance scope, we&rsquo;re here to help. Elizabeth, our AI receptionist, answers our
+          phones, even after hours, and passes your request to our team. If you&rsquo;d rather
+          speak with a person, just tell her and one of us will call you back in business hours.
         </p>
         <p class="ct-intro-body">
           We do plenty of NDIS, aged care, DVA and insurance jobs &mdash; we work directly with
@@ -147,7 +148,7 @@ const methodCards = [
           </div>
           <div class="ct-intro-stat">
             <span class="ct-intro-stat-num">8&ndash;5</span>
-            <span class="ct-intro-stat-label">Phones answered, Mon&ndash;Fri</span>
+            <span class="ct-intro-stat-label">Our team, Mon&ndash;Fri</span>
           </div>
           <div class="ct-intro-stat">
             <span class="ct-intro-stat-num">3&nbsp;states</span>

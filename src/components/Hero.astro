@@ -1,4 +1,5 @@
 ---
+import type { PlacePhoto } from '../data/placePhotos';
 // The hero on every page: the home page's pictures, octopus reel, tint and
 // slide dots. Each page passes its own words; the defaults are the home page's.
 // Put something in the slot (as the guide articles do) to replace the heading,
@@ -22,7 +23,7 @@ interface Props {
   /** Describes the first picture for search engines and screen readers. */
   imageAlt?: string;
   /** An extra local picture, shown second (e.g. Eastern Beach for Geelong). */
-  place?: { src: string; label: string };
+  place?: PlacePhoto;
   /** null hides the second button. */
   secondary?: Button | null;
 }
@@ -58,8 +59,8 @@ const slides = [
   <div class="hero-slides absolute inset-0">
     {slides.map(({ name, src }, i) => (
       <div
-        class={`hero-slide is-${name}`}
-        style={i === 0 && imageAlt ? undefined : `background-image: url(${src});`}
+        class={`hero-slide is-${name}${name === 'place' && Astro.props.tagline ? ' has-notice' : ''}`}
+        style={i === 0 && imageAlt ? undefined : `background-image: url(${src});${name === 'place' && place?.phoneX !== undefined ? ` --phone-x: ${place.phoneX}%;` : ''}`}
       >
         {i === 0 && imageAlt && (
           <img class="hero-img" src={src} alt={imageAlt} fetchpriority="high" decoding="async" />
@@ -313,8 +314,17 @@ const slides = [
   }
   /* Local picture: keep its subject, on the right, in frame on phones. */
   .hero-slide.is-place { background-position: 60% center; }
+  /* "Not in your area yet" pages: shade behind the longer yellow notice. */
+  @media (min-width: 641px) {
+    .hero-slide.has-notice::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, rgba(22, 32, 48, 0.5) 0%, rgba(22, 32, 48, 0.46) 40%, rgba(22, 32, 48, 0) 62%);
+    }
+  }
   @media (max-width: 640px) {
-    .hero-slide.is-place { background-position: 76% center; }
+    .hero-slide.is-place { background-position: var(--phone-x, 76%) center; }
     /* Shade behind the words: keeps the yellow line easy to read. */
     .hero-slide.is-place::after {
       content: "";

@@ -1,4 +1,5 @@
 ---
+import { geelongPhoto, portMacquariePhoto } from '../data/placePhotos';
 // Service, guide and landing pages: the shared hero with this page's words.
 import Hero from './Hero.astro';
 
@@ -12,9 +13,9 @@ interface Props {
 
 const { eyebrow = '', heading, primaryCta } = Astro.props;
 const place = Astro.url.pathname.includes('geelong')
-  ? { src: '/images/suburbs/house-cleaning-geelong.jpg', label: 'Geelong waterfront bollards' }
+  ? geelongPhoto
   : Astro.url.pathname.includes('port-macquarie')
-  ? { src: '/images/suburbs/cleaners-port-macquarie.jpg', label: 'Town Beach, Port Macquarie' }
+  ? portMacquariePhoto
   : undefined;
 ---
 

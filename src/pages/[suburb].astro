@@ -1,4 +1,5 @@
 ---
+import { placePhotoFor } from '../data/placePhotos';
 import Layout from '../layouts/Layout.astro';
 import Hero from '../components/Hero.astro';
 import PricingCards from '../components/PricingCards.astro';
@@ -141,13 +142,7 @@ const mapEmbedSrc =
   `https://www.google.com/maps?q=${encodeURIComponent(`${suburb.name}, ${suburb.state}, Australia`)}&output=embed`;
 
 // The area's own photo, shown as the second hero slide.
-const townPhotos: Record<string, { src: string; label: string }> = {
-  'house-cleaners-port-macquarie': { src: '/images/suburbs/cleaners-port-macquarie.jpg', label: 'Town Beach, Port Macquarie' },
-  'cleaners-byron-bay': { src: '/images/suburbs/cleaners-byron-bay.jpg', label: 'Cape Byron Lighthouse, Byron Bay' },
-};
-const townPhoto = /Geelong|Bellarine|Surf Coast/.test(suburb.region)
-  ? { src: '/images/suburbs/house-cleaning-geelong.jpg', label: 'Geelong waterfront bollards' }
-  : townPhotos[suburb.slug];
+const townPhoto = placePhotoFor(suburb);
 
 // For schema dateModified only: the visible "Last updated" line was removed on
 // 25 Dec 2026 (owner). Never falls back to the build date, see suburbs.ts.

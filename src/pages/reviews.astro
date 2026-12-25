@@ -87,7 +87,7 @@ const stats = [
 >
   <section class="bg-[var(--color-bg-pale)] pt-16">
     <div class="container-site max-w-3xl text-center">
-      <h1 class="text-4xl md:text-5xl text-[var(--color-navy)] font-light leading-tight">
+      <h1 class="text-4xl md:text-5xl text-[#1d1d1f] leading-tight text-balance">
         Hundreds of Australian homes. One consistent standard.
       </h1>
       <p class="mt-5 text-lg text-[var(--color-slate)]">
@@ -100,7 +100,7 @@ const stats = [
     <div class="container-site grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
       {stats.map((s) => (
         <div>
-          <p class="text-4xl md:text-5xl font-light text-[var(--color-cyan)]">{s.num}</p>
+          <p class="text-4xl md:text-5xl font-semibold text-[#1d1d1f]">{s.num}</p>
           <p class="mt-2 text-[var(--color-slate)] text-sm">{s.label}</p>
         </div>
       ))}
@@ -111,12 +111,12 @@ const stats = [
     <div class="container-site">
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {testimonials.map((t) => (
-          <article class="bg-white rounded-2xl p-6 border border-[var(--color-border)] flex flex-col">
+          <article class="tile p-7 flex flex-col">
             <div class="text-[var(--color-yellow)] mb-3" aria-label="5 out of 5 stars">
               {stars}
             </div>
             <p class="text-[var(--color-slate)] leading-relaxed flex-1">{t.text}</p>
-            <p class="mt-5 font-semibold text-[var(--color-navy)]">{t.name}</p>
+            <p class="mt-5 font-semibold text-[#1d1d1f]">{t.name}</p>
           </article>
         ))}
       </div>
@@ -139,7 +139,7 @@ const stats = [
       <p class="review-cta-body">Which team looked after you?</p>
       <div class="review-cta-btns">
         {site.googleReviewUrls.map((r) => (
-          <a class="review-cta-btn" href={r.href} target="_blank" rel="noopener noreferrer">
+          <a class="btn-primary" href={r.href} target="_blank" rel="noopener noreferrer">
             Review {r.label} &#8599;
           </a>
         ))}
@@ -149,7 +149,7 @@ const stats = [
 
   <section class="bg-white">
     <div class="container-site max-w-2xl text-center">
-      <h2 class="text-3xl text-[var(--color-navy)] font-light mb-4">
+      <h2 class="text-3xl text-[#1d1d1f] font-light mb-4">
         Ready to experience the difference?
       </h2>
       <p class="text-[var(--color-slate)] mb-7">
@@ -166,10 +166,8 @@ const stats = [
 
 <style>
   .review-cta-section {
-    background: #eef3ff;
+    background: #f8f7f4;
     padding: clamp(48px, 6vw, 80px) 0;
-    border-top: 1px solid #d4e0ff;
-    border-bottom: 1px solid #d4e0ff;
   }
   .review-cta-inner {
     max-width: 600px;
@@ -181,26 +179,26 @@ const stats = [
     height: 60px;
     border-radius: 50%;
     background: rgba(70, 127, 247, 0.15);
-    color: #467FF7;
+    color: #3a5dff;
     display: flex;
     align-items: center;
     justify-content: center;
     margin: 0 auto 20px;
   }
   .review-cta-h2 {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(20px, 2.5vw, 26px);
-    font-weight: 300;
-    color: #1C244B;
+    font-weight: 400;
+    color: #1d1d1f;
     margin: 0 0 14px;
     letter-spacing: -0.01em;
   }
   .review-cta-body {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 15px;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.7;
-    color: #324A6D;
+    color: #6e6e73;
     margin: 0 0 28px;
   }
   .review-cta-btns {
@@ -209,17 +207,4 @@ const stats = [
     justify-content: center;
     gap: 12px;
   }
-  .review-cta-btn {
-    display: inline-block;
-    background: #467FF7;
-    color: #fff;
-    font-family: "Poppins", sans-serif;
-    font-size: 15px;
-    font-weight: 500;
-    padding: 14px 32px;
-    border-radius: 8px;
-    text-decoration: none;
-    transition: background 0.2s;
-  }
-  .review-cta-btn:hover { background: #2f62d4; }
 </style>

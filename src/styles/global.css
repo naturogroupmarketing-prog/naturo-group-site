@@ -4,21 +4,22 @@
 @theme {
   /* Brand palette — extracted from naturogroup.com.au Elementor kit-503 */
   --color-navy: #1C244B;           /* primary */
-  --color-slate: #324A6D;          /* body text */
+  --color-slate: #6e6e73;          /* body text */
   --color-accent-blue: #467FF7;
   --color-cyan: #24D2F2;           /* primary CTA */
   --color-bright-blue: #1932FC;
   --color-yellow: #FEB91C;
   --color-border: #C8D5DC;
   --color-bg-light: #F3F5F8;
-  --color-bg-cream: #EFEEE9;
-  --color-bg-pale: #F9FAFD;
+  --color-bg-cream: #F8F7F4;
+  --color-bg-pale: #F8F7F4;
   --color-white: #FFFFFF;
   --color-black: #000000;
 
-  /* Typography — Poppins primary, Helvetica fallback */
-  --font-sans: "Poppins", "Helvetica", system-ui, sans-serif;
-  --font-display: "Helvetica", "Poppins", system-ui, sans-serif;
+  /* Typography: Apple's system font, Inter elsewhere. Poppins is kept for the
+     brand buttons, header and hero lines, which name it themselves. */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
 
   /* Container */
   --container-max: 1100px;
@@ -39,7 +40,7 @@ body {
   font-family: var(--font-sans);
   color: var(--color-slate);
   background-color: var(--color-white);
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -54,7 +55,7 @@ iframe { display: block; }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
-  color: var(--color-navy);
+  color: #1d1d1f;
   font-weight: 300;
   line-height: 1.1;
 }
@@ -97,7 +98,7 @@ h2:not(.qlg-title, .exi-title, .lm-title, .ncc-title, .ij-h2, .ij-result-title, 
   }
 }
 h2:is(.qlg-heading, .qlg-q, .alg-heading, .alg-q, .blog-h2, .trust-title, .text-xl, .legal-body h2, .prose h2) {
-  font-family: "Montserrat", "Poppins", sans-serif !important;
+  font-family: var(--font-sans) !important;
   font-weight: 500 !important;
   font-size: clamp(29px, 3.8vw, 38px) !important;
   line-height: 1.33 !important;
@@ -124,6 +125,13 @@ a:hover {
   color: var(--color-accent-blue);
 }
 
+/* White panel used across the site: the same as the home page's. */
+.tile {
+  background-color: #ffffff;
+  border-radius: 28px;
+  box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
 /* Utility classes */
 .container-site {
   max-width: var(--container-max);
@@ -132,6 +140,7 @@ a:hover {
 }
 
 .btn-primary {
+  font-family: "Poppins", "Helvetica", sans-serif;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -155,6 +164,7 @@ a:hover {
 }
 
 .btn-secondary {
+  font-family: "Poppins", "Helvetica", sans-serif;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -178,6 +188,7 @@ a:hover {
 }
 
 .btn-yellow {
+  font-family: "Poppins", "Helvetica", sans-serif;
   display: inline-flex;
   align-items: center;
   justify-content: center;

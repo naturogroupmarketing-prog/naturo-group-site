@@ -22,7 +22,7 @@ const popularLinks = [
 >
   <section class="bg-[var(--color-bg-pale)] pt-16">
     <div class="container-site max-w-3xl text-center">
-      <h1 class="text-4xl md:text-5xl text-[var(--color-navy)] font-light leading-tight">
+      <h1 class="text-4xl md:text-5xl text-[#1d1d1f] font-light leading-tight">
         That page seems to have been put away.
       </h1>
       <p class="mt-5 text-lg text-[var(--color-slate)]">
@@ -38,14 +38,14 @@ const popularLinks = [
 
   <section class="bg-white">
     <div class="container-site max-w-3xl">
-      <h2 class="text-2xl text-[var(--color-navy)] font-light text-center mb-8">
+      <h2 class="text-2xl text-[#1d1d1f] font-light text-center mb-8">
         Popular pages
       </h2>
       <ul class="grid sm:grid-cols-2 gap-3">
         {popularLinks.map((l) => (
           <li>
             <a
-              class="block rounded-xl border border-[var(--color-border)] px-5 py-4 text-[var(--color-navy)] hover:border-[var(--color-accent-blue)] hover:text-[var(--color-accent-blue)] transition"
+              class="block rounded-xl border border-[var(--color-border)] px-5 py-4 text-[#1d1d1f] hover:border-[var(--color-accent-blue)] hover:text-[var(--color-accent-blue)] transition"
               href={l.href}
               data-quote-cta={l.href === "/contact-us/" && l.label === "Get a free quote" ? "" : undefined}
             >

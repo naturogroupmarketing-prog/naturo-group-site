@@ -191,47 +191,42 @@ const slots = ['Morning (8:30 – 12:00)', 'Afternoon (12:00 – 5:00)'];
 
 <style>
   .bcal-section {
-    padding: clamp(72px, 9vw, 112px) 0;
+    padding: clamp(70px, 7.8vw, 100px) 0 clamp(88px, 10vw, 128px);
     background-color: #ffffff;
   }
   .bcal-head {
-    text-align: center;
-    max-width: 620px;
-    margin: 0 auto clamp(36px, 4vw, 56px);
+    max-width: 860px;
+    margin: 0 0 40px;
   }
   .bcal-eyebrow {
-    font-family: "Poppins", sans-serif;
-    font-size: 12px;
+    font-family: var(--font-sans);
+    font-size: 14px;
     font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
     color: #3a5dff;
     margin: 0 0 14px;
   }
   .bcal-h2 {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(28px, 4vw, 44px);
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.1;
     letter-spacing: -0.015em;
-    color: #0f172a;
+    color: #1d1d1f;
     margin: 0 0 14px;
   }
   .bcal-sub {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(15px, 1.2vw, 17px);
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.65;
-    color: rgb(71, 85, 105);
+    color: #6e6e73;
     margin: 0;
   }
 
   .bcal-card {
-    background-color: #f6f8fa;
-    border: 1px solid rgba(15, 23, 42, 0.08);
-    border-radius: 18px;
+    background-color: #f8f7f4;
+    border-radius: 28px;
     padding: clamp(20px, 3vw, 32px);
-    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
   }
   .bcal-day-grid {
     display: grid;
@@ -246,7 +241,7 @@ const slots = ['Morning (8:30 – 12:00)', 'Afternoon (12:00 – 5:00)'];
     border: 1px solid rgba(15, 23, 42, 0.10);
     border-radius: 12px;
     padding: 12px 8px;
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     color: #0f172a;
     cursor: pointer;
     display: flex;
@@ -280,7 +275,7 @@ const slots = ['Morning (8:30 – 12:00)', 'Afternoon (12:00 – 5:00)'];
     border-top: 1px dashed rgba(15, 23, 42, 0.10);
   }
   .bcal-slot-head {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 14px;
     color: rgb(71, 85, 105);
     margin: 0 0 10px;
@@ -299,7 +294,7 @@ const slots = ['Morning (8:30 – 12:00)', 'Afternoon (12:00 – 5:00)'];
     border: 1px solid rgba(15, 23, 42, 0.10);
     border-radius: 10px;
     padding: 12px 14px;
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 14px;
     color: #0f172a;
     cursor: pointer;
@@ -323,18 +318,18 @@ const slots = ['Morning (8:30 – 12:00)', 'Afternoon (12:00 – 5:00)'];
     .bcal-confirm { grid-template-columns: 1fr; }
   }
   .bcal-confirm-line {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 14px;
-    color: rgb(51, 65, 85);
+    color: #6e6e73;
     margin: 0;
   }
-  .bcal-confirm-line strong { color: #0f172a; }
+  .bcal-confirm-line strong { color: #1d1d1f; }
   .bcal-cta {
     background: #3a5dff;
     color: #ffffff;
-    border-radius: 8px;
+    border-radius: 999px;
     padding: 10px 16px;
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 13px;
     font-weight: 600;
     text-decoration: none;
@@ -347,9 +342,9 @@ const slots = ['Morning (8:30 – 12:00)', 'Afternoon (12:00 – 5:00)'];
     margin: 18px 0 0;
     padding-top: 14px;
     border-top: 1px dashed rgba(15, 23, 42, 0.10);
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 12.5px;
-    color: rgb(100, 116, 139);
+    color: #6e6e73;
     text-align: center;
   }
 </style>

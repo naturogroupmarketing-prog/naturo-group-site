@@ -172,24 +172,23 @@ const schema = [
 </Layout>
 
 <style>
-  .cmp-head { background: linear-gradient(150deg, #e8eeff 0%, #f0f4ff 60%, #edf2ff 100%); }
+  .cmp-head { background: #f8f7f4; }
   .cmp-head-inner { max-width: 900px; }
   .cmp-eyebrow {
-    font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 500;
-    letter-spacing: 0.14em; text-transform: uppercase; color: #3a5dff; margin: 0 0 14px;
+    font-family: var(--font-sans); font-size: 14px; font-weight: 500; color: #3a5dff; margin: 0 0 14px;
   }
   .cmp-h1 {
-    font-family: 'Poppins', sans-serif;
-    font-size: clamp(28px, 3.6vw, 42px); font-weight: 300; line-height: 1.15;
-    letter-spacing: -0.015em; color: #0f172a; margin: 0 0 18px;
+    font-family: var(--font-sans);
+    font-size: clamp(28px, 3.6vw, 42px); font-weight: 400; line-height: 1.15;
+    letter-spacing: -0.015em; color: #1d1d1f; margin: 0 0 18px;
   }
   .cmp-lede {
-    font-family: 'Poppins', sans-serif; font-size: clamp(16px, 1.3vw, 18px);
-    font-weight: 300; line-height: 1.7; color: rgb(71, 85, 105); margin: 0 0 16px;
+    font-family: var(--font-sans); font-size: clamp(16px, 1.3vw, 18px);
+    font-weight: 400; line-height: 1.7; color: #6e6e73; margin: 0 0 16px;
   }
   .cmp-verified {
-    font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 400;
-    color: rgb(100, 116, 139); margin: 0;
+    font-family: var(--font-sans); font-size: 13px; font-weight: 400;
+    color: #6e6e73; margin: 0;
   }
 
   .cmp-table-section { background: #ffffff; }
@@ -209,16 +208,16 @@ const schema = [
   .cmp-col, .cmp-cell { width: calc((100% - 180px) / 6); }
   .cmp-corner { width: 180px; background: #ffffff; position: sticky; left: 0; z-index: 3; }
   .cmp-col {
-    background: #f8fafc; border-bottom: 1px solid rgba(15, 23, 42, 0.1);
+    background: #f8f7f4; border-bottom: 1px solid rgba(15, 23, 42, 0.1);
     position: sticky; top: 0; z-index: 2;
   }
   .cmp-col-name {
-    display: block; font-family: 'Poppins', sans-serif; font-size: 15px;
-    font-weight: 600; color: #0f172a; line-height: 1.3;
+    display: block; font-family: var(--font-sans); font-size: 15px;
+    font-weight: 600; color: #1d1d1f; line-height: 1.3;
   }
   .cmp-col-model {
-    display: block; font-family: 'Poppins', sans-serif; font-size: 12px;
-    font-weight: 400; color: rgb(100, 116, 139); margin-top: 3px;
+    display: block; font-family: var(--font-sans); font-size: 12px;
+    font-weight: 400; color: #6e6e73; margin-top: 3px;
   }
   .cmp-col-us { background: rgba(58, 93, 255, 0.08); }
   .cmp-col-us .cmp-col-name { color: #2748f2; }
@@ -229,51 +228,51 @@ const schema = [
     border-bottom: 1px solid rgba(15, 23, 42, 0.07);
   }
   .cmp-rowhead-label {
-    display: block; font-family: 'Poppins', sans-serif; font-size: 15px;
-    font-weight: 500; color: #0f172a; line-height: 1.35;
+    display: block; font-family: var(--font-sans); font-size: 15px;
+    font-weight: 500; color: #1d1d1f; line-height: 1.35;
   }
   .cmp-rowhead-why {
-    display: block; font-family: 'Poppins', sans-serif; font-size: 12.5px;
-    font-weight: 300; line-height: 1.5; color: rgb(100, 116, 139); margin-top: 6px;
+    display: block; font-family: var(--font-sans); font-size: 12.5px;
+    font-weight: 400; line-height: 1.5; color: #6e6e73; margin-top: 6px;
   }
   .cmp-cell {
-    font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 300;
-    line-height: 1.6; color: rgb(51, 65, 85);
+    font-family: var(--font-sans); font-size: 14px; font-weight: 400;
+    line-height: 1.6; color: #6e6e73;
     border-bottom: 1px solid rgba(15, 23, 42, 0.07);
   }
-  .cmp-cell-us { background: rgba(58, 93, 255, 0.05); color: #0f172a; font-weight: 400; }
+  .cmp-cell-us { background: rgba(58, 93, 255, 0.05); color: #1d1d1f; font-weight: 400; }
   .cmp-table tbody tr:last-child .cmp-cell,
   .cmp-table tbody tr:last-child .cmp-rowhead { border-bottom: 0; }
 
   .cmp-sources, .cmp-note {
-    font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 300;
-    line-height: 1.65; color: rgb(100, 116, 139); margin: 18px 0 0; max-width: 760px;
+    font-family: var(--font-sans); font-size: 13px; font-weight: 400;
+    line-height: 1.65; color: #6e6e73; margin: 18px 0 0; max-width: 760px;
   }
   .cmp-sources a, .cmp-note a { color: #3a5dff; text-decoration: underline; }
 
-  .cmp-bottom { background: #f8fafc; }
+  .cmp-bottom { background: #f8f7f4; }
   .cmp-bottom-inner { max-width: 1160px; }
   .cmp-h2 {
-    font-family: 'Poppins', sans-serif; font-size: clamp(26px, 3.4vw, 40px);
-    font-weight: 300; line-height: 1.15; letter-spacing: -0.015em;
-    color: #0f172a; margin: 0 0 28px;
+    font-family: var(--font-sans); font-size: clamp(26px, 3.4vw, 40px);
+    font-weight: 400; line-height: 1.15; letter-spacing: -0.015em;
+    color: #1d1d1f; margin: 0 0 28px;
   }
   .cmp-points {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 18px; margin-bottom: 36px;
   }
   .cmp-point {
-    background: #ffffff; border: 1px solid rgba(15, 23, 42, 0.08);
-    border-radius: 14px; padding: 26px 24px;
-    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 16px rgba(15, 23, 42, 0.05);
+    background: #ffffff;
+    border-radius: 28px; padding: 26px 24px;
+    box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
   }
   .cmp-point h3 {
-    font-family: 'Poppins', sans-serif; font-size: 19px; font-weight: 500;
-    line-height: 1.25; color: #0f172a; margin: 0 0 10px;
+    font-family: var(--font-sans); font-size: 19px; font-weight: 500;
+    line-height: 1.25; color: #1d1d1f; margin: 0 0 10px;
   }
   .cmp-point p {
-    font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 300;
-    line-height: 1.65; color: rgb(71, 85, 105); margin: 0;
+    font-family: var(--font-sans); font-size: 15px; font-weight: 400;
+    line-height: 1.65; color: #6e6e73; margin: 0;
   }
   .cmp-point a { color: #3a5dff; text-decoration: underline; }
 
@@ -295,8 +294,8 @@ const schema = [
   }
   .cmp-btn-icon svg { display: block; }
   .cmp-call {
-    font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 400;
-    color: rgb(71, 85, 105); text-decoration: none;
+    font-family: var(--font-sans); font-size: 15px; font-weight: 400;
+    color: #6e6e73; text-decoration: none;
   }
   .cmp-call:hover { color: #3a5dff; text-decoration: underline; }
 

@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import FAQ from '../components/FAQ.astro';
 import RelatedGuides from '../components/RelatedGuides.astro';
 import ServiceHero from '../components/ServiceHero.astro';
 import TrustBadges from '../components/TrustBadges.astro';
@@ -197,24 +198,23 @@ const schema = [
     eyebrow="Bond cleaning · Port Macquarie"
     heading="End of Lease Cleaning<br />in Port Macquarie"
     tagline="72-hour bond-back guarantee. Police-checked team. Eco-friendly products."
-    bg="/images/hero-staff-bathroom.webp"
   />
 
   <!-- Stats bar -->
-  <section class="bg-[#EFEEE9] border-b border-[var(--color-border)]">
+  <section class="bg-[var(--color-bg-cream)]">
     <div class="container-site">
       <div class="grid sm:grid-cols-3">
-        <div class="px-6 py-8 text-center sm:border-r border-[var(--color-border)]">
-          <p class="text-3xl font-light text-[var(--color-navy)]">Police-checked</p>
-          <p class="text-sm text-[var(--color-slate)] mt-1 uppercase tracking-widest font-semibold">Every cleaner</p>
+        <div class="px-6 py-8 text-center ">
+          <p class="text-3xl font-semibold text-[#1d1d1f]">Police-checked</p>
+          <p class="text-sm text-[var(--color-slate)] mt-1">Every cleaner</p>
         </div>
-        <div class="px-6 py-8 text-center sm:border-r border-[var(--color-border)]">
-          <p class="text-3xl font-light text-[var(--color-navy)]">72hr</p>
-          <p class="text-sm text-[var(--color-slate)] mt-1 uppercase tracking-widest font-semibold">Bond-back guarantee</p>
+        <div class="px-6 py-8 text-center ">
+          <p class="text-3xl font-semibold text-[#1d1d1f]">72hr</p>
+          <p class="text-sm text-[var(--color-slate)] mt-1">Bond-back guarantee</p>
         </div>
         <div class="px-6 py-8 text-center">
-          <p class="text-3xl font-light text-[var(--color-navy)]">Plant-based</p>
-          <p class="text-sm text-[var(--color-slate)] mt-1 uppercase tracking-widest font-semibold">Eco-conscious products</p>
+          <p class="text-3xl font-semibold text-[#1d1d1f]">Plant-based</p>
+          <p class="text-sm text-[var(--color-slate)] mt-1">Eco-conscious products</p>
         </div>
       </div>
     </div>
@@ -224,7 +224,7 @@ const schema = [
   <section class="bg-white">
     <div class="container-site grid lg:grid-cols-2 gap-16 items-start">
       <div class="space-y-5">
-        <h2 class="text-3xl md:text-4xl text-[var(--color-navy)] font-light leading-snug">
+        <h2 class="text-3xl md:text-4xl text-[#1d1d1f] font-light leading-snug">
           Get your bond back &mdash; or we come back for free.
         </h2>
         <p class="text-[var(--color-slate)] leading-relaxed text-lg">
@@ -238,8 +238,8 @@ const schema = [
         </p>
       </div>
       <div class="space-y-4">
-        <div class="rounded-2xl bg-white border border-[var(--color-border)] p-6">
-          <h3 class="text-lg font-semibold text-[var(--color-navy)] mb-4">What your quote covers</h3>
+        <div class="tile p-7">
+          <h3 class="text-lg font-semibold text-[#1d1d1f] mb-4">What your quote covers</h3>
           <ul class="space-y-2 text-sm text-[var(--color-slate)]">
             <li>Every room cleaned to inspection standard</li>
             <li>All equipment and eco-friendly products supplied</li>
@@ -254,10 +254,10 @@ const schema = [
   </section>
 
   <!-- What's included -->
-  <section class="bg-[#EFEEE9]">
+  <section class="bg-[var(--color-bg-cream)]">
     <div class="container-site">
-      <div class="text-center max-w-2xl mx-auto mb-10">
-        <h2 class="text-3xl md:text-4xl text-[var(--color-navy)] font-light">
+      <div class="max-w-[860px] mb-10">
+        <h2 class="text-3xl md:text-4xl text-[#1d1d1f] font-light">
           Every room. Every detail. Every time.
         </h2>
         <p class="mt-4 text-[var(--color-slate)]">
@@ -266,15 +266,15 @@ const schema = [
       </div>
       <div class="grid sm:grid-cols-3 gap-6">
         {inclusions.map((group) => (
-          <div style="background: #ffffff; border: 1px solid rgba(15,23,42,0.08); border-radius: 14px; padding: 28px 26px; box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 4px 16px rgba(15,23,42,0.05);">
-            <h3 style="font-family: 'Poppins', sans-serif; font-size: 20px; font-weight: 500; color: #0f172a; margin: 0 0 18px; padding-bottom: 14px; border-bottom: 1px solid rgba(15,23,42,0.08);">{group.group}</h3>
+          <div style="background: #ffffff; border-radius: 28px; padding: 28px 26px; box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);">
+            <h3 style="font-family: var(--font-sans); font-size: 21px; font-weight: 600; color: #1d1d1f; margin: 0 0 18px;">{group.group}</h3>
             <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px;">
               {group.items.map((item) => (
                 <li style="display: flex; align-items: flex-start; gap: 10px;">
                   <span style="display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 999px; background: rgba(58,93,255,0.1); color: #3a5dff; flex-shrink: 0; margin-top: 1px;">
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
                   </span>
-                  <span style="font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 300; line-height: 1.5; color: rgb(71, 85, 105);">{item}</span>
+                  <span style="font-family: var(--font-sans); font-size: 17px; font-weight: 400; line-height: 1.47; color: #6e6e73;">{item}</span>
                 </li>
               ))}
             </ul>
@@ -285,26 +285,26 @@ const schema = [
   </section>
 
   <!-- Excluded services -->
-  <section style="background: #ffffff; padding: clamp(64px, 7vw, 88px) 0; border-top: 1px solid rgba(15,23,42,0.06);">
-    <div class="container-site" style="max-width: 1160px;">
-      <div style="text-align: center; max-width: 640px; margin: 0 auto 36px;">
-        <h2 style="font-family: 'Poppins', sans-serif; font-size: clamp(24px, 3vw, 36px); font-weight: 300; line-height: 1.15; letter-spacing: -0.01em; color: #0f172a; margin: 0 0 12px;">
+  <section style="background: #ffffff; padding: clamp(70px, 7.8vw, 100px) 0 clamp(88px, 10vw, 128px);">
+    <div class="container-site">
+      <div style="max-width: 860px; margin: 0 0 40px;">
+        <h2 style="font-family: var(--font-sans); font-size: clamp(24px, 3vw, 36px); font-weight: 400; line-height: 1.15; letter-spacing: -0.01em; color: #1d1d1f; margin: 0 0 12px;">
           Not included as standard
         </h2>
-        <p style="font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 300; color: rgb(71, 85, 105); line-height: 1.65; margin: 0;">
+        <p style="font-family: var(--font-sans); font-size: 15px; font-weight: 400; color: #6e6e73; line-height: 1.65; margin: 0;">
           The following fall outside our standard bond clean. Contact us and we can quote these separately.
         </p>
       </div>
-      <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; max-width: 880px; margin: 0 auto 28px;">
+      <div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px;">
         {excluded.map((item) => (
-          <span style="display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: 999px; background: rgba(15,23,42,0.03); border: 1px solid rgba(15,23,42,0.08);">
+          <span style="display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px; border-radius: 999px; background: rgba(15,23,42,0.03); border: 1px solid #d2d2d7;">
             <svg width="10" height="10" viewBox="0 0 10 10" fill="none" style="flex-shrink: 0; color: rgb(148, 163, 184);" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1 1l8 8M9 1L1 9"/></svg>
-            <span style="font-family: 'Poppins', sans-serif; font-size: 13px; font-weight: 300; color: rgb(100, 116, 139);">{item}</span>
+            <span style="font-family: var(--font-sans); font-size: 13px; font-weight: 400; color: #6e6e73;">{item}</span>
           </span>
         ))}
       </div>
-      <div style="text-align: center;">
-        <a href={ctaPrimary.href} data-quote-cta style="font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 500; color: #467FF7; text-decoration: none;">
+      <div>
+        <a href={ctaPrimary.href} data-quote-cta style="font-family: var(--font-sans); font-size: 14px; font-weight: 500; color: #3a5dff; text-decoration: none;">
           Enquire about excluded services &rarr;
         </a>
       </div>
@@ -314,14 +314,14 @@ const schema = [
   <!-- How it works -->
   <section class="bg-white">
     <div class="container-site">
-      <div class="text-center max-w-2xl mx-auto mb-10">
-        <h2 class="text-3xl text-[var(--color-navy)] font-light">Simple from start to finish</h2>
+      <div class="max-w-[860px] mb-10">
+        <h2 class="text-3xl text-[#1d1d1f] font-light">Simple from start to finish</h2>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {steps.map((s) => (
           <div class="text-center space-y-3">
             <p class="text-4xl font-light text-[var(--color-accent-blue)]">{s.step}</p>
-            <h3 class="font-semibold text-[var(--color-navy)]">{s.title}</h3>
+            <h3 class="font-semibold text-[#1d1d1f]">{s.title}</h3>
             <p class="text-sm text-[var(--color-slate)] leading-relaxed">{s.desc}</p>
           </div>
         ))}
@@ -339,32 +339,13 @@ const schema = [
   <Testimonials ratingKey="portMacquarie" location="Port Macquarie" />
 
   <!-- FAQs -->
-  <section class="bg-[#EFEEE9]">
-    <div class="container-site max-w-3xl">
-      <div class="text-center mb-10">
-        <h2 class="text-3xl text-[var(--color-navy)] font-light">
-          End of lease cleaning Port Macquarie &mdash; common questions
-        </h2>
-      </div>
-      <div class="space-y-3">
-        {faqs.map((f) => (
-          <details class="bg-white rounded-2xl border border-[var(--color-border)] group">
-            <summary class="flex items-center justify-between gap-4 px-6 py-4 cursor-pointer list-none font-medium text-[var(--color-navy)]">
-              {f.q}
-              <svg class="w-5 h-5 shrink-0 text-[var(--color-slate)] transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
-            </summary>
-            <p class="px-6 pb-5 text-[var(--color-slate)] leading-relaxed">{f.a}</p>
-          </details>
-        ))}
-      </div>
-    </div>
-  </section>
+  <FAQ items={faqs} subheading="End of lease cleaning Port Macquarie &mdash; common questions" />
 
   <!-- Suburb links -->
   <section class="bg-white">
     <div class="container-site">
       <div class="text-center mb-8">
-        <h2 class="text-2xl text-[var(--color-navy)] font-light">
+        <h2 class="text-2xl text-[#1d1d1f] font-light">
           End of lease cleaning across the Hastings region
         </h2>
       </div>

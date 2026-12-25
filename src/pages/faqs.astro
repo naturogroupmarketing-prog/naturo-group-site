@@ -1,5 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import FAQ from '../components/FAQ.astro';
 import CTABanner from '../components/CTABanner.astro';
 import { faqs, ctaPrimary, ctaPhone, site } from '../data/site';
 
@@ -32,49 +34,17 @@ const schema = [
   description="Answers to the most common questions about Naturo Group cleaning services — pricing, bookings, products, recurring schedules, payment and more."
   schema={schema}
 >
-  <section class="ph-hero">
-    <div class="ph-bg" style="background-image: url(/images/hero-staff-bathroom.webp);" aria-hidden="true"></div>
-    <div class="ph-overlay" aria-hidden="true"></div>
-    <div class="container-site ph-inner">
-      <div class="ph-content">
-        <h1 class="ph-h1"><span class="ph-h1-kicker">FAQs</span>Frequently asked<br />questions.</h1>
-        <p class="ph-tagline">Everything you need to know about Naturo Group cleaning.</p>
-        <div class="ph-ctas">
-          <a href={ctaPrimary.href} data-quote-cta class="ph-btn-primary">
-            <span>{ctaPrimary.text}</span>
-            <span class="ph-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-          </a>
-          <a href={ctaPhone.href} class="ph-btn-secondary">
-            <span>{ctaPhone.text}</span>
-            <span class="ph-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <Hero
+    kicker="FAQs"
+    heading="Frequently asked<br />questions."
+    tagline="Everything you need to know about Naturo Group cleaning."
+  />
 
-  <section class="bg-white">
-    <div class="container-site max-w-3xl">
-      <div class="space-y-3">
-        {faqs.map((f) => (
-          <details class="group rounded-2xl border border-[var(--color-border)] bg-white open:bg-[var(--color-bg-pale)] open:border-[var(--color-accent-blue)]/40 transition">
-            <summary class="cursor-pointer list-none p-5 flex items-center justify-between gap-4">
-              <span class="font-medium text-[var(--color-navy)]">{f.q}</span>
-              <span aria-hidden="true" class="shrink-0 w-7 h-7 rounded-full bg-[var(--color-accent-blue)]/10 text-[var(--color-accent-blue)] flex items-center justify-center group-open:bg-[var(--color-accent-blue)] group-open:text-white">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" class="group-open:hidden"><polygon points="8.39 7.64 8.39 0 7.61 0 7.61 7.64 0 7.64 0 8.4 7.61 8.4 7.61 16 8.39 16 8.39 8.4 16 8.4 16 7.64 8.39 7.64"/></svg>
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" class="hidden group-open:inline-block"><rect x="2" y="7" width="12" height="2" rx="1"/></svg>
-              </span>
-            </summary>
-            <div class="px-5 pb-5 text-[var(--color-slate)] leading-relaxed">{f.a}</div>
-          </details>
-        ))}
-      </div>
-    </div>
-  </section>
+  <FAQ items={faqs} subheading="Your questions, answered." />
 
   <section class="bg-[var(--color-bg-pale)]">
     <div class="container-site max-w-2xl text-center">
-      <h2 class="text-3xl text-[var(--color-navy)] font-light mb-4">
+      <h2 class="text-3xl text-[#1d1d1f] font-light mb-4">
         Still have a question?
       </h2>
       <p class="text-[var(--color-slate)] mb-7">
@@ -90,82 +60,3 @@ const schema = [
   <CTABanner />
 </Layout>
 
-<style>
-  /* ===== Page Hero — matches homepage Hero.astro exactly ===== */
-  .ph-hero { position: relative; overflow: hidden; padding-block: 0; }
-  .ph-bg {
-    position: absolute; inset: 0;
-    background-size: cover; background-position: center; background-repeat: no-repeat;
-  }
-  .ph-overlay {
-    position: absolute; inset: 0;
-    background-image: linear-gradient(90deg, rgb(58, 77, 97) 20%, rgba(5, 170, 232, 0) 81%);
-    opacity: 0.91; pointer-events: none;
-  }
-  .ph-inner {
-    position: relative; z-index: 1;
-    height: clamp(640px, 86vh, 800px);
-    padding-block: clamp(48px, 8vh, 96px);
-    display: flex; align-items: center;
-  }
-  @media (max-width: 640px) {
-    .ph-inner { height: min(680px, 88dvh); padding-block: 36px; }
-  }
-  .ph-content { width: 100%; max-width: 800px; }
-  .ph-eyebrow {
-    font-family: "Poppins", sans-serif; font-size: 12px; font-weight: 600;
-    letter-spacing: 0.16em; text-transform: uppercase; color: #FEB91C; margin: 0 0 14px;
-  }
-  .ph-h1 {
-    font-family: "Poppins", sans-serif; font-weight: 300;
-    font-size: clamp(30px, 5.2vw, 66px); line-height: 1.08;
-    letter-spacing: -0.015em; color: #ffffff; margin: 0;
-  }
-  /* Matches .hero-h1-kicker on the homepage and location pages. */
-  .ph-h1-kicker {
-    display: block;
-    font-size: clamp(16px, 2vw, 24px);
-    font-weight: 400;
-    line-height: 1.2;
-    letter-spacing: 0.005em;
-    margin-bottom: 6px;
-  }
-  .ph-tagline {
-    font-family: "Poppins", sans-serif; font-weight: 400;
-    font-size: clamp(15px, 1.6vw, 22px); line-height: 1.5;
-    color: #FEB91C; margin-top: 16px; letter-spacing: 0.005em;
-  }
-  .ph-ctas {
-    margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
-  }
-  .ph-btn-primary {
-    display: inline-flex; align-items: center; justify-content: space-between; gap: 10px;
-    background: linear-gradient(135deg, #4a6bff 0%, #2748f2 100%); color: #ffffff; border: 1px solid transparent;
-    border-radius: 999px; padding: 6px 6px 6px 20px; font-size: 14px; font-weight: 500;
-    font-family: "Poppins", sans-serif; line-height: 1; min-height: 44px;
-    box-shadow: 0 4px 14px rgba(37, 72, 240, 0.32);
-    text-decoration: none; transition: box-shadow 0.2s ease, transform 0.2s ease;
-  }
-  .ph-btn-primary:hover {
-    box-shadow: 0 8px 22px rgba(37, 72, 240, 0.45); transform: translateY(-1px);
-  }
-  .ph-btn-secondary {
-    display: inline-flex; align-items: center; justify-content: space-between; gap: 10px;
-    background: #ffffff; color: #1C244B; border: 1px solid transparent;
-    border-radius: 999px; padding: 6px 6px 6px 20px; font-size: 15px; font-weight: 500;
-    font-family: "Poppins", sans-serif; line-height: 1; min-height: 44px;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.18);
-    text-decoration: none; transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
-  }
-  .ph-btn-secondary:hover { background: #ffffff; color: #1C244B; box-shadow: 0 6px 18px rgba(15, 23, 42, 0.22); }
-  .ph-btn-icon {
-    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
-    width: 32px; height: 32px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.6);
-    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
-  }
-  .ph-btn-icon svg { display: block; width: 14px; height: 14px; }
-  .ph-btn-primary .ph-btn-icon { background-color: #ffffff; border-color: #ffffff; color: #1C244B; }
-  .ph-btn-primary:hover .ph-btn-icon { background-color: transparent; border-color: rgba(255, 255, 255, 0.6); color: #ffffff; }
-  .ph-btn-secondary .ph-btn-icon { border-color: rgba(58, 93, 255, 0.5); color: #3a5dff; }
-  .ph-btn-secondary:hover .ph-btn-icon { background-color: #3a5dff; border-color: #3a5dff; color: #ffffff; }
-</style>

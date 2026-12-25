@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
 import PricingCards from '../components/PricingCards.astro';
 import ExperienceBanner from '../components/ExperienceBanner.astro';
 import Features from '../components/Features.astro';
@@ -10,7 +11,6 @@ import FAQ from '../components/FAQ.astro';
 import BookCTA from '../components/BookCTA.astro';
 import TrustedAcrossAU from '../components/TrustedAcrossAU.astro';
 import FinalCTA from '../components/FinalCTA.astro';
-import HeroDots from '../components/HeroDots.astro';
 import SixtySecondsAway from '../components/SixtySecondsAway.astro';
 import Testimonials from '../components/Testimonials.astro';
 import AppPromo from '../components/AppPromo.astro';
@@ -131,11 +131,6 @@ const localTestimonials = suburb.localTestimonials && suburb.localTestimonials.l
 // to localise.
 // reviewSchema removed with the self-serving review markup below.
 
-// Hero rotation: the staff photo leads (slide 1, served as an
-// <img> for crawlable alt + LCP), then the suburb photo, kitchen and bookshelf
-// brand slides crossfade behind it — matching the homepage hero's 4-slide
-// pattern (staff → suburb → kitchen → bookshelf).
-const heroFiller = [suburb.heroImage, '/images/hero-kitchen.webp', '/images/hero-cleaner-bookshelf.webp'];
 
 // Google Maps embed: prefer a per-suburb override (e.g. NATURO GROUP's own
 // verified GBP listing for Port Macquarie). Otherwise build a free,
@@ -370,63 +365,15 @@ const schema = [
   schema={schema}
   noindex={notYet}
 >
-  <!-- Localised Hero — slide 1 is the suburb-specific landmark photo -->
-  <section class="hero relative overflow-hidden">
-    <div class="hero-slides absolute inset-0">
-      <img
-        src="/images/hero-staff-bathroom.webp"
-        alt={suburb.heroImageAlt}
-        class="hero-slide hero-slide-img"
-        width="1500"
-        height="785"
-        fetchpriority="high"
-        loading="eager"
-        decoding="async"
-      />
-      {heroFiller.map((src) => (
-        <div
-          class="hero-slide"
-          style={`background-image: url(${src});`}
-        />
-      ))}
-    </div>
-    <div class="hero-overlay absolute inset-0"></div>
-
-    <div class="relative container-site hero-inner flex items-center">
-      <!-- w-full so CTAs match the width of the matching CTAs in other
-           banner sections — see Hero.astro for full rationale. -->
-      <div class="w-full max-w-[800px]">
-        {notYet ? (
-          <h1 class="hero-h1">
-            <span class="hero-h1-kicker">House cleaning in</span>{suburb.name}<br />not in your area yet
-          </h1>
-        ) : (
-          <h1 class="hero-h1">
-            <span class="hero-h1-kicker">{suburb.hero.h1Lines[0]}</span>{suburb.hero.h1Lines[1]}<br />{suburb.hero.h1Lines[2]}
-          </h1>
-        )}
-        <p class="hero-tagline">{notYet ? `We don't have cleaners in ${suburb.name} yet. Leave your details and we'll let you know if we start here.` : suburb.hero.tagline}</p>
-        <div class="hero-cta-stack">
-          <a href={ctaPrimary.href} data-quote-cta class="hero-btn-primary">
-            <span>{notYet ? 'Register your interest' : ctaPrimary.text}</span>
-            <span class="hero-btn-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </span>
-          </a>
-          {!notYet && <a href={ctaPhone.href} class="hero-btn-secondary">
-            <span>{ctaPhone.text}</span>
-            <span class="hero-btn-icon" aria-hidden="true">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            </span>
-          </a>}
-        </div>
-        <div class="hero-partners">
-          <p class="hero-partners-label">Partners &amp; Providers</p>
-          <img src="/images/partners-composite.webp" alt="Partners and providers: NRMA, phsa, ipar, Allianz, QBE" class="hero-partners-img" width="300" height="156" loading="lazy" />
-      </div>
-    </div>
-  </section>
-  <HeroDots holds={[5000, 5000, 5000, 5000]} labels={['cleaning in progress', suburb.name, 'kitchen', 'cleaner at the bookshelf']} />
+  <Hero
+    kicker={notYet ? 'House cleaning in' : suburb.hero.h1Lines[0]}
+    heading={notYet ? `${suburb.name}<br />not in your area yet` : `${suburb.hero.h1Lines[1]}<br />${suburb.hero.h1Lines[2]}`}
+    tagline={notYet ? `We don't have cleaners in ${suburb.name} yet. Leave your details and we'll let you know if we start here.` : suburb.hero.tagline}
+    primary={notYet ? { ...ctaPrimary, text: 'Register your interest', quote: true } : undefined}
+    secondary={notYet ? null : undefined}
+    place={/Geelong|Bellarine|Surf Coast/.test(suburb.region) ? { src: '/images/suburbs/house-cleaning-geelong.jpg', label: 'Geelong waterfront bollards' } : undefined}
+    imageAlt={`NATURO GROUP cleaner in a kitchen, house cleaning in ${suburb.name}`}
+  />
 
   <!-- Visible breadcrumb trail.
        The BreadcrumbList JSON-LD above described a hierarchy the page never
@@ -647,10 +594,10 @@ const schema = [
   .notyet { background: #f4f6ff; padding: clamp(48px, 7vw, 88px) 0; }
   .notyet-inner { max-width: 760px; }
   .notyet-h2 {
-    font-family: "Poppins", sans-serif; font-weight: 300; color: #0f172a;
+    font-family: var(--font-sans); font-weight: 400; color: #1d1d1f;
     font-size: clamp(28px, 4vw, 44px); line-height: 1.15; letter-spacing: -0.015em; margin: 0 0 18px;
   }
-  .notyet-body { font-family: "Poppins", sans-serif; font-size: 17px; line-height: 1.6; color: #475569; margin: 0 0 14px; }
+  .notyet-body { font-family: var(--font-sans); font-size: 17px; line-height: 1.6; color: #475569; margin: 0 0 14px; }
   .notyet-body a { color: #2748f2; text-decoration: underline; text-underline-offset: 3px; }
   .notyet-btn {
     display: inline-flex; align-items: center; margin-top: 10px; padding: 14px 24px; border-radius: 999px;
@@ -658,209 +605,6 @@ const schema = [
     font-family: "Poppins", sans-serif; font-size: 15px; font-weight: 500;
   }
   .notyet-btn:focus-visible { outline: 3px solid #93a5ff; outline-offset: 3px; }
-  /* ---------- Localised Hero ---------- */
-  .hero { padding-block: 0; }
-  .hero-inner {
-    /* Standard hero height — match across every page. */
-    height: clamp(640px, 86vh, 800px);
-    padding-block: clamp(48px, 8vh, 96px);
-  }
-  /* On phones reduce hero height so following content peeks above fold. */
-  @media (max-width: 640px) {
-    .hero-inner {
-      height: min(680px, 88dvh);
-      padding-block: 36px;
-      /* Same low position as the home page hero, clear of the faces. */
-      padding-bottom: 76px;
-      align-items: flex-end;
-    }
-  }
-  .hero-h1 {
-    font-family: "Montserrat", "Poppins", sans-serif;
-    font-weight: 500;
-    font-size: clamp(34px, 5.2vw, 58px);
-    line-height: 1.1;
-    letter-spacing: -0.023em;
-    margin: 0;
-    color: #ffffff;
-  }
-  /* "Eco-friendly" is a small kicker above the headline so "House Cleaning
-     in {suburb}" carries the visual weight (matches Hero.astro). */
-  .hero-h1-kicker {
-    display: block;
-    font-size: clamp(16px, 2vw, 24px);
-    font-weight: 400;
-    line-height: 1.2;
-    letter-spacing: 0.005em;
-    margin-bottom: 6px;
-  }
-  .hero-tagline {
-    font-family: "Poppins", sans-serif;
-    font-weight: 400;
-    font-size: clamp(15px, 1.6vw, 22px);
-    line-height: 1.5;
-    color: #FEB91C;
-    margin-top: 16px;
-    letter-spacing: 0.005em;
-  }
-  .hero-cta-stack {
-    margin-top: 28px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px;
-  }
-  .hero-btn-primary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    background: linear-gradient(135deg, #4a6bff 0%, #2748f2 100%);
-    color: #ffffff;
-    border: 1px solid transparent;
-    border-radius: 999px;
-    padding: 6px 6px 6px 20px;
-    font-size: 14px;
-    font-weight: 500;
-    font-family: "Poppins", "Helvetica", sans-serif;
-    line-height: 1;
-    letter-spacing: 0.01em;
-    min-height: 44px;
-    box-shadow: 0 4px 14px rgba(37, 72, 240, 0.32);
-    transition: box-shadow 0.2s ease, transform 0.2s ease;
-  }
-  .hero-btn-primary:hover {
-    box-shadow: 0 8px 22px rgba(37, 72, 240, 0.45);
-    transform: translateY(-1px);
-  }
-  .hero-btn-primary .hero-btn-icon {
-    background-color: #ffffff;
-    border-color: #ffffff;
-    color: #1C244B;
-  }
-  .hero-btn-primary:hover .hero-btn-icon {
-    background-color: transparent;
-    border-color: rgba(255, 255, 255, 0.6);
-    color: #ffffff;
-  }
-  .hero-btn-secondary {
-    display: inline-flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    background-color: #ffffff;
-    color: #1C244B;
-    border: 1px solid transparent;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.18);
-    border-radius: 999px;
-    padding: 6px 6px 6px 20px;
-    font-size: 15px;
-    font-weight: 500;
-    font-family: "Poppins", "Helvetica", sans-serif;
-    line-height: 1;
-    min-height: 44px;
-    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-  }
-  .hero-btn-secondary:hover {
-    background-color: #ffffff;
-    color: #1C244B;
-    border-color: transparent;
-    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.22);
-  }
-  .hero-btn-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    width: 32px;
-    height: 32px;
-    border-radius: 999px;
-    border: 1px solid rgba(255, 255, 255, 0.6);
-    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-  }
-  .hero-btn-icon svg { display: block; width: 14px; height: 14px; }
-  .hero-btn-secondary .hero-btn-icon {
-    border-color: rgba(58, 93, 255, 0.5);
-    color: #3a5dff;
-  }
-  .hero-btn-secondary:hover .hero-btn-icon {
-    background-color: #3a5dff;
-    border-color: #3a5dff;
-    color: #ffffff;
-  }
-  .hero-overlay {
-    /* Same slate-blue gradient as the home page Hero — opaque-ish left
-       panel for headline legibility, fading to clear so the suburb's
-       landmark photo shows through on the right. */
-    background-image: linear-gradient(90deg, rgb(58, 77, 97) 20%, rgba(5, 170, 232, 0) 81%);
-    opacity: 0.91;
-    pointer-events: none;
-  }
-  .hero-slide {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-  }
-  /* Bookshelf slide: same cuts as the home page hero, so the cleaner stays in
-     frame and clear of the headline at every width. */
-  .hero-slide:nth-child(4) { background-position: center bottom; }
-  @media (min-width: 1600px) {
-    .hero-slide:nth-child(4) {
-      background-image: url(/images/hero-cleaner-bookshelf-wide.webp) !important;
-      background-position: center 58%;
-    }
-  }
-  @media (min-width: 2100px) {
-    .hero-slide:nth-child(4) { background-position: center 37%; }
-  }
-  @media (max-width: 640px) {
-    .hero-slide:nth-child(4) {
-      background-image: url(/images/hero-cleaner-bookshelf-phone.webp) !important;
-      background-position: center bottom;
-    }
-  }
-  .hero-slide:nth-child(4)::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(ellipse 46% 58% at 22% 46%, rgba(22, 32, 48, 0.62) 0%, rgba(22, 32, 48, 0.42) 55%, rgba(22, 32, 48, 0) 100%);
-  }
-  @media (max-width: 640px) {
-    .hero-slide:nth-child(4)::after {
-      background: radial-gradient(ellipse 95% 34% at 34% 64%, rgba(22, 32, 48, 0.74) 0%, rgba(22, 32, 48, 0.52) 60%, rgba(22, 32, 48, 0) 100%);
-    }
-  }
-  /* Keep the tagline in the dark left side, off the cleaner in the picture. */
-  .hero-tagline { max-width: min(460px, 42vw); text-wrap: balance; }
-  @media (max-width: 640px) { .hero-tagline { max-width: 240px; } }
-  /* Slide 1 is a real <img> for SEO + LCP; cover the section like the bg slides. */
-  .hero-slide-img {
-    object-fit: cover;
-    object-position: center;
-  }
-  .hero-partners { margin-top: 40px; }
-  .hero-partners-label {
-    font-family: "Poppins", sans-serif;
-    font-size: 16px;
-    font-weight: 500;
-    color: #ffffff;
-    margin: 0 0 14px;
-  }
-  .hero-partners-img {
-    width: 280px;
-    height: auto;
-    display: block;
-    filter: brightness(0) invert(1);
-    opacity: 0.95;
-  }
-  @media (max-width: 640px) {
-    /* Hide the Partners & Providers logo strip on mobile */
-    .hero-partners { display: none; }
-  }
 
   /* ---------- Breadcrumb trail ---------- */
   .crumbs {
@@ -876,11 +620,11 @@ const schema = [
     flex-wrap: wrap;
     align-items: center;
     gap: 8px;
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 13px;
     font-weight: 400;
     line-height: 1.4;
-    color: rgb(100, 116, 139);
+    color: #6e6e73;
   }
   .crumbs-item + .crumbs-item::before {
     content: "/";
@@ -893,11 +637,11 @@ const schema = [
   }
   .crumbs-item a:hover { text-decoration: underline; }
   .crumbs-item[aria-current="page"] {
-    color: #0f172a;
+    color: #1d1d1f;
     font-weight: 500;
   }
   /* The region tier is a label, not a link — it has no page of its own. */
-  .crumbs-region { color: rgb(100, 116, 139); }
+  .crumbs-region { color: #6e6e73; }
   .crumbs .container-site {
     display: flex;
     flex-wrap: wrap;
@@ -907,10 +651,10 @@ const schema = [
   }
   .crumbs-updated {
     margin: 0;
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 12px;
     font-weight: 400;
-    color: rgb(100, 116, 139);
+    color: #6e6e73;
   }
   @media (max-width: 480px) {
     .crumbs { padding: 12px 0; }
@@ -924,28 +668,27 @@ const schema = [
     padding: clamp(40px, 5vw, 64px) 0 clamp(8px, 2vw, 16px);
   }
   .answer-heading {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(20px, 2vw, 24px);
     font-weight: 500;
     letter-spacing: -0.01em;
-    color: #0f172a;
+    color: #1d1d1f;
     margin: 0 0 14px;
   }
   .answer-lead {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(16px, 1.35vw, 18px);
-    font-weight: 300;
-    line-height: 1.7;
-    color: rgb(71, 85, 105);
+    font-family: var(--font-sans);
+    font-size: clamp(19px, 1.6vw, 21px);
+    font-weight: 400;
+    line-height: 1.381;
+    color: #6e6e73;
     margin: 0 0 28px;
     max-width: 68ch;
   }
   .answer-facts {
     margin: 0;
-    padding: 22px 24px;
-    background-color: #f6f8fa;
-    border: 1px solid rgba(15, 23, 42, 0.08);
-    border-radius: 14px;
+    padding: 28px;
+    background-color: #f8f7f4;
+    border-radius: 28px;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 16px 32px;
@@ -954,20 +697,18 @@ const schema = [
     .answer-facts { grid-template-columns: 1fr; }
   }
   .answer-fact dt {
-    font-family: "Poppins", sans-serif;
-    font-size: 12px;
+    font-family: var(--font-sans);
+    font-size: 14px;
     font-weight: 500;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: #3a5dff;
     margin: 0 0 4px;
   }
   .answer-fact dd {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 15px;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.55;
-    color: rgb(51, 65, 85);
+    color: #6e6e73;
     margin: 0;
   }
 
@@ -991,29 +732,27 @@ const schema = [
   }
   .intro-kicker {
     display: inline-block;
-    font-family: "Poppins", sans-serif;
-    font-size: 12px;
+    font-family: var(--font-sans);
+    font-size: 14px;
     font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
     color: #3a5dff;
     margin: 0 0 14px;
   }
   .intro-h2 {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(32px, 4.5vw, 52px);
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.1;
     letter-spacing: -0.015em;
-    color: #0f172a;
+    color: #1d1d1f;
     margin: 0;
   }
   .intro-body {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(16px, 1.3vw, 18px);
     font-weight: 400;
     line-height: 1.5;
-    color: rgb(91, 94, 102);
+    color: #6e6e73;
     margin: 0 0 18px;
   }
   .intro-body:last-of-type { margin-bottom: 32px; }
@@ -1029,70 +768,66 @@ const schema = [
   }
   .intro-stat { display: flex; flex-direction: column; gap: 4px; }
   .intro-stat-num {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(24px, 2.4vw, 30px);
     font-weight: 500;
     letter-spacing: -0.01em;
-    color: #0f172a;
+    color: #1d1d1f;
     line-height: 1.1;
   }
   .intro-stat-label {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 13px;
     font-weight: 400;
-    color: rgb(71, 85, 105);
+    color: #6e6e73;
     line-height: 1.3;
   }
 
   /* ---------- Service Area Map ---------- */
   .map-section {
     background-color: #ffffff;
-    padding: clamp(88px, 10vw, 128px) 0;
+    padding: clamp(70px, 7.8vw, 100px) 0 clamp(88px, 10vw, 128px);
   }
   .map-head {
-    max-width: 720px;
-    margin: 0 auto clamp(36px, 4vw, 56px);
-    text-align: center;
+    max-width: 860px;
+    margin: 0 0 40px;
   }
   .map-kicker {
     display: inline-block;
-    font-family: "Poppins", sans-serif;
-    font-size: 12px;
+    font-family: var(--font-sans);
+    font-size: 14px;
     font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
     color: #3a5dff;
     margin: 0 0 14px;
   }
   .map-h2 {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(32px, 4.5vw, 52px);
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.1;
     letter-spacing: -0.015em;
-    color: #0f172a;
+    color: #1d1d1f;
     margin: 0 0 16px;
   }
   @media (max-width: 768px) {
     .map-h2 { font-size: 32px; line-height: 1.2; }
   }
   .map-sub {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(15px, 1.2vw, 17px);
-    font-weight: 300;
-    line-height: 1.65;
-    color: rgb(71, 85, 105);
+    font-family: var(--font-sans);
+    font-size: clamp(19px, 1.6vw, 21px);
+    font-weight: 400;
+    line-height: 1.381;
+    color: #6e6e73;
     margin: 0;
   }
   .map-grid {
     display: grid;
     grid-template-columns: 1.4fr 1fr;
-    gap: clamp(24px, 4vw, 48px);
+    gap: 20px;
     align-items: stretch;
-    /* Match the "60 seconds away" banner rather than the narrower
-       .container-site the heading uses, so the map and the service-area list
-       line up with the widest block on the page. */
-    margin-inline: clamp(12px, 2.5vw, 32px);
+    max-width: var(--container-max);
+    margin-inline: auto;
+    padding-inline: 1.25rem;
   }
   /* Regional hubs list far more suburbs than a side panel can hold — Geelong
      covers 50. Squeezed into a third of the width, names like "Armstrong
@@ -1108,11 +843,7 @@ const schema = [
   .map-iframe-wrap {
     position: relative;
     overflow: hidden;
-    border-radius: 16px;
-    border: 1px solid rgba(15, 23, 42, 0.08);
-    box-shadow:
-      0 1px 2px rgba(15, 23, 42, 0.04),
-      0 10px 30px rgba(15, 23, 42, 0.08);
+    border-radius: 28px;
     min-height: 420px;
   }
   .map-iframe-wrap iframe {
@@ -1132,22 +863,19 @@ const schema = [
     min-height: 420px;
   }
   .map-list-wrap {
-    background-color: #f6f8fa;
-    border: 1px solid rgba(15, 23, 42, 0.08);
-    border-radius: 16px;
-    padding: clamp(24px, 3vw, 32px);
+    background-color: #f8f7f4;
+    border-radius: 28px;
+    padding: 28px;
     display: flex;
     flex-direction: column;
   }
   .map-list-title {
-    font-family: "Poppins", sans-serif;
-    font-size: clamp(18px, 1.6vw, 20px);
-    font-weight: 500;
-    color: #0f172a;
+    font-family: var(--font-sans);
+    font-size: 21px;
+    font-weight: 600;
+    color: #1d1d1f;
     letter-spacing: -0.005em;
     margin: 0 0 16px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
   }
   .map-list {
     list-style: none;
@@ -1176,10 +904,10 @@ const schema = [
     .map-list[data-long] { grid-template-columns: 1fr; }
   }
   .map-list-item {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 15px;
     font-weight: 400;
-    color: rgb(51, 65, 85);
+    color: #6e6e73;
     line-height: 1.6;
     padding: 4px 0;
     position: relative;
@@ -1197,7 +925,7 @@ const schema = [
     transform: translateY(-50%);
   }
   .map-list-item-hub {
-    color: #0f172a;
+    color: #1d1d1f;
     font-weight: 500;
   }
   .map-list-link {

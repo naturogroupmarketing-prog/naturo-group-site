@@ -175,7 +175,6 @@ const schema = [
     eyebrow="DVA cleaning · Port Macquarie"
     heading="DVA Cleaning Services<br />in Port Macquarie"
     tagline="Respectful in-home cleaning for DVA Gold and White card holders in Port Macquarie, coordinated with your case manager. Police-checked. Eco-conscious. Fully insured."
-    bg="/images/hero-staff-bathroom.webp"
   />
 
   <!-- 2. Intro -->
@@ -194,17 +193,17 @@ const schema = [
   />
 
   <!-- 4. How it works -->
-  <section style="background: #ffffff; padding: clamp(88px, 10vw, 128px) 0;">
-    <div class="container-site" style="max-width: 1160px;">
-      <div style="text-align: center; max-width: 720px; margin: 0 auto clamp(40px, 5vw, 56px);">
-        <h2 style="font-family: 'Poppins', sans-serif; font-size: clamp(32px, 4.5vw, 52px); font-weight: 300; line-height: 1.1; letter-spacing: -0.015em; color: #0f172a; margin: 0 0 16px;">
+  <section style="background: #ffffff; padding: clamp(70px, 7.8vw, 100px) 0 clamp(88px, 10vw, 128px);">
+    <div class="container-site">
+      <div style="max-width: 860px; margin: 0 0 40px;">
+        <h2 style="font-family: var(--font-sans); font-size: clamp(32px, 4.5vw, 52px); font-weight: 400; line-height: 1.1; letter-spacing: -0.015em; color: #1d1d1f; margin: 0 0 16px;">
           How DVA cleaning works with us
         </h2>
-        <p style="font-family: 'Poppins', sans-serif; font-size: clamp(16px, 1.3vw, 18px); font-weight: 300; line-height: 1.65; color: rgb(71, 85, 105); margin: 0;">
+        <p style="font-family: var(--font-sans); font-size: clamp(19px, 1.6vw, 21px); font-weight: 400; line-height: 1.381; color: #6e6e73; margin: 0;">
           Your DVA case manager confirms what you are entitled to. We take it from there.
         </p>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px;">
         {[
           {
             type: '1. Confirm your details',
@@ -219,9 +218,9 @@ const schema = [
             desc: 'After each visit we supply a detailed report to your case manager, so the record is kept without you having to chase it.',
           },
         ].map((f) => (
-          <div style="background: #ffffff; border: 1px solid rgba(15,23,42,0.08); border-radius: 14px; padding: 28px 26px; box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 4px 16px rgba(15,23,42,0.05);">
-            <h3 style="font-family: 'Poppins', sans-serif; font-size: 20px; font-weight: 500; line-height: 1.2; color: #0f172a; margin: 0 0 14px; padding-bottom: 14px; border-bottom: 1px solid rgba(15,23,42,0.08);">{f.type}</h3>
-            <p style="font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 300; line-height: 1.65; color: rgb(71, 85, 105); margin: 0;">{f.desc}</p>
+          <div style="background: #ffffff; border-radius: 28px; padding: 28px 26px; box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);">
+            <h3 style="font-family: var(--font-sans); font-size: 21px; font-weight: 600; line-height: 1.2; color: #1d1d1f; margin: 0 0 10px;">{f.type}</h3>
+            <p style="font-family: var(--font-sans); font-size: 17px; font-weight: 400; line-height: 1.47; color: #6e6e73; margin: 0;">{f.desc}</p>
           </div>
         ))}
       </div>
@@ -264,10 +263,10 @@ const schema = [
   <FinalCTA />
 
   <!-- 11. Suburb links (local SEO) -->
-  <section style="background: #ffffff; padding: clamp(64px, 8vw, 96px) 0; border-top: 1px solid rgba(15,23,42,0.06);">
-    <div class="container-site" style="max-width: 1160px;">
+  <section style="background: #ffffff; padding: clamp(70px, 7.8vw, 100px) 0 clamp(88px, 10vw, 128px);">
+    <div class="container-site">
       <div style="text-align: center; margin-bottom: 40px;">
-        <h2 style="font-family: 'Poppins', sans-serif; font-size: clamp(24px, 3vw, 36px); font-weight: 300; line-height: 1.2; letter-spacing: -0.01em; color: #0f172a; margin: 0;">
+        <h2 style="font-family: var(--font-sans); font-size: clamp(24px, 3vw, 36px); font-weight: 400; line-height: 1.2; letter-spacing: -0.01em; color: #1d1d1f; margin: 0;">
           DVA cleaning across Port Macquarie and the Hastings
         </h2>
       </div>
@@ -291,10 +290,10 @@ const schema = [
         ))}
       </div>
       <div style="text-align: center;">
-        <p style="font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 300; color: rgb(100, 116, 139); margin: 0 0 12px;">
+        <p style="font-family: var(--font-sans); font-size: 14px; font-weight: 400; color: #6e6e73; margin: 0 0 12px;">
           Living with disability in Port Macquarie? We also clean for NDIS participants.
         </p>
-        <a href="/ndis-cleaning-port-macquarie/" style="font-family: 'Poppins', sans-serif; font-size: 14px; font-weight: 500; color: #467FF7; text-decoration: none;">
+        <a href="/ndis-cleaning-port-macquarie/" style="font-family: var(--font-sans); font-size: 14px; font-weight: 500; color: #3a5dff; text-decoration: none;">
           NDIS Cleaning Port Macquarie &rarr;
         </a>
       </div>

@@ -218,16 +218,13 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
      submit, so scoped styles never reached it. Every class is lm- prefixed. */
   .lm-section {
     padding: clamp(64px, 8vw, 104px) 0;
-    background-color: #F9FAFD;
+    background-color: #f8f7f4;
   }
   .lm-card {
     background-color: #ffffff;
-    border-radius: 20px;
-    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 28px;
     overflow: hidden;
-    box-shadow:
-      0 1px 2px rgba(15, 23, 42, 0.04),
-      0 12px 32px rgba(15, 23, 42, 0.06);
+    box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
   }
   .lm-grid {
     display: grid;
@@ -250,29 +247,27 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
   }
   .lm-copy { min-width: 0; }
   .lm-eyebrow {
-    font-family: "Poppins", sans-serif;
-    font-size: 12px;
+    font-family: var(--font-sans);
+    font-size: 14px;
     font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: #1932FC;
+    color: #3a5dff;
     margin: 0 0 14px;
   }
   .lm-title {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(28px, 3vw, 36px);
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.15;
     letter-spacing: -0.015em;
-    color: #0f172a;
+    color: #1d1d1f;
     margin: 0 0 14px;
   }
   .lm-body {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 15px;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.65;
-    color: rgb(71, 85, 105);
+    color: #6e6e73;
     margin: 0 0 20px;
   }
   .lm-checks {
@@ -284,10 +279,10 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
     gap: 10px;
   }
   .lm-checks li {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 14px;
     line-height: 1.4;
-    color: #0f172a;
+    color: #1d1d1f;
     padding-left: 30px;
     position: relative;
   }
@@ -309,21 +304,21 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
     flex-direction: column;
     justify-content: center;
     gap: 14px;
-    background-color: #F9FAFD;
+    background-color: #f8f7f4;
     border-left: 1px solid rgba(15, 23, 42, 0.06);
   }
   .lm-field { display: flex; flex-direction: column; gap: 6px; }
   .lm-label {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 13px;
     font-weight: 500;
-    color: #0f172a;
+    color: #1d1d1f;
   }
   .lm-input {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 16px;
     padding: 13px 16px;
-    border: 1px solid rgba(15, 23, 42, 0.14);
+    border: 1px solid #d2d2d7;
     border-radius: 12px;
     background: #ffffff;
     color: #0f172a;
@@ -345,10 +340,10 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
   }
   .lm-consent input { margin-top: 3px; width: 16px; height: 16px; accent-color: #1932FC; }
   .lm-consent-text {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 13px;
     line-height: 1.5;
-    color: rgb(71, 85, 105);
+    color: #6e6e73;
   }
   .lm-submit {
     margin-top: 6px;
@@ -377,13 +372,13 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
   }
   .lm-submit[disabled] { opacity: 0.6; cursor: wait; }
   .lm-fineprint {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 12px;
-    color: rgb(100, 116, 139);
+    color: #6e6e73;
     margin: 2px 0 0;
     line-height: 1.5;
   }
-  .lm-fineprint a { color: #1932FC; text-decoration: underline; }
+  .lm-fineprint a { color: #3a5dff; text-decoration: underline; }
 
   /* Thank-you panel */
   .lm-thanks { align-items: flex-start; gap: 0; }
@@ -397,11 +392,11 @@ const formId = `lm-${filename}-${Math.random().toString(36).slice(2, 8)}`;
       rgba(25, 50, 252, 0.08);
   }
   .lm-thanks-title {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(22px, 2.2vw, 26px);
     font-weight: 400;
     line-height: 1.2;
-    color: #0f172a;
+    color: #1d1d1f;
     margin: 0 0 8px;
   }
   .lm-thanks .lm-body { margin-bottom: 22px; }

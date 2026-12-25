@@ -1,22 +1,70 @@
 ---
+// The hero on every page: the home page's pictures, octopus reel, tint and
+// slide dots. Each page passes its own words; the defaults are the home page's.
+// Put something in the slot (as the guide articles do) to replace the heading,
+// line and buttons altogether.
 import { site, ctaPrimary, ctaPhone } from '../data/site';
 import HeroDots from './HeroDots.astro';
 
+interface Button {
+  href: string;
+  text: string;
+  icon?: 'arrow' | 'phone';
+  /** Opens the quote popup instead of following the link. */
+  quote?: boolean;
+}
+interface Props {
+  kicker?: string;
+  /** May contain <br />. */
+  heading?: string;
+  tagline?: string;
+  primary?: Button;
+  /** Describes the first picture for search engines and screen readers. */
+  imageAlt?: string;
+  /** An extra local picture, shown second (e.g. Eastern Beach for Geelong). */
+  place?: { src: string; label: string };
+  /** null hides the second button. */
+  secondary?: Button | null;
+}
+
+const {
+  kicker = 'Eco-friendly',
+  heading = 'House Cleaning<br />in Australia',
+  tagline = site.tagline,
+  primary = { ...ctaPrimary, icon: 'arrow', quote: true },
+  secondary = { ...ctaPhone, icon: 'phone' },
+  imageAlt,
+  place,
+} = Astro.props;
+
+const buttons = [
+  { ...primary, look: 'hero-btn-primary' },
+  ...(secondary ? [{ ...secondary, look: 'hero-btn-secondary' }] : []),
+];
+const custom = Astro.slots.has('default');
+
 const slides = [
-  '/images/hero-cleaner-kitchen.webp',
-  '/images/hero-octopus.webp',
-  '/images/hero-cleaner-bookshelf.webp',
+  { name: 'kitchen', src: '/images/hero-cleaner-kitchen.webp', hold: 8000, label: 'cleaner in the kitchen' },
+  ...(place ? [{ name: 'place', src: place.src, hold: 7000, label: place.label }] : []),
+  // The octopus clip lasts 6.6s; the next slide starts fading in at 6.3s, so
+  // the clip never sits frozen on its last frame.
+  { name: 'octopus', src: '/images/hero-octopus.webp', hold: 6300, label: 'octopus' },
+  { name: 'bookshelf', src: '/images/hero-cleaner-bookshelf.webp', hold: 8000, label: 'cleaner at the bookshelf' },
 ];
 ---
 
+{Astro.url.pathname !== '/' && !imageAlt && <link rel="preload" as="image" href={slides[0].src} fetchpriority="high" />}
 <section class="hero relative overflow-hidden">
   <div class="hero-slides absolute inset-0">
-    {slides.map((src, i) => (
+    {slides.map(({ name, src }, i) => (
       <div
-        class="hero-slide"
-        style={`background-image: url(${src});`}
+        class={`hero-slide is-${name}`}
+        style={i === 0 && imageAlt ? undefined : `background-image: url(${src});`}
       >
-        {i === 1 && (
+        {i === 0 && imageAlt && (
+          <img class="hero-img" src={src} alt={imageAlt} fetchpriority="high" decoding="async" />
+        )}
+        {name === 'octopus' && (
           <video
             class="hero-video"
             muted
@@ -40,34 +88,36 @@ const slides = [
          the matching CTAs in the other banner sections. The max-width
          still caps the column on desktop. -->
     <div class="w-full max-w-[800px]">
-      <h1 class="hero-h1" style="color:#ffffff;">
-        <span class="hero-h1-kicker">Eco-friendly</span>House Cleaning<br />in Australia
-      </h1>
-      <p class="hero-tagline">{site.tagline}</p>
-      <div class="hero-cta-stack">
-        <a href={ctaPrimary.href} data-quote-cta class="hero-btn-primary">
-          <span>{ctaPrimary.text}</span>
-          <span class="hero-btn-icon" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </span>
-        </a>
-        <a href={ctaPhone.href} class="hero-btn-secondary">
-          <span>{ctaPhone.text}</span>
-          <span class="hero-btn-icon" aria-hidden="true">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          </span>
-        </a>
-      </div>
-      <div class="hero-partners">
-        <p class="hero-partners-label">Partners &amp; Providers</p>
-        <img src="/images/partners-composite.webp" alt="Partners and providers: NRMA, phsa, ipar, Allianz, QBE" class="hero-partners-img" width="300" height="156" loading="lazy" />
-      </div>
+      {custom ? <slot /> : (
+        <Fragment>
+          <h1 class="hero-h1" style="color:#ffffff;">
+            {kicker && <span class="hero-h1-kicker">{kicker}</span>}<Fragment set:html={heading} />
+          </h1>
+          <p class:list={['hero-tagline', { 'is-long': tagline.length > 45 }]}>{tagline}</p>
+          <div class="hero-cta-stack">
+            {buttons.map((b) => (
+              <a href={b.href} data-quote-cta={b.quote ? '' : undefined} class={b.look}>
+                <span>{b.text}</span>
+                <span class="hero-btn-icon" aria-hidden="true">
+                  {b.icon === 'phone' ? (
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  ) : (
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                  )}
+                </span>
+              </a>
+            ))}
+          </div>
+          <div class="hero-partners">
+            <p class="hero-partners-label">Partners &amp; Providers</p>
+            <img src="/images/partners-composite.webp" alt="Partners and providers: NRMA, phsa, ipar, Allianz, QBE" class="hero-partners-img" width="300" height="156" loading="lazy" />
+          </div>
+        </Fragment>
+      )}
     </div>
   </div>
 </section>
-<!-- The octopus clip lasts 6.6s; the next slide starts fading in at 6.3s, so
-     the clip never sits frozen on its last frame. -->
-<HeroDots holds={[8000, 6300, 8000]} labels={['cleaner in the kitchen', 'octopus', 'cleaner at the bookshelf']} />
+<HeroDots holds={slides.map((s) => s.hold)} labels={slides.map((s) => s.label)} />
 
 <style>
   .hero {
@@ -125,6 +175,16 @@ const slides = [
     color: #FEB91C;
     margin-top: 16px;
     letter-spacing: 0.005em;
+  }
+  /* Longer lines stay in the dark left side, off the cleaner. */
+  .hero-tagline.is-long {
+    max-width: min(460px, 42vw);
+    font-size: clamp(15px, 1.4vw, 19px);
+    text-wrap: balance;
+    text-shadow: 0 1px 12px rgba(15, 23, 36, 0.6);
+  }
+  @media (max-width: 640px) {
+    .hero-tagline.is-long { max-width: 330px; }
   }
   .hero-cta-stack {
     margin-top: 28px;
@@ -233,6 +293,10 @@ const slides = [
     pointer-events: none;
   }
 
+  .hero-img { width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 640px) {
+    .hero-img { object-position: 56% center; }
+  }
   /* The crossfade itself is run by HeroDots.astro. */
   .hero-slide {
     position: absolute;
@@ -241,11 +305,23 @@ const slides = [
     background-position: center;
     background-repeat: no-repeat;
   }
+  /* Local picture: keep its subject, on the right, in frame on phones. */
+  .hero-slide.is-place { background-position: 60% center; }
+  @media (max-width: 640px) {
+    .hero-slide.is-place { background-position: 76% center; }
+    /* Shade behind the words: keeps the yellow line easy to read. */
+    .hero-slide.is-place::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, rgba(22, 32, 48, 0) 34%, rgba(22, 32, 48, 0.72) 56%, rgba(22, 32, 48, 0.78) 100%);
+    }
+  }
   /* Slide 3, the bookshelf: keep the floor, her shoes and the cat in frame,
      with a little extra shade behind the text on this slide only (the gold
      frame, table and books sit right under the headline and tagline). */
-  .hero-slide:nth-child(3) { background-position: center bottom; }
-  .hero-slide:nth-child(3)::after {
+  .hero-slide.is-bookshelf { background-position: center bottom; }
+  .hero-slide.is-bookshelf::after {
     content: "";
     position: absolute;
     inset: 0;
@@ -254,35 +330,35 @@ const slides = [
   /* Wide screens crop the height hard, so they get a slightly wider cut:
      her head and the cat stay in frame, and she stays clear of the headline. */
   @media (min-width: 1600px) {
-    .hero-slide:nth-child(3) {
+    .hero-slide.is-bookshelf {
       background-image: url(/images/hero-cleaner-bookshelf-wide.webp) !important;
       background-position: center 58%;
     }
   }
   @media (min-width: 2100px) {
-    .hero-slide:nth-child(3) { background-position: center 37%; }
+    .hero-slide.is-bookshelf { background-position: center 37%; }
   }
   /* On phones the wide kitchen photo is cropped hard. Nudge the crop right
      so her face, the shirt logo and the oranges all stay in frame, clear of
      the headline. */
   @media (max-width: 640px) {
-    .hero-slide:nth-child(1) { background-position: 56% center; }
+    .hero-slide.is-kitchen { background-position: 56% center; }
     /* The octopus comes from a tall reel frame: phones get a tall cut of it
        (head above the headline) instead of a hard crop of the wide one. */
-    .hero-slide:nth-child(2) {
+    .hero-slide.is-octopus {
       background-image: url(/images/hero-octopus-tall.webp) !important;
       background-position: 70% center;
     }
     /* Phones get a tall cut of the bookshelf, so she and the cat both fit. */
-    .hero-slide:nth-child(3) {
+    .hero-slide.is-bookshelf {
       background-image: url(/images/hero-cleaner-bookshelf-phone.webp) !important;
       background-position: center bottom;
     }
-    .hero-slide:nth-child(3)::after {
+    .hero-slide.is-bookshelf::after {
       background: radial-gradient(ellipse 90% 30% at 30% 66%, rgba(22, 32, 48, 0.74) 0%, rgba(22, 32, 48, 0.52) 60%, rgba(22, 32, 48, 0) 100%);
     }
   }
-  /* Slide 2 plays the octopus opening and ending of the reel, joined. The slide's
+  /* The octopus slide plays the octopus opening and ending of the reel, joined. The slide's
      background still shows underneath until the clip is ready (and on
      reduced-motion / data-saver, where the clip is never loaded). */
   .hero-video {
@@ -324,7 +400,7 @@ const slides = [
 </style>
 
 <script>
-  // Plays the octopus clip each time slide 2 comes up (HeroDots.astro sends
+  // Plays the octopus clip each time its slide comes up (HeroDots.astro sends
   // these events). Until it has downloaded, the slide's still picture shows.
   const video = document.querySelector<HTMLVideoElement>('.hero-video');
   const slide = video?.parentElement;

@@ -88,20 +88,18 @@ import LeadMagnet from '../components/LeadMagnet.astro';
   .pg-intro-col { display: flex; flex-direction: column; gap: 20px; }
   .pg-intro-eyebrow {
     margin: 0;
-    font-family: "Poppins", sans-serif;
-    font-size: 12px;
+    font-family: var(--font-sans);
+    font-size: 14px;
     font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: #1932FC;
+    color: #3a5dff;
   }
   .pg-intro-h2 {
     margin: 0;
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(32px, 4.5vw, 52px);
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.15;
-    color: #0f172a;
+    color: #1d1d1f;
   }
   .pg-intro-cover {
     display: block;
@@ -112,11 +110,11 @@ import LeadMagnet from '../components/LeadMagnet.astro';
   }
   .pg-intro-body {
     margin: 0;
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(16px, 1.3vw, 18px);
     font-weight: 400;
     line-height: 1.7;
-    color: rgb(91, 94, 102);
+    color: #6e6e73;
   }
   .pg-intro-stats {
     display: grid;
@@ -127,15 +125,15 @@ import LeadMagnet from '../components/LeadMagnet.astro';
   }
   .pg-intro-stat { display: flex; flex-direction: column; gap: 4px; }
   .pg-intro-stat-num {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(24px, 2.4vw, 30px);
     font-weight: 500;
-    color: #0f172a;
+    color: #1d1d1f;
   }
   .pg-intro-stat-label {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-sans);
     font-size: 13px;
-    color: rgb(71, 85, 105);
+    color: #6e6e73;
   }
   @media (max-width: 768px) {
     .pg-intro-inner { grid-template-columns: 1fr; }

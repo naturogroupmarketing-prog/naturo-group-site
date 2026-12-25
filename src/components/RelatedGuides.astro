@@ -75,31 +75,38 @@ const hasContent = guides.length > 0 || services.length > 0;
 
 <style>
   .rg-section {
-    padding: 56px 0;
-    background: #f7f8fa;
+    padding: clamp(70px, 7.8vw, 100px) 0 clamp(88px, 10vw, 128px);
+    background: #f8f7f4;
   }
   .rg-h2 {
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-sans);
     font-size: clamp(1.4rem, 3vw, 1.9rem);
     font-weight: 600;
-    color: rgb(15, 23, 42);
+    color: #1d1d1f;
     margin: 0 0 8px;
   }
   .rg-sub {
-    font-size: 1rem;
-    color: rgb(91, 94, 102);
+    font-size: clamp(19px, 1.6vw, 21px);
+    line-height: 1.381;
+    color: #6e6e73;
     margin: 0 0 28px;
   }
   .rg-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 28px;
+    gap: 20px;
+  }
+  .rg-col {
+    background: #ffffff;
+    border-radius: 28px;
+    padding: 28px;
+    box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
   }
   .rg-h3 {
-    font-family: 'Poppins', sans-serif;
-    font-size: 1rem;
+    font-family: var(--font-sans);
+    font-size: 21px;
     font-weight: 600;
-    color: rgb(15, 23, 42);
+    color: #1d1d1f;
     margin: 0 0 12px;
   }
   .rg-list {
@@ -111,14 +118,13 @@ const hasContent = guides.length > 0 || services.length > 0;
     gap: 10px;
   }
   .rg-list a {
-    color: rgb(13, 84, 88);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    font-size: 1rem;
+    color: #0066cc;
+    text-decoration: none;
+    font-size: 17px;
     line-height: 1.5;
   }
   .rg-list a:hover,
   .rg-list a:focus-visible {
-    color: rgb(9, 60, 63);
+    text-decoration: underline;
   }
 </style>

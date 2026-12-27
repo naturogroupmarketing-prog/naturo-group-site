@@ -5,7 +5,7 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
 <div class="banner-wrap">
 <section class="sixty-section">
   <picture>
-    <source media="(max-width: 640px)" srcset="/images/pearl-booking-garden-phone.webp" width="1160" height="1200" />
+    <source media="(max-width: 640px)" srcset="/images/pearl-booking-garden-phone-tall.webp" width="1160" height="1680" />
     <img class="sixty-bg" src="/images/pearl-booking-garden.webp" alt="Illustration of an older couple having tea in their garden: she smiles as she books a clean on her phone, and he looks over from his newspaper" width="2560" height="1440" loading="lazy" decoding="async" />
   </picture>
   <div class="sixty-overlay"></div>
@@ -196,27 +196,20 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
     .sixty-h2 { max-width: 9.4em; }
     .sixty-h2-break { display: none; }
   }
-  /* Tablets and phones: heading on top, the couple below, buttons at the foot. */
-  @media (max-width: 1068px) {
-    .sixty-section { min-height: calc(54vw + 80px); align-items: stretch; padding-block: 28px 32px; }
-    .sixty-bg {
-      inset: auto 0 0;
-      height: auto;
-      aspect-ratio: 16 / 9;
-      -webkit-mask-image: linear-gradient(transparent 0%, #000 14%);
-      mask-image: linear-gradient(transparent 0%, #000 14%);
-    }
-    .sixty-overlay { background-image: linear-gradient(180deg, rgba(20, 28, 20, 0) 78%, rgba(20, 28, 20, 0.5) 100%); }
+  /* Tablets: the computer layout, narrower. The whole photo shows, words over the lawn. */
+  @media (min-width: 641px) and (max-width: 1068px) {
+    .sixty-section { min-height: 54vw; padding-block: 28px; }
+    .sixty-content { max-width: 36%; }
+    .sixty-h2 { font-size: clamp(28px, 4.2vw, 42px); }
+  }
+  /* Phones: the photo fills the panel (its trees carry on up behind the words),
+     heading on top, the couple below, buttons at the foot. No flat colour. */
+  @media (max-width: 640px) {
+    .sixty-section { min-height: calc(103vw + 118px); align-items: stretch; padding-block: 28px 76px; /* foot gap as the hero's */ }
+    .sixty-bg { object-position: 50% 100%; }
+    .sixty-overlay { background-image: linear-gradient(180deg, rgba(20, 28, 20, 0.45) 0%, rgba(20, 28, 20, 0.3) 22%, rgba(20, 28, 20, 0) 38%, rgba(20, 28, 20, 0) 78%, rgba(20, 28, 20, 0.5) 100%); }
     .sixty-inner { display: flex; }
     .sixty-content { display: flex; flex-direction: column; justify-content: space-between; width: 100%; max-width: none; }
-  }
-  @media (max-width: 640px) {
-    .sixty-section { min-height: calc(103vw + 118px); padding-bottom: 76px; /* foot gap as the hero's */ }
-    .sixty-bg {
-      aspect-ratio: 1160 / 1200;
-      -webkit-mask-image: linear-gradient(transparent 0%, rgba(0, 0, 0, 0.35) 5%, #000 13%);
-      mask-image: linear-gradient(transparent 0%, rgba(0, 0, 0, 0.35) 5%, #000 13%);
-    }
   }
 </style>
 

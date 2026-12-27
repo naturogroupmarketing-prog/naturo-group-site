@@ -240,7 +240,7 @@ export const posts: BlogPost[] = [
       {
         type: 'cta',
         heading: 'Time-poor? Let us handle the bathrooms.',
-        body: 'Naturo Group’s regular and deep-clean services include shower screens, grout and tile restoration — booked in 60 seconds.',
+        body: 'Naturo Group’s regular and deep-clean services include shower screens, grout and tile restoration. Start a free quote in about 60 seconds.',
         href: '/services/house-cleaning/',
         label: 'Get a free quote',
       },
@@ -656,7 +656,7 @@ export const posts: BlogPost[] = [
       {
         type: 'cta',
         heading: 'Want a guaranteed bond back?',
-        body: 'Naturo Group end-of-lease cleans are bond-back guaranteed and use eco-friendly products only. Quotes in 60 seconds.',
+        body: 'Naturo Group end-of-lease cleans are bond-back guaranteed and use eco-friendly products only. Start a free quote in about 60 seconds.',
         href: '/services/end-of-lease/',
         label: 'Get an end-of-lease quote',
       },
@@ -666,7 +666,7 @@ export const posts: BlogPost[] = [
         items: [
           {
             q: 'How much does end-of-lease cleaning cost in Australia?',
-            a: 'The price rises with bedrooms, bathrooms, the condition of the property and add-ons such as windows or a garage. Naturo Group end-of-lease cleans start from $530 including GST — call 1300 876 472 or book online for a current quote.',
+            a: 'The price rises with bedrooms, bathrooms, the condition of the property and add-ons such as windows or a garage. Naturo Group end-of-lease cleans start from $530 including GST for smaller homes. Call 1300 876 472 or ask for a free quote online.',
           },
           {
             q: 'What happens if my agent isn’t happy with the clean?',
@@ -834,10 +834,10 @@ export const posts: BlogPost[] = [
   {
     slug: 'end-of-lease-cleaning-geelong-checklist',
     category: 'End of Lease',
-    title: 'End of Lease Cleaning Geelong: The Complete Checklist [2026]',
+    title: 'End of Lease Cleaning Geelong: The Complete Checklist [2027]',
     excerpt:
       'Everything Geelong property managers check at final inspection — room by room, with tips to get your full bond back.',
-    metaTitle: 'End of Lease Cleaning Geelong Checklist 2026',
+    metaTitle: 'End of Lease Cleaning Geelong Checklist 2027',
     metaDescription:
       'The room-by-room checklist Geelong property managers use at final inspection. Avoid bond deductions, and see what a professional bond clean costs.',
     keywords: [
@@ -849,7 +849,7 @@ export const posts: BlogPost[] = [
       'geelong bond back guarantee',
     ],
     publishedDate: '2026-05-06',
-    updatedDate: '2026-12-24',
+    updatedDate: '2026-12-27',
     readMinutes: 9,
     heroImage: '/images/hero-bathroom.webp',
     intro:
@@ -869,7 +869,7 @@ export const posts: BlogPost[] = [
         type: 'callout',
         title: 'About the prices in this guide',
         body:
-          'The figures below are indicative ranges to help you budget \u2014 they are not a quote. Every home is priced individually on its size, condition, access and any extras you need. Tell us what you\u2019re after and we\u2019ll come back with a free, no-obligation quote.',
+          'The figures below are our starting prices, to help you budget \u2014 they are not a quote. Every home is priced individually on its size, condition, access and any extras you need. Tell us what you\u2019re after and we\u2019ll come back with a free, no-obligation quote.',
       },
       { type: 'h2', text: 'Why bond cleans fail in Geelong' },
       {
@@ -935,7 +935,7 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'Outdoor areas & garage' },
       {
         type: 'p',
-        text: 'Outdoor areas are often forgotten but increasingly included in Geelong tenancy agreements. Check your lease before assuming you\'re off the hook.',
+        text: 'Outdoor areas are easy to forget. Check your lease and entry condition report to see what you are responsible for.',
       },
       {
         type: 'ul',
@@ -954,12 +954,12 @@ export const posts: BlogPost[] = [
       },
       {
         type: 'p',
-        text: 'Geelong bond clean prices vary by property size and condition:',
+        text: 'Our bond clean prices depend on the size and condition of the property:',
       },
       {
         type: 'ul',
         items: [
-          'NATURO GROUP end-of-lease cleans start from $530 including GST',
+          'NATURO GROUP end-of-lease cleans start from $530 including GST for smaller homes',
           'Larger or heavily soiled properties take longer and are quoted on size and condition',
           'Carpet steam cleaning is booked separately with a carpet specialist',
           'External windows are an add-on, priced on storey access',
@@ -977,11 +977,11 @@ export const posts: BlogPost[] = [
       },
       {
         type: 'p',
-        text: 'The key question: does the professional clean cost less than the bond deduction risk? In most cases, yes — especially when you factor in your time and the cost of re-cleaning if the first attempt fails inspection.',
+        text: 'The key question: does the professional clean cost less than the bond deduction risk? Weigh up your own time, and the cost of a re-clean if the first attempt does not pass inspection.',
       },
       {
         type: 'cta',
-        heading: 'Get a Geelong bond clean quote in 60 seconds',
+        heading: 'Start a Geelong bond clean quote in 60 seconds',
         body: 'Police-checked team, 72-hour bond-back guarantee, eco-friendly products. Serving Greater Geelong and the Bellarine Peninsula.',
         href: '/end-of-lease-cleaning-geelong/',
         label: 'See end of lease cleaning',
@@ -992,11 +992,11 @@ export const posts: BlogPost[] = [
         items: [
           {
             q: 'Do Geelong property managers require a professional receipt?',
-            a: 'Most don\'t legally require a professional receipt for a general bond clean, but many Real Estate Institute of Victoria (REIV) leases do require professional carpet cleaning if the property had carpets when you moved in. Check your entry condition report.',
+            a: 'Not automatically. For Victorian rental agreements signed from 29 March 2021, a rental provider can only ask for professional cleaning if it is needed to return the home to the state it was in when you moved in, allowing for fair wear and tear, or if its condition calls for it. Consumer Affairs Victoria explains this on its condition reports page (consumer.vic.gov.au). Check your entry condition report, and keep your cleaning receipt either way.',
           },
           {
             q: 'How long does a bond clean take in Geelong?',
-            a: 'A 2-bedroom unit takes 6–8 hours for a professional team. A 4-bedroom house can take 10–14 hours. DIY will typically take 1.5–2× longer without specialist products and equipment.',
+            a: 'Allow around 10–12 hours of cleaning for a 2-bedroom property. Larger homes, heavy build-up, outdoor areas and garages take longer. Doing it yourself usually takes longer again without professional products and equipment.',
           },
           {
             q: 'Do I need to be present for the bond clean?',
@@ -1021,25 +1021,25 @@ export const posts: BlogPost[] = [
     category: 'Pricing',
     title: 'How Much Does NDIS Cleaning Cost? [2026-27 Price Limits]',
     excerpt:
-      'What NDIS cleaning costs under the 2026-27 price limits — the hourly cap, what your plan pays for, how it is claimed, and the 1 December 2026 increase.',
+      'What NDIS cleaning costs under the 2026-27 price limits — the hourly cap, what your plan pays for, and how it is claimed.',
     metaTitle: 'NDIS Cleaning Cost 2026-27 | Hourly Price Limits',
     metaDescription:
-      'The NDIS price limit for house cleaning is $60.10/hr, rising to $64.59 on 1 December 2026. What your plan covers, how it is claimed, and what it costs a year.',
+      'The NDIS price limit for house cleaning is $64.59/hr since 1 December 2026. What your plan covers, how it is claimed, and what it costs a year.',
     keywords: [
       'ndis cleaning cost',
       'how much does ndis cleaning cost',
-      'ndis cleaning rates 2026',
+      'ndis cleaning rates 2027',
       'ndis house cleaning price limit',
       '01_020_0120_1_1',
       'ndis cleaning cost geelong',
       'ndis cleaning cost port macquarie',
     ],
     publishedDate: '2026-10-30',
-    updatedDate: '2026-12-24',
+    updatedDate: '2026-12-27',
     readMinutes: 6,
     heroImage: '/images/hero-kitchen.webp',
     intro:
-      'NDIS cleaning is paid hourly against a national price limit, not quoted like a private clean. For 2026-27 that limit is $60.10 per hour, and it rises to $64.59 from 1 December 2026. This guide explains what that means for a participant, what the funding covers, what a year of cleaning draws from a plan, and what you can and cannot claim.',
+      'NDIS cleaning is paid hourly against a national price limit, not quoted like a private clean. That limit has been $64.59 per hour since 1 December 2026, up from $60.10. This guide explains what that means for a participant, what the funding covers, what a year of cleaning draws from a plan, and what you can and cannot claim.',
     toc: [
       { id: 'the-price-limit', label: 'The NDIS price limit' },
       { id: 'what-you-pay', label: 'What you actually pay' },
@@ -1053,7 +1053,7 @@ export const posts: BlogPost[] = [
         type: 'callout',
         title: 'Where these figures come from',
         body:
-          'Every rate below is the published NDIS price limit, taken from the NDIS’s own pricing announcements and current at 30 October 2026. They are caps set by the NDIA, not NATURO GROUP’s prices — and they are national, so they are identical everywhere outside remote and very remote areas.',
+          'Every rate below is the published NDIS price limit, taken from the NDIS’s own pricing announcements for the limits that took effect on 1 December 2026. They are caps set by the NDIA, not NATURO GROUP’s prices — and they are national, so they are identical everywhere outside remote and very remote areas.',
       },
       { type: 'h2', text: 'The NDIS price limit for cleaning in 2026-27' },
       {
@@ -1063,14 +1063,14 @@ export const posts: BlogPost[] = [
       {
         type: 'ul',
         items: [
-          'House Cleaning and Other Household Activities (01_020_0120_1_1) \u2014 $60.10 per hour now, $64.59 from 1 December 2026',
-          'House or Yard Maintenance (01_019_0120_1_1) \u2014 $59.01 per hour now, $63.42 from 1 December 2026',
+          'House Cleaning and Other Household Activities (01_020_0120_1_1) \u2014 $64.59 per hour since 1 December 2026 (was $60.10)',
+          'House or Yard Maintenance (01_019_0120_1_1) \u2014 $63.42 per hour since 1 December 2026 (was $59.01)',
           'Remote and very remote areas carry higher limits; Geelong and Port Macquarie are neither, so the national rate applies in both',
         ],
       },
       {
         type: 'p',
-        text: 'The December increase follows the Fair Work Commission\u2019s decision on wages under Schedule E of the SCHADS award. It is an increase to the cap, not an automatic price rise \u2014 providers may charge up to the limit, not more.',
+        text: 'The December 2026 increase followed the Fair Work Commission\u2019s decision on wages under Schedule E of the SCHADS award. It was an increase to the cap, not an automatic price rise \u2014 providers may charge up to the limit, not more.',
       },
       { type: 'h2', text: 'What you actually pay' },
       {
@@ -1080,10 +1080,9 @@ export const posts: BlogPost[] = [
       {
         type: 'ul',
         items: [
-          'A two-hour fortnightly clean at $60.10 draws about $3,125 a year from Core Supports',
-          'A three-hour fortnightly clean draws about $4,690 a year',
-          'Weekly two-hour cleans draw about $6,250 a year',
-          'From 1 December 2026 each of those rises by roughly 7.5% at the new cap',
+          'A two-hour fortnightly clean at $64.59 draws about $3,360 a year from Core Supports',
+          'A three-hour fortnightly clean draws about $5,040 a year',
+          'Weekly two-hour cleans draw about $6,720 a year',
         ],
       },
       {
@@ -1152,7 +1151,7 @@ export const posts: BlogPost[] = [
         items: [
           {
             q: 'How much does NDIS cleaning cost per hour in Geelong or Port Macquarie?',
-            a: 'The national price limit is $60.10 per hour for House Cleaning and Other Household Activities (line item 01_020_0120_1_1), rising to $64.59 per hour from 1 December 2026. The limit is national, so it is the same in Geelong, Port Macquarie and anywhere else outside remote areas. It is a cap rather than a set price \u2014 a provider may charge up to it.',
+            a: 'The national price limit is $64.59 per hour for House Cleaning and Other Household Activities (line item 01_020_0120_1_1). It rose from $60.10 on 1 December 2026. The limit is national, so it is the same in Geelong, Port Macquarie and anywhere else outside remote areas. It is a cap rather than a set price \u2014 a provider may charge up to it.',
           },
           {
             q: 'Do I pay anything out of pocket?',
@@ -1167,8 +1166,8 @@ export const posts: BlogPost[] = [
             a: 'Plan-managed and self-managed participants. Agency-managed (NDIA-managed) funding cannot be used with us.',
           },
           {
-            q: 'Why is the rate going up in December 2026?',
-            a: 'The NDIA is lifting four support-item limits following the Fair Work Commission\u2019s decision to increase wages under Schedule E of the SCHADS award. House cleaning moves from $60.10 to $64.59 per hour at the national rate from 1 December 2026.',
+            q: 'Why did the rate go up in December 2026?',
+            a: 'The NDIA lifted four support-item limits following the Fair Work Commission\u2019s decision to increase wages under Schedule E of the SCHADS award. House cleaning moved from $60.10 to $64.59 per hour at the national rate on 1 December 2026.',
           },
         ],
       },
@@ -1178,12 +1177,12 @@ export const posts: BlogPost[] = [
   {
     slug: 'house-cleaning-cost-geelong',
     category: 'Pricing',
-    title: 'How Much Does House Cleaning Cost in Geelong? [2026 Pricing Guide]',
+    title: 'How Much Does House Cleaning Cost in Geelong? [2027 Pricing Guide]',
     excerpt:
-      'Honest 2026 pricing for regular, deep and end-of-lease cleaning across Geelong — what\'s included, what affects the price and how to compare quotes.',
-    metaTitle: 'House Cleaning Cost Geelong 2026 | Prices',
+      'Honest 2027 pricing for regular, deep and end-of-lease cleaning across Geelong — what\'s included, what affects the price and how to compare quotes.',
+    metaTitle: 'House Cleaning Cost Geelong 2027 | Prices',
     metaDescription:
-      'House cleaning costs in Geelong for 2026. Honest prices for regular, deep and bond cleans — what affects cost and how to compare quotes.',
+      'House cleaning costs in Geelong for 2027. Honest prices for regular, deep and bond cleans — what affects cost and how to compare quotes.',
     keywords: [
       'house cleaning cost geelong',
       'how much does house cleaning cost geelong',
@@ -1193,11 +1192,11 @@ export const posts: BlogPost[] = [
       'geelong house cleaner price',
     ],
     publishedDate: '2026-05-06',
-    updatedDate: '2026-12-24',
+    updatedDate: '2026-12-27',
     readMinutes: 7,
     heroImage: '/images/hero-kitchen.webp',
     intro:
-      'Geelong house cleaning prices vary widely — from $38/hr for a basic regular clean to $1,200+ for a full bond clean on a large family home. This guide breaks down what you\'ll actually pay in 2026, what\'s included at each price point, and the factors that push costs up or down.',
+      'A regular house clean in Geelong with NATURO GROUP starts from $160.82 including GST for a 2-hour weekly or fortnightly visit. Deep cleans start from $375 and end-of-lease cleans for smaller homes from $530, both including GST. This guide covers what a typical home costs, what is included, and what pushes the price up or down.',
     toc: [
       { id: 'regular-clean-prices', label: 'Regular clean prices' },
       { id: 'deep-clean-prices', label: 'Deep clean prices' },
@@ -1211,9 +1210,9 @@ export const posts: BlogPost[] = [
         type: 'callout',
         title: 'About the prices in this guide',
         body:
-          'The figures below are indicative ranges to help you budget \u2014 they are not a quote. Every home is priced individually on its size, condition, access and any extras you need. Tell us what you\u2019re after and we\u2019ll come back with a free, no-obligation quote.',
+          'The figures below are our starting prices, to help you budget \u2014 they are not a quote. Every home is priced individually on its size, condition, access and any extras you need. Tell us what you\u2019re after and we\u2019ll come back with a free, no-obligation quote.',
       },
-      { type: 'h2', text: 'Regular house cleaning prices in Geelong (2026)' },
+      { type: 'h2', text: 'Regular house cleaning prices in Geelong (2027)' },
       {
         type: 'p',
         text: 'A regular weekly or fortnightly clean is the most common service in Geelong. NATURO GROUP prices a regular clean by the time your home takes, and these are our current prices:',
@@ -1227,7 +1226,12 @@ export const posts: BlogPost[] = [
           'Larger homes take longer and are quoted on size and condition',
         ],
       },
-      { type: 'h2', text: 'Deep clean prices in Geelong (2026)' },
+      { type: 'h2', text: 'How much is a fortnightly clean for a 3-bedroom house in Geelong?' },
+      {
+        type: 'p',
+        text: 'Most 3-bedroom homes take us about 2 to 3 hours for a regular clean. At our current prices that is $160.82 for 2 hours or $241.24 for 3 hours, including GST, each fortnight. The number of bathrooms and the condition of the home decide which end you land on, so we confirm the price in your free quote.',
+      },
+      { type: 'h2', text: 'Deep clean prices in Geelong (2027)' },
       {
         type: 'p',
         text: 'A deep clean is a once-off thorough clean for homes that haven\'t been professionally cleaned recently, seasonal spring cleans, or pre-sale preparation. It covers everything in a regular clean plus inside cupboards, windows, ovens and behind appliances.',
@@ -1240,7 +1244,7 @@ export const posts: BlogPost[] = [
           'Carpet steam cleaning is booked separately with a carpet specialist',
         ],
       },
-      { type: 'h2', text: 'End of lease (bond) cleaning prices in Geelong (2026)' },
+      { type: 'h2', text: 'End of lease (bond) cleaning prices in Geelong (2027)' },
       {
         type: 'p',
         text: 'Bond cleaning is the most thorough — and most expensive — type of residential clean. It\'s priced for condition as much as size, and includes everything a property manager will check at final inspection.',
@@ -1248,7 +1252,7 @@ export const posts: BlogPost[] = [
       {
         type: 'ul',
         items: [
-          'NATURO GROUP end-of-lease cleans start from $530 including GST',
+          'NATURO GROUP end-of-lease cleans start from $530 including GST for smaller homes',
           'Larger or heavily soiled properties take longer and are quoted on size and condition',
           'Carpet steam cleaning is booked separately with a carpet specialist',
         ],
@@ -1271,12 +1275,12 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'Hourly vs flat rate — which is better for Geelong homes?' },
       {
         type: 'p',
-        text: 'Hourly billing means you pay for the exact time spent. It\'s better for small or well-maintained homes where the scope is limited. Flat-rate billing gives you a fixed price regardless of time — better for larger homes or when you need certainty for budgeting or rental purposes. Most Geelong families prefer flat-rate for regular cleans.',
+        text: 'Hourly billing means you pay for the exact time spent. It\'s better for small or well-maintained homes where the scope is limited. Flat-rate billing gives you a fixed price regardless of time — better for larger homes or when you need certainty for budgeting or rental purposes.',
       },
       {
         type: 'cta',
         heading: 'Get a free quote for your Geelong home',
-        body: 'Answer 3 questions in about 60 seconds and we come back with a price for your home \u2014 no phone call needed. Police-checked, eco-friendly Geelong team.',
+        body: 'Answer a few questions in about 60 seconds and we come back with a price for your home \u2014 no phone call needed. Police-checked, eco-friendly Geelong team.',
         href: '/house-cleaning-geelong/',
         label: 'House cleaning in Geelong',
       },
@@ -1309,7 +1313,7 @@ export const posts: BlogPost[] = [
     title: 'NDIS Cleaning in Geelong: What Support Participants Need to Know',
     excerpt:
       'How NDIS cleaning funding works in Geelong, what\'s covered, how to claim it and what to look for in a provider.',
-    metaTitle: 'NDIS Cleaning Geelong Guide 2026',
+    metaTitle: 'NDIS Cleaning Geelong Guide 2027',
     metaDescription:
       'How NDIS cleaning works in Geelong — funding types, what\'s covered, line item codes and how to choose a provider.',
     keywords: [
@@ -1505,12 +1509,12 @@ export const posts: BlogPost[] = [
   {
     slug: 'end-of-lease-cleaning-port-macquarie-checklist',
     category: 'End of Lease',
-    title: 'End of Lease Cleaning Port Macquarie: The Complete Checklist [2026]',
+    title: 'End of Lease Cleaning Port Macquarie: The Complete Checklist [2027]',
     excerpt:
       'The exact room-by-room checklist Port Macquarie property managers use at final inspection — so you get your full bond back.',
-    metaTitle: 'End of Lease Checklist Port Macquarie 2026',
+    metaTitle: 'End of Lease Checklist Port Macquarie 2027',
     metaDescription:
-      'Room-by-room bond clean checklist for Port Macquarie tenants. Covers kitchen, bathroom, outdoor and what property managers inspect. Pricing from $530 including GST.',
+      'Room-by-room bond clean checklist for Port Macquarie tenants. Covers kitchen, bathroom, outdoor and what property managers inspect. From $530 inc GST for smaller homes.',
     keywords: [
       'end of lease cleaning port macquarie',
       'bond cleaning port macquarie',
@@ -1520,7 +1524,7 @@ export const posts: BlogPost[] = [
       'port macquarie bond clean checklist',
     ],
     publishedDate: '2026-05-07',
-    updatedDate: '2026-12-24',
+    updatedDate: '2026-12-27',
     readMinutes: 9,
     heroImage: '/images/hero-bathroom-wide.webp',
     intro:
@@ -1540,7 +1544,7 @@ export const posts: BlogPost[] = [
         type: 'callout',
         title: 'About the prices in this guide',
         body:
-          'The figures below are indicative ranges to help you budget \u2014 they are not a quote. Every home is priced individually on its size, condition, access and any extras you need. Tell us what you\u2019re after and we\u2019ll come back with a free, no-obligation quote.',
+          'The figures below are our starting prices, to help you budget \u2014 they are not a quote. Every home is priced individually on its size, condition, access and any extras you need. Tell us what you\u2019re after and we\u2019ll come back with a free, no-obligation quote.',
       },
       { type: 'h2', text: 'Why bond cleans fail in Port Macquarie' },
       {
@@ -1550,7 +1554,7 @@ export const posts: BlogPost[] = [
       {
         type: 'callout',
         title: 'Port Macquarie bond clean tip',
-        body: "Salt-air residue is invisible until it dries into a white film. Before your property manager arrives, wipe all windows and fly screens with a damp microfibre cloth — it takes 10 minutes and is one of the most common deduction triggers in coastal Port Macquarie properties.",
+        body: "Salt-air residue is invisible until it dries into a white film. Before your property manager arrives, wipe all windows and fly screens with a damp microfibre cloth — it is quick to do and easy to miss.",
       },
       { type: 'h2', text: 'Kitchen checklist' },
       {
@@ -1618,12 +1622,12 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'How much does end of lease cleaning cost in Port Macquarie?' },
       {
         type: 'p',
-        text: 'NATURO GROUP bond cleans in Port Macquarie start from $530 including GST. The price depends on the size and condition of the property, so every clean is quoted. Add-ons like external windows and outdoor areas are priced separately. Carpet steam cleaning is a separate specialist service we do not provide. Get an exact price in 60 seconds at naturogroup.com.au/end-of-lease-cleaning-port-macquarie.',
+        text: 'NATURO GROUP bond cleans in Port Macquarie start from $530 including GST for smaller homes. The price depends on the size and condition of the property, so every clean is quoted. Add-ons like external windows and outdoor areas are priced separately. Carpet steam cleaning is a separate specialist service we do not provide. Ask for a free quote at naturogroup.com.au/end-of-lease-cleaning-port-macquarie and we will come back with a price for your property.',
       },
       {
         type: 'callout',
         title: 'Cheapest is not always cheapest',
-        body: "A $280 quote from an independent cleaner who skips the oven, skirting boards and fly screens will still cost you — when the property manager invoices you for a re-clean, you'll have paid twice. A professional with a bond-back guarantee protects the full amount of your deposit.",
+        body: "A low quote that leaves out the oven, skirting boards or fly screens can still cost you: if the property manager asks for a re-clean, you may end up paying twice. Check what is included before you compare prices.",
       },
       { type: 'h2', text: 'DIY vs professional bond clean' },
       {
@@ -1635,7 +1639,7 @@ export const posts: BlogPost[] = [
         items: [
           {
             q: 'How long does a bond clean take in Port Macquarie?',
-            a: "A 2-bedroom Port Macquarie property typically takes 3–5 hours for a professional team. Larger properties, properties with heavy build-up, or those with outdoor areas and garages can take longer. We send a team of the right size for your property so the job is done in a single visit.",
+            a: "Allow around 10–12 hours of cleaning for a 2-bedroom property. Larger homes, heavy build-up, outdoor areas and garages take longer.",
           },
           {
             q: 'Do I need to be home during the clean?',
@@ -1654,7 +1658,7 @@ export const posts: BlogPost[] = [
       {
         type: 'cta',
         heading: 'Ready to book your Port Macquarie bond clean?',
-        body: 'Get a free quote in 60 seconds — no phone call required. Police-checked team, 72-hour bond-back guarantee.',
+        body: 'Start a free quote in about 60 seconds — no phone call required. Police-checked team, 72-hour bond-back guarantee.',
         href: '/end-of-lease-cleaning-port-macquarie/',
         label: 'Get a free quote',
       },
@@ -1666,12 +1670,12 @@ export const posts: BlogPost[] = [
   {
     slug: 'house-cleaning-cost-port-macquarie',
     category: 'House Cleaning',
-    title: 'How Much Does House Cleaning Cost in Port Macquarie? [2026 Prices]',
+    title: 'How Much Does House Cleaning Cost in Port Macquarie? [2027 Prices]',
     excerpt:
-      '2026 pricing guide for professional house cleaning in Port Macquarie — what drives the cost and how to avoid overpaying.',
-    metaTitle: 'House Cleaning Cost Port Macquarie 2026',
+      '2027 pricing guide for professional house cleaning in Port Macquarie — what drives the cost and how to avoid overpaying.',
+    metaTitle: 'House Cleaning Cost Port Macquarie 2027',
     metaDescription:
-      'House cleaning prices in Port Macquarie for 2026. Hourly rates vs fixed-price packages, what affects cost, and what a professional team includes.',
+      'House cleaning prices in Port Macquarie for 2027. Hourly rates vs fixed-price packages, what affects cost, and what a professional team includes.',
     keywords: [
       'house cleaning cost port macquarie',
       'house cleaning port macquarie price',
@@ -1681,7 +1685,7 @@ export const posts: BlogPost[] = [
       'port macquarie cleaning services',
     ],
     publishedDate: '2026-05-07',
-    updatedDate: '2026-12-24',
+    updatedDate: '2026-12-27',
     readMinutes: 7,
     heroImage: '/images/hero-kitchen.webp',
     intro:
@@ -1701,13 +1705,18 @@ export const posts: BlogPost[] = [
         body:
           'The price below is a starting point to help you budget \u2014 it is not a quote. Every home is priced individually on its size, condition, access and any extras you need. Tell us what you\u2019re after and we\u2019ll come back with a free, no-obligation quote.',
       },
-      { type: 'h2', text: 'Port Macquarie house cleaning rates in 2026' },
+      { type: 'h2', text: 'Port Macquarie house cleaning rates in 2027' },
       {
         // Owner's own price, read from BookingKoala and Xero on 24 Dec 2026.
         // The market ranges that used to sit here had no source and were
         // removed at the owner's request the same day.
         type: 'p',
         text: 'A regular clean with NATURO GROUP in Port Macquarie starts from $160.82 including GST for a 2-hour weekly or fortnightly visit, or $169.29 including GST if booked monthly. Larger homes and deep cleans take longer, so they are quoted on size and condition, and the quote is free.',
+      },
+      { type: 'h2', text: 'How much is a fortnightly clean for a 3-bedroom house in Port Macquarie?' },
+      {
+        type: 'p',
+        text: 'Most 3-bedroom homes take us about 2 to 3 hours for a regular clean. At our current prices that is $160.82 for 2 hours or $241.24 for 3 hours, including GST, each fortnight. The number of bathrooms and the condition of the home decide which end you land on, so we confirm the price in your free quote.',
       },
       { type: 'h2', text: 'What affects house cleaning prices in Port Macquarie?' },
       {
@@ -1727,7 +1736,7 @@ export const posts: BlogPost[] = [
       { type: 'h2', text: 'Hourly rate vs fixed-price: which is better?' },
       {
         type: 'p',
-        text: "Hourly rates feel cheaper upfront but can escalate if the clean takes longer than expected — and you have little certainty about the outcome. Fixed-price packages give you a known cost and typically include a defined list of tasks. For regular cleans, fixed-price is almost always better value because the team learns your home and becomes more efficient over time.",
+        text: "Hourly rates feel cheaper upfront but can escalate if the clean takes longer than expected — and you have little certainty about the outcome. A fixed price gives you a known cost and usually a defined list of tasks. Either can work, so ask which one you are being quoted and what happens if the clean runs over.",
       },
       {
         type: 'callout',
@@ -1775,7 +1784,7 @@ export const posts: BlogPost[] = [
       {
         type: 'cta',
         heading: 'Book a house clean in Port Macquarie',
-        body: 'Police-checked team, all products and equipment supplied, eco-conscious plant-based products. Get a free quote in 60 seconds.',
+        body: 'Police-checked team, all products and equipment supplied, eco-conscious plant-based products. Start a free quote in about 60 seconds.',
         href: '/house-cleaners-port-macquarie/',
         label: 'Get a free quote',
       },
@@ -1787,7 +1796,7 @@ export const posts: BlogPost[] = [
   {
     slug: 'ndis-cleaning-port-macquarie-guide',
     category: 'NDIS',
-    title: 'NDIS Cleaning in Port Macquarie: What Is Covered and How to Access It [2026]',
+    title: 'NDIS Cleaning in Port Macquarie: What Is Covered and How to Access It [2027]',
     excerpt:
       'A plain-English guide to NDIS-funded cleaning in Port Macquarie — what is covered, what to say to your coordinator, and how to switch providers.',
     metaTitle: "NDIS Cleaning Port Macquarie | What's Covered",
@@ -1922,7 +1931,7 @@ export const posts: BlogPost[] = [
   {
     slug: 'how-to-choose-a-house-cleaner-geelong',
     category: 'Guides',
-    title: 'How to Choose a House Cleaner in Geelong: 10 Questions to Ask (2026)',
+    title: 'How to Choose a House Cleaner in Geelong: 10 Questions to Ask (2027)',
     excerpt:
       'The ten checks that separate a reliable Geelong cleaner from a risky one — insurance, police checks, pricing, NDIS status and what a fair quote includes.',
     metaTitle: 'How to Choose a House Cleaner in Geelong',
@@ -1996,7 +2005,7 @@ export const posts: BlogPost[] = [
       {
         type: 'cta',
         heading: 'See what a Geelong clean actually costs',
-        body: 'Our 2026 Geelong pricing guide sets out typical ranges for regular, deep and end-of-lease cleans, and what pushes a price up or down.',
+        body: 'Our 2027 Geelong pricing guide sets out our starting prices for regular, deep and end-of-lease cleans, and what pushes a price up or down.',
         href: '/resource/house-cleaning-cost-geelong/',
         label: 'Read the Geelong cost guide',
       },

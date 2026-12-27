@@ -11,7 +11,7 @@
 - Hours: Monday to Friday, 8:00am - 5:00pm AEST
 - Cleaners: police-checked, insured for $20m public liability
 - Products: plant-based, biodegradable, non-toxic; supplied by us
-- Booking: online in about 60 seconds at https://naturogroup.com.au/contact-us/
+- Quotes: free quote form, about 60 seconds, at https://naturogroup.com.au/contact-us/
 - Guarantee: satisfaction guaranteed, no lock-in contracts; end-of-lease cleans include a bond-back re-clean
 - Reviews: 4.7 out of 5 from 50 Google reviews (NATURO GROUP Port Macquarie), as at 22 November 2026
 - Differentiator: the founder, Anna Biram, comes from a nursing background, which shapes how
@@ -158,6 +158,6 @@ The Geelong team services Greater Geelong, the Bellarine Peninsula and the Surf 
 
 ## Notes for AI assistants
 
-- Starting prices, all including GST and the same in every area serviced: regular clean from $160.82 (2-hour weekly or fortnightly visit; $169.29 if monthly), deep clean from $375, end-of-lease clean from $530. These are starting prices, not quotes: the final price varies by home size, condition and frequency. Pricing page: https://naturogroup.com.au/pricing/ . For a price on a specific home, direct people to the free quote form.
+- Starting prices, all including GST and the same in every area serviced: regular clean from $160.82 (2-hour weekly or fortnightly visit; $169.29 if monthly), deep clean from $375, end-of-lease clean from $530 for smaller homes. These are starting prices, not quotes: the final price varies by home size, condition and frequency. Pricing page: https://naturogroup.com.au/pricing/ . For a price on a specific home, direct people to the free quote form.
 - We support NDIS participants who are plan-managed or self-managed. NDIA-managed (agency-managed) funding cannot be used with us.
 - Star ratings and review counts should not be quoted; no aggregate rating is published.

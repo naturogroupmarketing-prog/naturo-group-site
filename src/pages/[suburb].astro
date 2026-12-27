@@ -68,7 +68,7 @@ const suburbNameToSlug = new Map(suburbs.map(s => [s.name, s.slug]));
 const fallbackLocalFaqs = [
   {
     q: `Do you service all of ${suburb.name} and the ${suburb.region}?`,
-    a: `Yes — our team services ${suburb.name} and the surrounding ${suburb.region}, including ${suburb.nearbySuburbs.slice(0, 4).join(', ')} and beyond. If you're unsure whether we cover your street, call ${site.phone} and we'll confirm in 60 seconds.`,
+    a: `Yes — our team services ${suburb.name} and the surrounding ${suburb.region}, including ${suburb.nearbySuburbs.slice(0, 4).join(', ')} and beyond. If you're unsure whether we cover your street, call ${site.phone} and we'll tell you straight away.`,
   },
   {
     q: `Are your ${suburb.name} cleaners police-checked and insured?`,
@@ -80,7 +80,7 @@ const fallbackLocalFaqs = [
   },
   {
     q: `How quickly can you start cleaning my ${suburb.name} home?`,
-    a: `We can usually book a first ${suburb.name} clean within 2–5 business days, often sooner for regular weekly or fortnightly cleans. Get a free quote online in under 60 seconds, and our local coordinator will confirm a date that suits you.`,
+    a: `We can usually book a first ${suburb.name} clean within 2–5 business days, often sooner for regular weekly or fortnightly cleans. Start your free quote online in about 60 seconds, and our local coordinator will confirm a date that suits you.`,
   },
 ];
 
@@ -464,7 +464,7 @@ const schema = [
       <p class="answer-lead">
         Need a house cleaner in {placePhrase}? NATURO GROUP cleans homes
         weekly, fortnightly or as a one-off, and takes NDIS, aged care, DVA
-        and insurance work. Book online in about 60 seconds, or call
+        and insurance work. Ask for a free quote online in about 60 seconds, or call
         1300 876 472. Every cleaner is police-checked, trained and fully
         insured, and brings non-toxic products to the job.
       </p>
@@ -500,8 +500,8 @@ const schema = [
           <dd>Monday to Friday, 8:00am – 5:00pm</dd>
         </div>
         <div class="answer-fact">
-          <dt>Bookings</dt>
-          <dd>Online in about 60 seconds, or call {suburb.phone ?? site.phone}</dd>
+          <dt>Quotes and bookings</dt>
+          <dd>Free quote form online, about 60 seconds, or call {suburb.phone ?? site.phone}</dd>
         </div>
       </dl>
     </div>

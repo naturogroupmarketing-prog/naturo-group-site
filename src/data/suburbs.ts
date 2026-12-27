@@ -126,7 +126,7 @@ export const suburbs: Suburb[] = [
   // ────────────────────────────────────────────────────────────────────────
   {
     slug: 'house-cleaners-port-macquarie',
-    contentUpdated: '2026-12-24',
+    contentUpdated: '2026-12-27',
     name: 'Port Macquarie',
     state: 'New South Wales',
     stateCode: 'NSW',
@@ -153,7 +153,7 @@ export const suburbs: Suburb[] = [
       ],
       points: [
         { icon: 'shield', title: 'Local Port Macquarie cleaners', body: 'A trained, police-checked team that knows the Mid North Coast \u2014 from Town Beach apartments to Lighthouse Beach family homes.' },
-        { icon: 'clock', title: 'Flexible bookings to suit coastal life', body: 'One-off, weekly or fortnightly cleans. Reschedule around school holidays, surf trips or visiting family in 60 seconds online.' },
+        { icon: 'clock', title: 'Flexible bookings to suit coastal life', body: 'One-off, weekly or fortnightly cleans. Reschedule around school holidays, surf trips or visiting family.' },
         { icon: 'sparkle', title: 'Eco-friendly, salt-air friendly', body: 'Non-toxic products that are safe for kids, pets and asthma sufferers \u2014 and gentle on the timber, tiles and windows in coastal homes.' },
       ],
     },
@@ -166,7 +166,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Port Macquarie?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Port Macquarie clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Port Macquarie quote in about 60 seconds.',
       trust: 'Trusted by Port Macquarie families, retirees and holiday-let owners.',
     },
     seo: {
@@ -190,6 +190,10 @@ export const suburbs: Suburb[] = [
         a: 'A regular clean in Port Macquarie starts from $160.82 including GST. That is a 2-hour weekly or fortnightly visit, which is our most common booking; the same 2-hour clean booked monthly is $169.29 including GST. Larger homes, deep cleans and end-of-lease bond cleans take longer and cost more, so we quote each home on its size and condition. The quote is free and there is no obligation.',
       },
       {
+        q: 'How much is a fortnightly clean for a 3-bedroom house in Port Macquarie?',
+        a: 'Most 3-bedroom homes take us about 2 to 3 hours for a regular clean, so expect $160.82 to $241.24 including GST each fortnight. More bathrooms, pets or a home that has not been cleaned for a while can add time. Send us the details and we will confirm the price in a free quote.',
+      },
+      {
         q: 'Do you clean holiday rentals and Airbnb properties?',
         a: 'Yes — we regularly clean short-stay and holiday rental properties across Port Macquarie, Lighthouse Beach, Town Beach, Settlement Point and the surrounding Hastings region. We can coordinate same-day turnovers between guests, supply fresh linen and provide condition reports to owners and property managers.',
       },
@@ -199,7 +203,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Which areas around Port Macquarie do you service?',
-        a: 'We service all of Port Macquarie and the broader Hastings region, including Wauchope, Lake Cathie, Bonny Hills, Laurieton, North Haven, Dunbogan, Telegraph Point and Kendall. If you are unsure whether we cover your street, call 1300 876 472 and we will confirm in 60 seconds.',
+        a: 'We service all of Port Macquarie and the broader Hastings region, including Wauchope, Lake Cathie, Bonny Hills, Laurieton, North Haven, Dunbogan, Telegraph Point and Kendall. If you are unsure whether we cover your street, call 1300 876 472 and we will tell you straight away.',
       },
       {
         q: 'Are your cleaners police-checked and insured?',
@@ -251,7 +255,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Wauchope?',
-      sub: 'Eco-friendly products, police-checked cleaners and flexible scheduling — book your Wauchope clean in under 60 seconds online.',
+      sub: 'Eco-friendly products, police-checked cleaners and flexible scheduling — start your free Wauchope quote in about 60 seconds.',
       trust: 'Trusted by Wauchope families, retirees and rural homeowners across the Hastings Valley.',
     },
     seo: {
@@ -329,7 +333,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Lake Cathie?',
-      sub: 'Eco-friendly products, police-checked cleaners and flexible scheduling — book your Lake Cathie clean in under 60 seconds online.',
+      sub: 'Eco-friendly products, police-checked cleaners and flexible scheduling — start your free Lake Cathie quote in about 60 seconds.',
       trust: 'Trusted by Lake Cathie families, holiday homeowners and retirees on the Mid North Coast.',
     },
     seo: {
@@ -485,7 +489,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Laurieton?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Laurieton clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Laurieton quote in about 60 seconds.',
       trust: 'Trusted by Laurieton families, retirees and Camden Haven holiday homeowners.',
     },
     seo: {
@@ -641,7 +645,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Dunbogan?',
-      sub: 'Eco-friendly products, police-checked cleaners and simple online booking — book your Dunbogan clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Dunbogan quote in about 60 seconds.',
       trust: 'Trusted by Dunbogan waterfront residents, holiday homeowners and the Camden Haven community.',
     },
     seo: {
@@ -719,7 +723,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'at Camden Head?',
-      sub: 'Police-checked cleaners, eco-friendly products and easy online booking — book your Camden Head clean in under 60 seconds.',
+      sub: 'Police-checked cleaners, eco-friendly products and an easy online quote form — start your free Camden Head quote in about 60 seconds.',
       trust: 'Trusted by Camden Head residents and holiday homeowners on the Mid North Coast.',
     },
     seo: {
@@ -797,7 +801,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'fresh, clean home',
       h2Post: 'in Telegraph Point?',
-      sub: 'Police-checked cleaners, eco-friendly products and flexible scheduling — book your Telegraph Point clean in 60 seconds.',
+      sub: 'Police-checked cleaners, eco-friendly products and flexible scheduling — start your free Telegraph Point quote in about 60 seconds.',
       trust: 'Trusted by Telegraph Point farming families and rural homeowners across the Hastings Valley.',
     },
     seo: {
@@ -953,7 +957,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Kendall?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Kendall clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Kendall quote in about 60 seconds.',
       trust: 'Trusted by Kendall families, artists and the Manning Valley community.',
     },
     seo: {
@@ -1031,7 +1035,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Comboyne?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Comboyne clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Comboyne quote in about 60 seconds.',
       trust: 'Trusted by Comboyne farming families and plateau homeowners.',
     },
     seo: {
@@ -1109,7 +1113,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Beechwood?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Beechwood clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Beechwood quote in about 60 seconds.',
       trust: 'Trusted by Beechwood families, horse-property owners and Hastings Valley residents.',
     },
     seo: {
@@ -1187,7 +1191,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'clean, fresh home',
       h2Post: 'in Bago?',
-      sub: 'Police-checked cleaners, eco-friendly products and easy online booking — book your Bago clean in under 60 seconds.',
+      sub: 'Police-checked cleaners, eco-friendly products and an easy online quote form — start your free Bago quote in about 60 seconds.',
       trust: 'Trusted by Bago farming families and bush-block homeowners near Wauchope.',
     },
     seo: {
@@ -1265,7 +1269,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Rollands Plains?',
-      sub: 'Police-checked cleaners, eco-friendly products and easy online booking — book your Rollands Plains clean in 60 seconds.',
+      sub: 'Police-checked cleaners, eco-friendly products and an easy online quote form — start your free Rollands Plains quote in about 60 seconds.',
       trust: 'Trusted by Rollands Plains farming families and rural homeowners in the Hastings hinterland.',
     },
     seo: {
@@ -1343,7 +1347,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Pembrooke?',
-      sub: 'Police-checked cleaners, eco-friendly products and easy online booking — book your Pembrooke clean in 60 seconds.',
+      sub: 'Police-checked cleaners, eco-friendly products and an easy online quote form — start your free Pembrooke quote in about 60 seconds.',
       trust: 'Trusted by Pembrooke farming families and rural homeowners near Wauchope.',
     },
     seo: {
@@ -1421,7 +1425,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Kew?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Kew clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Kew quote in about 60 seconds.',
       trust: 'Trusted by Kew waterfront residents and Mid North Coast homeowners.',
     },
     seo: {
@@ -1577,7 +1581,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in King Creek?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your King Creek clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free King Creek quote in about 60 seconds.',
       trust: 'Trusted by King Creek acreage owners and semi-rural families near Port Macquarie.',
     },
     seo: {
@@ -1655,7 +1659,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless riverside home',
       h2Post: 'in Settlement Point?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Settlement Point clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Settlement Point quote in about 60 seconds.',
       trust: 'Trusted by Settlement Point waterfront residents and holiday homeowners on the Hastings River.',
     },
     seo: {
@@ -1812,7 +1816,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Byron Bay?',
-      sub: 'Plant-based products, police-checked local cleaners and same-day holiday-let turnovers \u2014 book your first Byron clean in under 60 seconds.',
+      sub: 'Plant-based products, police-checked local cleaners and same-day holiday-let turnovers \u2014 start your free Byron quote in about 60 seconds.',
       trust: 'Trusted by Byron Bay locals, holiday-let hosts and retreat owners.',
     },
     seo: {
@@ -1885,7 +1889,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'on the Central Coast?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Central Coast clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Central Coast quote in about 60 seconds.',
       trust: 'Trusted by Central Coast families, commuters and retirees.',
     },
     seo: {
@@ -1963,7 +1967,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Lismore?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Lismore clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Lismore quote in about 60 seconds.',
       trust: 'Trusted by Lismore families, students and rebuilding households.',
     },
     seo: {
@@ -2041,7 +2045,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Newcastle?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Newcastle clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Newcastle quote in about 60 seconds.',
       trust: 'Trusted by Newcastle families, shift workers and apartment dwellers.',
     },
     seo: {
@@ -2119,7 +2123,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in the Shire?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Sutherland clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Sutherland quote in about 60 seconds.',
       trust: 'Trusted by Sutherland Shire families, downsizers and NDIS households.',
     },
     seo: {
@@ -2180,7 +2184,7 @@ export const suburbs: Suburb[] = [
       h2: 'Trusted cleaners across Greater Sydney',
       paragraphs: [
         'Sydney is Australia\u2019s largest city, home to more than 5 million people across 658 suburbs \u2014 from the harbour foreshore to the foothills of the Blue Mountains. We work across the metropolitan area with the same standards every customer should expect: police-checked cleaners, eco-friendly products and a satisfaction guarantee.',
-        'Our team services the CBD, Eastern Suburbs, Inner West, Northern Beaches, North Shore, Hills District, Western Sydney and the Sutherland Shire \u2014 every clean booked online in under 60 seconds.',
+        'Our team services the CBD, Eastern Suburbs, Inner West, Northern Beaches, North Shore, Hills District, Western Sydney and the Sutherland Shire \u2014 with a free quote form that takes about 60 seconds.',
       ],
       points: [
         { icon: 'shield', title: 'Police-checked Sydney cleaners', body: 'Every cleaner vetted, trained and insured \u2014 so you can welcome them into a CBD apartment or a family home with confidence.' },
@@ -2197,7 +2201,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Sydney?',
-      sub: 'Eco-friendly products, police-checked Sydney cleaners and flexible scheduling \u2014 book your first clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked Sydney cleaners and flexible scheduling \u2014 start your free quote in about 60 seconds.',
       trust: 'Trusted by Sydney families, apartment dwellers and end-of-lease tenants.',
     },
     seo: {
@@ -2271,7 +2275,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Tweed Heads?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Tweed clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Tweed quote in about 60 seconds.',
       trust: 'Trusted by Tweed Heads locals, retirees and holiday-let owners.',
     },
     seo: {
@@ -2349,7 +2353,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Parramatta?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Parramatta clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Parramatta quote in about 60 seconds.',
       trust: 'Trusted by Parramatta families, professionals and apartment dwellers.',
     },
     seo: {
@@ -2423,7 +2427,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Wollongong?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Wollongong clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Wollongong quote in about 60 seconds.',
       trust: 'Trusted by Wollongong families, students and shift workers.',
     },
     seo: {
@@ -2501,7 +2505,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'on the Northern Beaches?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Northern Beaches clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Northern Beaches quote in about 60 seconds.',
       trust: 'Trusted by Northern Beaches families, holiday-let hosts and weekenders.',
     },
     seo: {
@@ -2575,7 +2579,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'on the Eastern Beaches?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Eastern Beaches clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Eastern Beaches quote in about 60 seconds.',
       trust: 'Trusted by Eastern Beaches locals, professionals and end-of-lease tenants.',
     },
     seo: {
@@ -2636,7 +2640,7 @@ export const suburbs: Suburb[] = [
       ],
       points: [
         { icon: 'shield', title: 'Local Bondi cleaners', body: 'A trained, police-checked team that knows the postcode \u2014 from beachfront apartments to terrace houses behind Campbell Parade.' },
-        { icon: 'clock', title: 'Same-day Airbnb turnovers', body: 'Holiday-let turnovers, weekly maintenance cleans and one-off deep cleans \u2014 booked online in seconds.' },
+        { icon: 'clock', title: 'Same-day Airbnb turnovers', body: 'Holiday-let turnovers, weekly maintenance cleans and one-off deep cleans for hosts and property managers.' },
         { icon: 'sparkle', title: 'Reef- and apartment-friendly', body: 'Plant-based, low-fume products that protect the ocean and won\u2019t bother sensitive-skinned guests.' },
       ],
     },
@@ -2649,7 +2653,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Bondi?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Bondi clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Bondi quote in about 60 seconds.',
       trust: 'Trusted by Bondi locals, holiday-let hosts and end-of-lease tenants.',
     },
     seo: {
@@ -2661,7 +2665,7 @@ export const suburbs: Suburb[] = [
     localFaqs: [
       {
         q: 'Do you handle Airbnb and holiday-let turnovers in Bondi?',
-        a: 'Yes. Turnovers are fast in Bondi and we schedule around them, including same-day changeovers between guests, weekly maintenance cleans while a place is booked out and one-off deep cleans between seasons. Hosts book online in about 60 seconds. We work across Bondi Beach, North Bondi, Tamarama, Bronte and Bondi Junction.',
+        a: 'Yes. Turnovers are fast in Bondi and we schedule around them, including same-day changeovers between guests, weekly maintenance cleans while a place is booked out and one-off deep cleans between seasons. Hosts can ask for a free quote online in about 60 seconds. We work across Bondi Beach, North Bondi, Tamarama, Bronte and Bondi Junction.',
       },
       {
         q: 'Can you clean art-deco apartments without damaging original features?',
@@ -2677,7 +2681,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How far beyond Bondi does your team go?',
-        a: 'Our Bondi cleaners also cover North Bondi, Bondi Beach, Bondi Junction, Tamarama, Bronte, Waverley, Queens Park, Clovelly and Coogee, and north through Dover Heights, Vaucluse, Watsons Bay, Rose Bay, Double Bay and Bellevue Hill. Woollahra, Paddington and Centennial Park are covered too. Enter your address online and we will confirm availability instantly.',
+        a: 'Our Bondi cleaners also cover North Bondi, Bondi Beach, Bondi Junction, Tamarama, Bronte, Waverley, Queens Park, Clovelly and Coogee, and north through Dover Heights, Vaucluse, Watsons Bay, Rose Bay, Double Bay and Bellevue Hill. Woollahra, Paddington and Centennial Park are covered too. Send us your address with the quote form and we will confirm availability.',
       },
     ],
   },
@@ -2723,7 +2727,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Manly?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Manly clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Manly quote in about 60 seconds.',
       trust: 'Trusted by Manly locals, ferry commuters and holiday-let hosts.',
     },
     seo: {
@@ -2801,7 +2805,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Mosman?',
-      sub: 'Eco-friendly products, police-checked local cleaners and discreet, flexible scheduling \u2014 book your first Mosman clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and discreet, flexible scheduling \u2014 start your free Mosman quote in about 60 seconds.',
       trust: 'Trusted by Mosman families, downsizers and harbourside homeowners.',
     },
     seo: {
@@ -2875,7 +2879,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Hunters Hill?',
-      sub: 'Eco-friendly products, police-checked local cleaners and discreet, flexible scheduling \u2014 book your first Hunters Hill clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and discreet, flexible scheduling \u2014 start your free Hunters Hill quote in about 60 seconds.',
       trust: 'Trusted by Hunters Hill families, heritage homeowners and downsizers.',
     },
     seo: {
@@ -2899,7 +2903,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Which nearby suburbs does your Hunters Hill team also cover?',
-        a: 'Our Hunters Hill cleaners also service Woolwich, Henley, Boronia Park, Gladesville, Putney, Tennyson Point and Riverview, along with Lane Cove, Linley Point, Longueville and Northwood. Across the water we also cover Drummoyne, Russell Lea, Five Dock, Abbotsford, Chiswick, Wareemba, Mortlake and Concord. Enter your address when booking online and availability is confirmed straight away.',
+        a: 'Our Hunters Hill cleaners also service Woolwich, Henley, Boronia Park, Gladesville, Putney, Tennyson Point and Riverview, along with Lane Cove, Linley Point, Longueville and Northwood. Across the water we also cover Drummoyne, Russell Lea, Five Dock, Abbotsford, Chiswick, Wareemba, Mortlake and Concord. Add your address to the quote form and we will confirm availability.',
       },
       {
         q: 'We care about sustainability. What makes your service eco-friendly?',
@@ -2953,7 +2957,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Vaucluse?',
-      sub: 'Eco-friendly products, police-checked local cleaners and discreet, flexible scheduling \u2014 book your first Vaucluse clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and discreet, flexible scheduling \u2014 start your free Vaucluse quote in about 60 seconds.',
       trust: 'Trusted by Vaucluse families, harbourside homeowners and downsizers.',
     },
     seo: {
@@ -2977,7 +2981,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Which surrounding Eastern Suburbs addresses do you service?',
-        a: 'As well as Vaucluse itself, we cover Watsons Bay, Parsley Bay, Diamond Bay, Hermit Point, Dover Heights, Rose Bay, Point Piper, Bellevue Hill, Double Bay, Darling Point, Edgecliff, Woollahra, Paddington, Bondi, North Bondi and Bondi Junction. Both freestanding harbourside homes and apartments are welcome. Put your address into the booking form for instant confirmation.',
+        a: 'As well as Vaucluse itself, we cover Watsons Bay, Parsley Bay, Diamond Bay, Hermit Point, Dover Heights, Rose Bay, Point Piper, Bellevue Hill, Double Bay, Darling Point, Edgecliff, Woollahra, Paddington, Bondi, North Bondi and Bondi Junction. Both freestanding harbourside homes and apartments are welcome. Add your address to the quote form and we will confirm.',
       },
       {
         q: 'Do you work with aged care and DVA clients in Vaucluse?',
@@ -3030,7 +3034,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Brisbane?',
-      sub: 'Eco-friendly products, police-checked Brisbane cleaners and flexible scheduling \u2014 book your first clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked Brisbane cleaners and flexible scheduling \u2014 start your free quote in about 60 seconds.',
       trust: 'Trusted by Brisbane families, professionals and apartment dwellers.',
     },
     seo: {
@@ -3108,7 +3112,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Cairns?',
-      sub: 'Reef-safe products, police-checked local cleaners and flexible scheduling \u2014 book your first Cairns clean in under 60 seconds.',
+      sub: 'Reef-safe products, police-checked local cleaners and flexible scheduling \u2014 start your free Cairns quote in about 60 seconds.',
       trust: 'Trusted by Cairns locals, FIFO workers and short-stay hosts.',
     },
     seo: {
@@ -3128,7 +3132,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'I work FIFO and my roster changes. Can bookings be scheduled around that?',
-        a: 'They can. A good share of Cairns households are FIFO workers, so we schedule weekly, fortnightly or one-off cleans around shift rotations rather than a fixed weekday. You can change or pause a booking online, there are no lock-in contracts, and our office team is available Monday to Friday, 8:00am to 5:00pm on 1300 876 472.',
+        a: 'They can. A good share of Cairns households are FIFO workers, so we schedule weekly, fortnightly or one-off cleans around shift rotations rather than a fixed weekday. You can change or pause a booking, there are no lock-in contracts, and our office team is available Monday to Friday, 8:00am to 5:00pm on 1300 876 472.',
       },
       {
         q: 'Which Cairns suburbs do you cover?',
@@ -3173,7 +3177,7 @@ export const suburbs: Suburb[] = [
       ],
       points: [
         { icon: 'shield', title: 'Local Gold Coast cleaners', body: 'A trained, police-checked team that knows the strip \u2014 from Surfers high-rises to Burleigh Heads beach houses.' },
-        { icon: 'clock', title: 'Same-day Airbnb turnovers', body: 'Holiday-let turnovers, weekly maintenance cleans and one-off deep cleans \u2014 booked online in seconds.' },
+        { icon: 'clock', title: 'Same-day Airbnb turnovers', body: 'Holiday-let turnovers, weekly maintenance cleans and one-off deep cleans for hosts and property managers.' },
         { icon: 'sparkle', title: 'Salt-air, canal-friendly products', body: 'Plant-based products that protect salt-exposed glass, canal-edge timber and the waterways behind your house.' },
       ],
     },
@@ -3186,7 +3190,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'on the Gold Coast?',
-      sub: 'Eco-friendly products, police-checked local cleaners and same-day holiday-let turnovers \u2014 book your first Gold Coast clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and same-day holiday-let turnovers \u2014 start your free Gold Coast quote in about 60 seconds.',
       trust: 'Trusted by Gold Coast families, holiday-let hosts and downsizers.',
     },
     seo: {
@@ -3218,7 +3222,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How quickly can you start, and do I have to sign up for anything?',
-        a: 'Most first bookings on the Gold Coast happen within two to five business days. You can book online in about 60 seconds and get a free quote without a phone call. There are no lock-in contracts, so you can move to weekly, drop to fortnightly, or book a single deep clean and leave it there.',
+        a: 'Most first bookings on the Gold Coast happen within two to five business days. You can ask for a free quote online in about 60 seconds without a phone call. There are no lock-in contracts, so you can move to weekly, drop to fortnightly, or book a single deep clean and leave it there.',
       },
     ],
   },
@@ -3264,7 +3268,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Ipswich?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Ipswich clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Ipswich quote in about 60 seconds.',
       trust: 'Trusted by Ipswich families, growth-corridor homeowners and renters.',
     },
     seo: {
@@ -3284,7 +3288,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'Can bookings work around the school run?',
-        a: 'Yes. Most of our Ipswich clients are families, so we schedule weekly, fortnightly or one-off cleans around drop-off and pick-up, shift work and weekend plans. You can adjust or pause your booking online at any time, and there are no lock-in contracts. Office hours are Monday to Friday, 8:30am to 5:00pm.',
+        a: 'Yes. Most of our Ipswich clients are families, so we schedule weekly, fortnightly or one-off cleans around drop-off and pick-up, shift work and weekend plans. You can adjust or pause your booking with notice, and there are no lock-in contracts. Office hours are Monday to Friday, 8:30am to 5:00pm.',
       },
       {
         q: 'Do you do bond cleans for Ipswich rentals?',
@@ -3329,7 +3333,7 @@ export const suburbs: Suburb[] = [
       ],
       points: [
         { icon: 'shield', title: 'Local Sunshine Coast cleaners', body: 'A trained, police-checked team that knows the Coast \u2014 from Mooloolaba apartments to Noosa beach houses.' },
-        { icon: 'clock', title: 'Same-day Airbnb turnovers', body: 'Holiday-let turnovers, weekly maintenance cleans and one-off deep cleans \u2014 booked online in seconds.' },
+        { icon: 'clock', title: 'Same-day Airbnb turnovers', body: 'Holiday-let turnovers, weekly maintenance cleans and one-off deep cleans for hosts and property managers.' },
         { icon: 'sparkle', title: 'Marine-park-friendly products', body: 'Plant-based, biodegradable products that protect the marine park and respect the coast you live on.' },
       ],
     },
@@ -3342,7 +3346,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'on the Sunshine Coast?',
-      sub: 'Eco-friendly products, police-checked local cleaners and same-day holiday-let turnovers \u2014 book your first Sunshine Coast clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and same-day holiday-let turnovers \u2014 start your free Sunshine Coast quote in about 60 seconds.',
       trust: 'Trusted by Sunshine Coast families, holiday-let hosts and retirees.',
     },
     seo: {
@@ -3420,7 +3424,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Toowoomba?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Toowoomba clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Toowoomba quote in about 60 seconds.',
       trust: 'Trusted by Toowoomba families, retirees and rural-residential households.',
     },
     seo: {
@@ -3498,7 +3502,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Townsville?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Townsville clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Townsville quote in about 60 seconds.',
       trust: 'Trusted by Townsville families, ADF households and JCU students.',
     },
     seo: {
@@ -3580,7 +3584,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Melbourne?',
-      sub: 'Eco-friendly products, police-checked Melbourne cleaners and flexible scheduling \u2014 book your first clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked Melbourne cleaners and flexible scheduling \u2014 start your free quote in about 60 seconds.',
       trust: 'Trusted by Melbourne families, professionals and apartment dwellers.',
     },
     seo: {
@@ -3614,7 +3618,7 @@ export const suburbs: Suburb[] = [
 
   {
     slug: 'house-cleaning-geelong',
-    contentUpdated: '2026-12-24',
+    contentUpdated: '2026-12-27',
     name: 'Geelong',
     state: 'Victoria',
     stateCode: 'VIC',
@@ -3654,7 +3658,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Geelong?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Geelong clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Geelong quote in about 60 seconds.',
       trust: 'Trusted by Geelong families, students and Bellarine homeowners.',
     },
     seo: {
@@ -3665,7 +3669,11 @@ export const suburbs: Suburb[] = [
     localFaqs: [
       {
         q: 'How much does house cleaning cost in Geelong?',
-        a: 'In Geelong, a regular clean starts from $160.82 including GST for a 2-hour weekly or fortnightly visit ($169.29 if booked monthly, $241.24 for a 3-hour visit), a <a href="/deep-cleaning-geelong/">deep clean</a> starts from $375 including GST, and an <a href="/end-of-lease-cleaning-geelong/">end of lease clean</a> starts from $530 including GST. These are starting prices, not a quote \u2014 every home is priced on its size, condition and any extras. See our <a href="/resource/house-cleaning-cost-geelong/">Geelong cleaning price guide</a> for the full breakdown, or get a free quote with no phone call required.',
+        a: 'In Geelong, a regular clean starts from $160.82 including GST for a 2-hour weekly or fortnightly visit ($169.29 if booked monthly, $241.24 for a 3-hour visit), a <a href="/deep-cleaning-geelong/">deep clean</a> starts from $375 including GST, and an <a href="/end-of-lease-cleaning-geelong/">end of lease clean</a> starts from $530 including GST for smaller homes. These are starting prices, not a quote \u2014 every home is priced on its size, condition and any extras. See our <a href="/resource/house-cleaning-cost-geelong/">Geelong cleaning price guide</a> for the full breakdown, or get a free quote with no phone call required.',
+      },
+      {
+        q: 'How much is a fortnightly clean for a 3-bedroom house in Geelong?',
+        a: 'Most 3-bedroom homes take us about 2 to 3 hours for a regular clean, so expect $160.82 to $241.24 including GST each fortnight. More bathrooms, pets or a home that has not been cleaned for a while can add time. Send us the details and we will confirm the price in a free quote.',
       },
       {
         q: 'Which Geelong suburbs do you service?',
@@ -3747,7 +3755,7 @@ export const suburbs: Suburb[] = [
       ],
       points: [
         { icon: 'shield', title: 'Local Torquay cleaners', body: 'Police-checked, trained and familiar with the Surf Coast — from Zeally Bay family homes to Bells Beach holiday lets.' },
-        { icon: 'clock', title: 'Holiday-let turnovers, done right', body: 'Same-day Airbnb and short-stay turnovers, weekly or fortnightly maintenance cleans — book and reschedule online in seconds.' },
+        { icon: 'clock', title: 'Holiday-let turnovers, done right', body: 'Same-day Airbnb and short-stay turnovers, weekly or fortnightly maintenance cleans — easy to reschedule when plans change.' },
         { icon: 'sparkle', title: 'Ocean-safe, salt-air friendly', body: 'Plant-based, biodegradable products safe for the ocean, kids, pets and the timber and stone finishes in coastal homes.' },
       ],
     },
@@ -3760,7 +3768,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Torquay?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling — book your first Torquay clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling — start your free Torquay quote in about 60 seconds.',
       trust: 'Trusted by Torquay families, surfers and holiday-let owners.',
     },
     seo: {
@@ -3834,7 +3842,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Ocean Grove?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling — book your first Ocean Grove clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling — start your free Ocean Grove quote in about 60 seconds.',
       trust: 'Trusted by Ocean Grove families and Bellarine holiday homeowners.',
     },
     seo: {
@@ -3895,7 +3903,7 @@ export const suburbs: Suburb[] = [
       ],
       points: [
         { icon: 'shield', title: 'Local, discrete cleaners', body: 'Police-checked, trained and respectful of the village lifestyle — whether it\'s a beachside cottage or a riverside holiday home.' },
-        { icon: 'clock', title: 'Holiday-let turnovers available', body: 'Same-day turnovers between guests, weekly maintenance cleans or one-off deep cleans — book and manage online.' },
+        { icon: 'clock', title: 'Holiday-let turnovers available', body: 'Same-day turnovers between guests, weekly maintenance cleans or one-off deep cleans — and easy to reschedule.' },
         { icon: 'sparkle', title: 'Estuary-safe products', body: 'Plant-based, biodegradable products that protect the Barwon River estuary and are safe for kids, pets and sensitive environments.' },
       ],
     },
@@ -3908,7 +3916,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Barwon Heads?',
-      sub: 'Eco-friendly products, police-checked cleaners and flexible bookings — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and flexible bookings — start your free quote in about 60 seconds.',
       trust: 'Trusted by Barwon Heads locals and Bellarine holiday homeowners.',
     },
     seo: {
@@ -3965,7 +3973,7 @@ export const suburbs: Suburb[] = [
       ],
       points: [
         { icon: 'shield', title: 'Reliable Bellarine cleaners', body: 'Police-checked, fully trained and consistent — from Drysdale family homes to Clifton Springs retirement properties.' },
-        { icon: 'clock', title: 'Flexible scheduling', body: 'Weekly, fortnightly or one-off cleans. Book and manage your schedule online in seconds.' },
+        { icon: 'clock', title: 'Flexible scheduling', body: 'Weekly, fortnightly or one-off cleans. Tell us when plans change and we will move the visit.' },
         { icon: 'sparkle', title: 'Eco-friendly products', body: 'Non-toxic, plant-based products safe for kids, pets, asthma sufferers and the Bellarine\'s coastal environment.' },
       ],
     },
@@ -3978,7 +3986,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Drysdale?',
-      sub: 'Eco-friendly products, police-checked cleaners and flexible scheduling — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and flexible scheduling — start your free quote in about 60 seconds.',
       trust: 'Trusted by Drysdale families and Bellarine homeowners.',
     },
     seo: {
@@ -4035,7 +4043,7 @@ export const suburbs: Suburb[] = [
       ],
       points: [
         { icon: 'shield', title: 'Reliable Leopold cleaners', body: 'Police-checked, trained and consistent — servicing Leopold\'s modern family homes with care and professionalism.' },
-        { icon: 'clock', title: 'Scheduling that works for families', body: 'Weekly, fortnightly or one-off cleans. Book and reschedule online in seconds around school runs and busy weeks.' },
+        { icon: 'clock', title: 'Scheduling that works for families', body: 'Weekly, fortnightly or one-off cleans. Easy to reschedule around school runs and busy weeks.' },
         { icon: 'sparkle', title: 'Safe for kids and pets', body: 'Non-toxic, plant-based products safe for children, pets and anyone with asthma or allergies in the home.' },
       ],
     },
@@ -4048,7 +4056,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Leopold?',
-      sub: 'Eco-friendly products, police-checked cleaners and flexible scheduling — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and flexible scheduling — start your free quote in about 60 seconds.',
       trust: 'Trusted by Leopold families and Bellarine homeowners.',
     },
     seo: {
@@ -4105,7 +4113,7 @@ export const suburbs: Suburb[] = [
       ],
       points: [
         { icon: 'shield', title: 'Local Surf Coast cleaners', body: 'Police-checked, trained and familiar with Jan Juc — from beachside family homes to Surf Coast holiday lets.' },
-        { icon: 'clock', title: 'Flexible around surf life', body: 'Weekly, fortnightly or one-off cleans. Holiday-let turnovers available. Book and manage online in seconds.' },
+        { icon: 'clock', title: 'Flexible around surf life', body: 'Weekly, fortnightly or one-off cleans. Holiday-let turnovers available. Tell us when plans change and we will move the visit.' },
         { icon: 'sparkle', title: 'Ocean-safe products', body: 'Biodegradable, non-toxic products safe for the ocean, kids, pets and sensitive coastal environments.' },
       ],
     },
@@ -4118,7 +4126,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Jan Juc?',
-      sub: 'Eco-friendly products, police-checked cleaners and flexible bookings — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and flexible bookings — start your free quote in about 60 seconds.',
       trust: 'Trusted by Jan Juc locals and Surf Coast holiday homeowners.',
     },
     seo: {
@@ -4189,7 +4197,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner, healthier home',
       h2Post: 'in Newtown Geelong?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Newtown clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Newtown quote in about 60 seconds.',
       trust: 'Trusted by Newtown families, heritage homeowners and Geelong professionals.',
     },
     seo: {
@@ -4267,7 +4275,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in East Geelong?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your East Geelong clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free East Geelong quote in about 60 seconds.',
       trust: 'Trusted by East Geelong families, heritage homeowners and waterfront residents.',
     },
     seo: {
@@ -4345,7 +4353,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in South Geelong?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your South Geelong clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free South Geelong quote in about 60 seconds.',
       trust: 'Trusted by South Geelong families, young professionals and heritage homeowners.',
     },
     seo: {
@@ -4361,7 +4369,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'I work full time in the CBD. When can you clean?',
-        a: 'We offer morning, afternoon and weekend slots for South Geelong, which suits professionals working nearby in the city edge. Access can be arranged so you do not need to be home, and every cleaner is police-checked and insured for $20m public liability. Bookings are changed online without a phone call, and there are no lock-in contracts.',
+        a: 'We offer morning, afternoon and weekend slots for South Geelong, which suits professionals working nearby in the city edge. Access can be arranged so you do not need to be home, and every cleaner is police-checked and insured for $20m public liability. Bookings can be changed with notice, and there are no lock-in contracts.',
       },
       {
         q: 'I am renting. Do you do end-of-lease cleans here?',
@@ -4377,7 +4385,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much notice do you need for a first clean?',
-        a: 'Most first bookings in South Geelong happen within two to five business days, so it is worth booking as soon as you have a date, particularly for an end-of-lease clean tied to a handover. You can get a free quote and lock in a time online in about 60 seconds, with no phone call required.',
+        a: 'Most first bookings in South Geelong happen within two to five business days, so it is worth booking as soon as you have a date, particularly for an end-of-lease clean tied to a handover. You can ask for a free quote online in about 60 seconds, with no phone call required.',
       },
     ],
   },
@@ -4423,7 +4431,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier, greener home',
       h2Post: 'in Geelong West?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Geelong West clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Geelong West quote in about 60 seconds.',
       trust: 'Trusted by Geelong West families, heritage homeowners and the Pakington Street community.',
     },
     seo: {
@@ -4501,7 +4509,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner family home',
       h2Post: 'in Belmont?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Belmont clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Belmont quote in about 60 seconds.',
       trust: 'Trusted by Belmont families, retirees and homeowners across Greater Geelong.',
     },
     seo: {
@@ -4579,7 +4587,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'premium clean',
       h2Post: 'in Highton?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Highton clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Highton quote in about 60 seconds.',
       trust: 'Trusted by Highton families, Geelong Grammar professionals and Greater Geelong homeowners.',
     },
     seo: {
@@ -4657,7 +4665,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner, healthier home',
       h2Post: 'in Wandana Heights?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Wandana Heights clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Wandana Heights quote in about 60 seconds.',
       trust: 'Trusted by Wandana Heights families and homeowners across Greater Geelong.',
     },
     seo: {
@@ -4735,7 +4743,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Manifold Heights?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Manifold Heights clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Manifold Heights quote in about 60 seconds.',
       trust: 'Trusted by Manifold Heights families, professionals and heritage homeowners in inner Geelong.',
     },
     seo: {
@@ -4809,7 +4817,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Herne Hill?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Herne Hill clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Herne Hill quote in about 60 seconds.',
       trust: 'Trusted by Herne Hill families, retirees and homeowners across Greater Geelong.',
     },
     seo: {
@@ -4883,7 +4891,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless family home',
       h2Post: 'in Hamlyn Heights?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Hamlyn Heights clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Hamlyn Heights quote in about 60 seconds.',
       trust: 'Trusted by Hamlyn Heights families, retirees and homeowners across northern Geelong.',
     },
     seo: {
@@ -4961,7 +4969,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Bell Park?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Bell Park clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Bell Park quote in about 60 seconds.',
       trust: 'Trusted by Bell Park families, retirees and homeowners across northern Geelong.',
     },
     seo: {
@@ -4981,7 +4989,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'I have not had a professional clean before. Where do we start?',
-        a: 'Most Bell Park households start with a one-off deep clean, then decide whether to move to a regular weekly or fortnightly visit. A deep clean covers the areas that build up over time, including oven, range hood, wet areas, skirtings and window tracks. You can book online in about 60 seconds and see a free quote without speaking to anyone.',
+        a: 'Most Bell Park households start with a one-off deep clean, then decide whether to move to a regular weekly or fortnightly visit. A deep clean covers the areas that build up over time, including oven, range hood, wet areas, skirtings and window tracks. You can ask for a free quote online in about 60 seconds without speaking to anyone.',
       },
       {
         q: 'Are your cleaners checked before entering my home?',
@@ -5035,7 +5043,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner family home',
       h2Post: 'in Bell Post Hill?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Bell Post Hill clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Bell Post Hill quote in about 60 seconds.',
       trust: 'Trusted by Bell Post Hill families and homeowners across western Geelong.',
     },
     seo: {
@@ -5109,7 +5117,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Norlane?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Norlane clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Norlane quote in about 60 seconds.',
       trust: 'Trusted by Norlane families and homeowners across northern Geelong.',
     },
     seo: {
@@ -5187,7 +5195,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in North Shore?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your North Shore Geelong clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free North Shore Geelong quote in about 60 seconds.',
       trust: 'Trusted by North Shore families and homeowners across northern Geelong.',
     },
     seo: {
@@ -5203,7 +5211,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How straightforward is it to book?',
-        a: 'Very. You book online in about 60 seconds, choose the service and time, and get a free quote without a phone call or a sales pitch. Most first bookings in North Shore happen within two to five business days. If you would rather speak to someone, the office is on 1300 876 472, Monday to Friday 8:00am to 5:00pm.',
+        a: 'Very. You ask for a free quote online in about 60 seconds, tell us the service and time you want, and we come back with a price without a phone call or a sales pitch. Most first bookings in North Shore happen within two to five business days. If you would rather speak to someone, the office is on 1300 876 472, Monday to Friday 8:00am to 5:00pm.',
       },
       {
         q: 'Do you clean units and smaller established homes?',
@@ -5261,7 +5269,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner, healthier home',
       h2Post: 'in Corio?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Corio clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Corio quote in about 60 seconds.',
       trust: 'Trusted by Corio families, NDIS participants and homeowners across northern Geelong.',
     },
     seo: {
@@ -5339,7 +5347,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner family home',
       h2Post: 'in Lara?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Lara clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Lara quote in about 60 seconds.',
       trust: 'Trusted by Lara families, commuters and homeowners between Geelong and Melbourne.',
     },
     seo: {
@@ -5359,7 +5367,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How do dual-income families usually book?',
-        a: 'Most Lara families book a fortnightly clean and add a deep clean once or twice a year, which keeps the ongoing visits short. You can set it all up online in about 60 seconds and see a free quote with no phone call, which suits households where there is rarely a spare moment during business hours.',
+        a: 'Most Lara families book a fortnightly clean and add a deep clean once or twice a year, which keeps the ongoing visits short. You can ask for a free quote online in about 60 seconds with no phone call, which suits households where there is rarely a spare moment during business hours.',
       },
       {
         q: 'Do you also clean older homes near the Lara Town Centre?',
@@ -5417,7 +5425,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Curlewis?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Curlewis clean in 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Curlewis quote in about 60 seconds.',
       trust: 'Trusted by Curlewis families, new-home owners and Bellarine Peninsula residents.',
     },
     seo: {
@@ -5679,7 +5687,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much will a clean in Waurn Ponds cost?',
-        a: 'It depends on the property size, the condition it is in and whether you want a one-off or a regular clean, so a bond clean on a vacated rental prices differently to a fortnightly tidy. You can get a free quote online for your Waurn Ponds address in about 60 seconds, with no phone call and no obligation.',
+        a: 'It depends on the property size, the condition it is in and whether you want a one-off or a regular clean, so a bond clean on a vacated rental prices differently to a fortnightly tidy. You can ask for a free quote online for your Waurn Ponds address in about 60 seconds, with no phone call and no obligation.',
       },
     ],
   },
@@ -5803,7 +5811,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Ballarat?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Ballarat clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Ballarat quote in about 60 seconds.',
       trust: 'Trusted by Ballarat families, retirees and heritage homeowners.',
     },
     seo: {
@@ -5881,7 +5889,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Dandenong?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Dandenong clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Dandenong quote in about 60 seconds.',
       trust: 'Trusted by Dandenong families, multigenerational households and NDIS participants.',
     },
     seo: {
@@ -5959,7 +5967,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'on the Peninsula?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Mornington clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Mornington quote in about 60 seconds.',
       trust: 'Trusted by Mornington locals, weekenders and holiday-let owners.',
     },
     seo: {
@@ -6037,7 +6045,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Narre Warren?',
-      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 book your first Narre Warren clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and flexible scheduling \u2014 start your free Narre Warren quote in about 60 seconds.',
       trust: 'Trusted by Narre Warren families, growth-corridor homeowners and renters.',
     },
     seo: {
@@ -6115,7 +6123,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Toorak?',
-      sub: 'Eco-friendly products, police-checked local cleaners and discreet, flexible scheduling \u2014 book your first Toorak clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked local cleaners and discreet, flexible scheduling \u2014 start your free Toorak quote in about 60 seconds.',
       trust: 'Trusted by Toorak families, downsizers and period homeowners.',
     },
     seo: {
@@ -6193,7 +6201,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Newcomb?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Newcomb clean in about 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Newcomb quote in about 60 seconds.',
       trust: 'Trusted by Newcomb households across eastern Geelong.',
     },
     seo: {
@@ -6225,7 +6233,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How soon can you start in Newcomb?',
-        a: 'A first booking in Newcomb is usually two to five business days away. You can book online in about 60 seconds, and our office is available Monday to Friday, 8:00am to 5:00pm on 1300 876 472 if you would rather talk it through. There is no lock-in contract, so you can trial a single clean first.',
+        a: 'A first booking in Newcomb is usually two to five business days away. You can ask for a free quote online in about 60 seconds, and our office is available Monday to Friday, 8:00am to 5:00pm on 1300 876 472 if you would rather talk it through. There is no lock-in contract, so you can trial a single clean first.',
       },
     ],
   },
@@ -6270,7 +6278,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Whittington?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Whittington clean in about 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Whittington quote in about 60 seconds.',
       trust: 'Trusted by Whittington households across eastern Geelong.',
     },
     seo: {
@@ -6343,7 +6351,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in St Albans Park?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your St Albans Park clean in about 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free St Albans Park quote in about 60 seconds.',
       trust: 'Trusted by St Albans Park families across south-eastern Geelong.',
     },
     seo: {
@@ -6375,7 +6383,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How quickly can a first clean be arranged in St Albans Park?',
-        a: 'Usually two to five business days from booking. You can book online in about 60 seconds, or call 1300 876 472 between 8:00am and 5:00pm Monday to Friday if you would prefer to talk it over first. There is no lock-in contract, so a single St Albans Park clean to see how it goes is completely fine.',
+        a: 'Usually two to five business days from booking. You can ask for a free quote online in about 60 seconds, or call 1300 876 472 between 8:00am and 5:00pm Monday to Friday if you would prefer to talk it over first. There is no lock-in contract, so a single St Albans Park clean to see how it goes is completely fine.',
       },
     ],
   },
@@ -6420,7 +6428,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Thomson?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Thomson clean in about 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Thomson quote in about 60 seconds.',
       trust: 'Trusted by Thomson households across eastern Geelong.',
     },
     seo: {
@@ -6493,7 +6501,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Moolap?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Moolap clean in about 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Moolap quote in about 60 seconds.',
       trust: 'Trusted by Moolap households along the eastern bay edge.',
     },
     seo: {
@@ -6570,7 +6578,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Breakwater?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Breakwater clean in about 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Breakwater quote in about 60 seconds.',
       trust: 'Trusted by Breakwater households across south-eastern Geelong.',
     },
     seo: {
@@ -6648,7 +6656,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in North Geelong?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your North Geelong clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free North Geelong quote in about 60 seconds.',
       trust: 'Trusted by North Geelong households across the inner-north of Geelong.',
     },
     seo: {
@@ -6676,7 +6684,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How soon can you start in North Geelong?',
-        a: 'A first booking in North Geelong is usually two to five business days away, though it can be sooner depending on the week. You can book online in about 60 seconds, and our office hours are Monday to Friday, 8:00am to 5:00pm on 1300 876 472 if you would rather talk it through first. There are no lock-in contracts.',
+        a: 'A first booking in North Geelong is usually two to five business days away, though it can be sooner depending on the week. You can ask for a free quote online in about 60 seconds, and our office hours are Monday to Friday, 8:00am to 5:00pm on 1300 876 472 if you would rather talk it through first. There are no lock-in contracts.',
       },
     ],
   },
@@ -6708,7 +6716,7 @@ export const suburbs: Suburb[] = [
       ],
       points: [
         { icon: 'shield', title: 'Careful with period homes', body: 'Police-checked, insured cleaners who adjust their method for original timber, tiling and joinery in older Rippleside homes.' },
-        { icon: 'clock', title: 'Reliable, regular visits', body: 'Weekly or fortnightly cleans at a time that suits, with no lock-in contracts and easy online booking.' },
+        { icon: 'clock', title: 'Reliable, regular visits', body: 'Weekly or fortnightly cleans at a time that suits, with no lock-in contracts and an easy online quote form.' },
         { icon: 'sparkle', title: 'Safe near the bay', body: 'Non-toxic biodegradable products with nothing harsh going down the drain so close to Corio Bay.' },
       ],
     },
@@ -6721,7 +6729,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Rippleside?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Rippleside clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Rippleside quote in about 60 seconds.',
       trust: 'Trusted by Rippleside homeowners along the bayside edge of Geelong.',
     },
     seo: {
@@ -6798,7 +6806,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Fyansford?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Fyansford clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Fyansford quote in about 60 seconds.',
       trust: 'Trusted by Fyansford households on both sides of the river valley.',
     },
     seo: {
@@ -6871,7 +6879,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Ceres?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Ceres clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Ceres quote in about 60 seconds.',
       trust: 'Trusted by Ceres families on acreage and lifestyle blocks west of the Barwon.',
     },
     seo: {
@@ -6948,7 +6956,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Batesford?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Batesford clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Batesford quote in about 60 seconds.',
       trust: 'Trusted by Batesford households across the north-western fringe of Geelong.',
     },
     seo: {
@@ -7021,7 +7029,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Lovely Banks?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Lovely Banks clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Lovely Banks quote in about 60 seconds.',
       trust: 'Trusted by Lovely Banks families across the northern fringe of Geelong.',
     },
     seo: {
@@ -7099,7 +7107,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Marshall?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Marshall clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Marshall quote in about 60 seconds.',
       trust: 'Trusted by Marshall families, commuters and homeowners across southern Geelong.',
     },
     seo: {
@@ -7131,7 +7139,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How soon can you start in Marshall?',
-        a: 'A first booking in Marshall is usually two to five business days out, depending on the day and time you want. Booking online takes about 60 seconds and our office is open Monday to Friday, 8:00am to 5:00pm, on 1300 876 472 if you would rather talk it through before locking anything in.',
+        a: 'A first booking in Marshall is usually two to five business days out, depending on the day and time you want. The online quote form takes about 60 seconds and our office is open Monday to Friday, 8:00am to 5:00pm, on 1300 876 472 if you would rather talk it through before locking anything in.',
       },
     ],
   },
@@ -7176,7 +7184,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Charlemont?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Charlemont clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Charlemont quote in about 60 seconds.',
       trust: 'Trusted by Charlemont families settling into new homes across the Armstrong Creek growth area.',
     },
     seo: {
@@ -7249,7 +7257,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Wallington?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Wallington clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Wallington quote in about 60 seconds.',
       trust: 'Trusted by Wallington families and acreage owners across the rural Bellarine.',
     },
     seo: {
@@ -7326,7 +7334,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Connewarre?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Connewarre clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Connewarre quote in about 60 seconds.',
       trust: 'Trusted by Connewarre families and acreage owners across the Barwon hinterland.',
     },
     seo: {
@@ -7399,7 +7407,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Clifton Springs?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Clifton Springs clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Clifton Springs quote in about 60 seconds.',
       trust: 'Trusted by Clifton Springs residents, retirees and families across the northern Bellarine.',
     },
     seo: {
@@ -7477,7 +7485,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Portarlington?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Portarlington clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Portarlington quote in about 60 seconds.',
       trust: 'Trusted by Portarlington families, retirees and holiday-home owners.',
     },
     seo: {
@@ -7505,7 +7513,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does a clean in Portarlington cost?',
-        a: 'It depends on the size of your Portarlington home, its current condition and how often you book, so each home is quoted. The free quote form online takes about a minute, with no phone call and no obligation. Booking itself takes around 60 seconds, and a first clean is usually 2 to 5 business days away.',
+        a: 'It depends on the size of your Portarlington home, its current condition and how often you book, so each home is quoted. The free quote form online takes about a minute, with no phone call and no obligation. The quote form takes about 60 seconds, and a first clean is usually 2 to 5 business days away.',
       },
       {
         q: 'Which other Bellarine towns does the same team cover?',
@@ -7554,7 +7562,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in St Leonards?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your St Leonards clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free St Leonards quote in about 60 seconds.',
       trust: 'Trusted by St Leonards residents, retirees and beach-house owners.',
     },
     seo: {
@@ -7627,7 +7635,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Indented Head?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Indented Head clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Indented Head quote in about 60 seconds.',
       trust: 'Trusted by Indented Head residents and holiday-house owners on the Bellarine.',
     },
     seo: {
@@ -7700,7 +7708,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Point Lonsdale?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Point Lonsdale clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Point Lonsdale quote in about 60 seconds.',
       trust: 'Trusted by Point Lonsdale families, retirees and holiday-home owners.',
     },
     seo: {
@@ -7728,7 +7736,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How much does cleaning a Point Lonsdale home cost?',
-        a: 'It depends on the size of the home, how it is presenting when we arrive and how often you book. The free quote form online covers your Point Lonsdale property in about a minute with no phone call. Booking takes about 60 seconds and first cleans are usually 2 to 5 business days out.',
+        a: 'It depends on the size of the home, how it is presenting when we arrive and how often you book. The free quote form online covers your Point Lonsdale property in about a minute with no phone call. The quote form takes about 60 seconds and first cleans are usually 2 to 5 business days out.',
       },
       {
         q: 'Are you insured and police-checked?',
@@ -7777,7 +7785,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Queenscliff?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Queenscliff clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Queenscliff quote in about 60 seconds.',
       trust: 'Trusted by Queenscliff homeowners, including those in period properties.',
     },
     seo: {
@@ -7809,7 +7817,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'How do I get a price?',
-        a: 'Use the free quote form online. It takes about a minute, with no phone call and no obligation, and we quote your Queenscliff home from it, because the cost depends on the size of the property, its condition and how often you book. Booking takes about 60 seconds, and a first clean is usually 2 to 5 business days away.',
+        a: 'Use the free quote form online. It takes about a minute, with no phone call and no obligation, and we quote your Queenscliff home from it, because the cost depends on the size of the property, its condition and how often you book. The quote form takes about 60 seconds, and a first clean is usually 2 to 5 business days away.',
       },
     ],
   },
@@ -7854,7 +7862,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner home',
       h2Post: 'in Marcus Hill?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — book your Marcus Hill clean in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and an easy online quote form — start your free Marcus Hill quote in about 60 seconds.',
       trust: 'Trusted by Marcus Hill families and rural property owners on the Bellarine.',
     },
     seo: {
@@ -7931,7 +7939,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Carlton?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Carlton access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Carlton access — start your free quote in about 60 seconds.',
       trust: 'Servicing Carlton 3053 and the surrounding Inner North Melbourne.',
     },
     seo: {
@@ -7967,7 +7975,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Carlton?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Carlton, where single- and double-fronted Victorian terraces sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Carlton, where single- and double-fronted Victorian terraces sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8012,7 +8020,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Carlton North?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Carlton North access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Carlton North access — start your free quote in about 60 seconds.',
       trust: 'Servicing Carlton North 3054 and the surrounding Inner North Melbourne.',
     },
     seo: {
@@ -8048,7 +8056,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Carlton North?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Carlton North, where larger double-fronted Victorian and Edwardian family homes sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Carlton North, where larger double-fronted Victorian and Edwardian family homes sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8093,7 +8101,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Fitzroy?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Fitzroy access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Fitzroy access — start your free quote in about 60 seconds.',
       trust: 'Servicing Fitzroy 3065 and the surrounding Inner North Melbourne.',
     },
     seo: {
@@ -8129,7 +8137,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Fitzroy?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Fitzroy, where converted warehouses and former factories turned into loft apartments sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Fitzroy, where converted warehouses and former factories turned into loft apartments sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8174,7 +8182,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Fitzroy North?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Fitzroy North access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Fitzroy North access — start your free quote in about 60 seconds.',
       trust: 'Servicing Fitzroy North 3068 and the surrounding Inner North Melbourne.',
     },
     seo: {
@@ -8210,7 +8218,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Fitzroy North?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Fitzroy North, where Edwardian and late-Victorian family homes around Edinburgh Gardens sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Fitzroy North, where Edwardian and late-Victorian family homes around Edinburgh Gardens sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8255,7 +8263,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Collingwood?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Collingwood access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Collingwood access — start your free quote in about 60 seconds.',
       trust: 'Servicing Collingwood 3066 and the surrounding Inner North Melbourne.',
     },
     seo: {
@@ -8291,7 +8299,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Collingwood?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Collingwood, where former industrial buildings converted to loft apartments and studios sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Collingwood, where former industrial buildings converted to loft apartments and studios sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8336,7 +8344,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Richmond?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Richmond access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Richmond access — start your free quote in about 60 seconds.',
       trust: 'Servicing Richmond 3121 and the surrounding Inner East Melbourne.',
     },
     seo: {
@@ -8372,7 +8380,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Richmond?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Richmond, where Victorian workers cottages on the hill sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Richmond, where Victorian workers cottages on the hill sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8417,7 +8425,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Cremorne?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Cremorne access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Cremorne access — start your free quote in about 60 seconds.',
       trust: 'Servicing Cremorne 3121 and the surrounding Inner East Melbourne.',
     },
     seo: {
@@ -8453,7 +8461,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Cremorne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Cremorne, where small single-fronted worker cottages sitting between converted warehouses now largely occupied by technology and design offices sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Cremorne, where small single-fronted worker cottages sitting between converted warehouses now largely occupied by technology and design offices sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8498,7 +8506,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in South Yarra?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around South Yarra access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around South Yarra access — start your free quote in about 60 seconds.',
       trust: 'Servicing South Yarra 3141 and the surrounding Inner South-East Melbourne.',
     },
     seo: {
@@ -8534,7 +8542,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in South Yarra?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in South Yarra, where high-density apartment towers along Toorak Road and Chapel Street sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in South Yarra, where high-density apartment towers along Toorak Road and Chapel Street sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8579,7 +8587,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Prahran?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Prahran access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Prahran access — start your free quote in about 60 seconds.',
       trust: 'Servicing Prahran 3181 and the surrounding Inner South-East Melbourne.',
     },
     seo: {
@@ -8615,7 +8623,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Prahran?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Prahran, where Victorian cottages and terraces interleaved with 1960s and 1970s walk-up flats sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Prahran, where Victorian cottages and terraces interleaved with 1960s and 1970s walk-up flats sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8660,7 +8668,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Windsor?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Windsor access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Windsor access — start your free quote in about 60 seconds.',
       trust: 'Servicing Windsor 3181 and the surrounding Inner South-East Melbourne.',
     },
     seo: {
@@ -8696,7 +8704,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Windsor?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Windsor, where small single-fronted Victorian terraces and converted flats at the southern end of Chapel Street sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Windsor, where small single-fronted Victorian terraces and converted flats at the southern end of Chapel Street sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8741,7 +8749,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in St Kilda?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around St Kilda access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around St Kilda access — start your free quote in about 60 seconds.',
       trust: 'Servicing St Kilda 3182 and the surrounding Bayside Melbourne.',
     },
     seo: {
@@ -8777,7 +8785,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in St Kilda?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in St Kilda, where Art Deco and interwar apartment blocks sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in St Kilda, where Art Deco and interwar apartment blocks sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8822,7 +8830,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Albert Park?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Albert Park access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Albert Park access — start your free quote in about 60 seconds.',
       trust: 'Servicing Albert Park 3206 and the surrounding Bayside Melbourne.',
     },
     seo: {
@@ -8858,7 +8866,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Albert Park?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Albert Park, where Victorian and Edwardian homes on the streets around the lake sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Albert Park, where Victorian and Edwardian homes on the streets around the lake sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8903,7 +8911,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Port Melbourne?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Port Melbourne access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Port Melbourne access — start your free quote in about 60 seconds.',
       trust: 'Servicing Port Melbourne 3207 and the surrounding Bayside Melbourne.',
     },
     seo: {
@@ -8939,7 +8947,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Port Melbourne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Port Melbourne, where Beacon Cove and Bay Street new builds and townhouses beside surviving rows of workers cottages in the older streets sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Port Melbourne, where Beacon Cove and Bay Street new builds and townhouses beside surviving rows of workers cottages in the older streets sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -8984,7 +8992,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in South Melbourne?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around South Melbourne access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around South Melbourne access — start your free quote in about 60 seconds.',
       trust: 'Servicing South Melbourne 3205 and the surrounding Inner South Melbourne.',
     },
     seo: {
@@ -9020,7 +9028,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in South Melbourne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in South Melbourne, where Victorian terraces and converted shopfront residences around the market precinct sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in South Melbourne, where Victorian terraces and converted shopfront residences around the market precinct sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9065,7 +9073,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Southbank?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Southbank access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Southbank access — start your free quote in about 60 seconds.',
       trust: 'Servicing Southbank 3006 and the surrounding Melbourne CBD & Southbank.',
     },
     seo: {
@@ -9101,7 +9109,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Southbank?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Southbank, where high-density residential towers through the arts and casino precinct sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Southbank, where high-density residential towers through the arts and casino precinct sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9146,7 +9154,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Docklands?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Docklands access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Docklands access — start your free quote in about 60 seconds.',
       trust: 'Servicing Docklands 3008 and the surrounding Melbourne CBD & Southbank.',
     },
     seo: {
@@ -9182,7 +9190,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Docklands?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Docklands, where Melbourne’s newest high-rise stock — waterfront towers of glass-fronted apartments with balconies over the harbour sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Docklands, where Melbourne’s newest high-rise stock — waterfront towers of glass-fronted apartments with balconies over the harbour sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9227,7 +9235,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in North Melbourne?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around North Melbourne access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around North Melbourne access — start your free quote in about 60 seconds.',
       trust: 'Servicing North Melbourne 3051 and the surrounding Inner North Melbourne.',
     },
     seo: {
@@ -9263,7 +9271,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in North Melbourne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in North Melbourne, where Victorian terraces on the Errol Street grid sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in North Melbourne, where Victorian terraces on the Errol Street grid sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9308,7 +9316,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in West Melbourne?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around West Melbourne access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around West Melbourne access — start your free quote in about 60 seconds.',
       trust: 'Servicing West Melbourne 3003 and the surrounding Melbourne CBD & Southbank.',
     },
     seo: {
@@ -9344,7 +9352,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in West Melbourne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in West Melbourne, where warehouse conversions and recent apartment developments on the industrial edge of the city sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in West Melbourne, where warehouse conversions and recent apartment developments on the industrial edge of the city sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9389,7 +9397,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Parkville?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Parkville access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Parkville access — start your free quote in about 60 seconds.',
       trust: 'Servicing Parkville 3052 and the surrounding Inner North Melbourne.',
     },
     seo: {
@@ -9425,7 +9433,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Parkville?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Parkville, where grand Victorian terraces on the Royal Park edge sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Parkville, where grand Victorian terraces on the Royal Park edge sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9470,7 +9478,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in East Melbourne?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around East Melbourne access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around East Melbourne access — start your free quote in about 60 seconds.',
       trust: 'Servicing East Melbourne 3002 and the surrounding Melbourne CBD & Southbank.',
     },
     seo: {
@@ -9506,7 +9514,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in East Melbourne?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in East Melbourne, where heritage terraces and mansions around the Fitzroy Gardens sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in East Melbourne, where heritage terraces and mansions around the Fitzroy Gardens sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9551,7 +9559,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Hawthorn?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Hawthorn access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Hawthorn access — start your free quote in about 60 seconds.',
       trust: 'Servicing Hawthorn 3122 and the surrounding Inner East Melbourne.',
     },
     seo: {
@@ -9587,7 +9595,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Hawthorn?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Hawthorn, where substantial Edwardian and Federation family homes on the north side sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Hawthorn, where substantial Edwardian and Federation family homes on the north side sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },
@@ -9632,7 +9640,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'healthier home',
       h2Post: 'in Brunswick?',
-      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Brunswick access — get a free quote in under 60 seconds.',
+      sub: 'Eco-friendly products, police-checked cleaners and scheduling built around Brunswick access — start your free quote in about 60 seconds.',
       trust: 'Servicing Brunswick 3056 and the surrounding Inner North Melbourne.',
     },
     seo: {
@@ -9668,7 +9676,7 @@ export const suburbs: Suburb[] = [
       },
       {
         q: 'What does house cleaning cost in Brunswick?',
-        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Brunswick, where former textile and manufacturing buildings converted to apartments sits alongside quite different stock in the same postcode, so each home is quoted. You can get a free quote online in about 60 seconds without a phone call.',
+        a: 'It depends on the size and condition of the home and how often we come. That range is wide in Brunswick, where former textile and manufacturing buildings converted to apartments sits alongside quite different stock in the same postcode, so each home is quoted. You can ask for a free quote online in about 60 seconds without a phone call.',
       },
     ],
   },

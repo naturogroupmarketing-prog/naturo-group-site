@@ -21,7 +21,7 @@ const states = ['NSW', 'QLD', 'VIC', 'Other'];
 const contactFaqs = [
   {
     q: 'How fast will you reply?',
-    a: 'Calls are answered 24/7 by Elizabeth, our AI receptionist. If you would rather speak with a person, tell her and a member of our team will call you back during business hours. We usually reply to emails and form submissions within the hour during business hours, Monday to Friday. Emails and forms sent after hours are answered the next business morning.',
+    a: 'Calls are answered 24/7 by Elizabeth, our AI receptionist. If you would rather speak with a person, tell her and a member of our team will call you back during business hours. We reply to emails and form submissions as soon as we can during business hours, Monday to Friday. Emails and forms sent after hours are answered the next business morning.',
   },
   {
     q: 'Can I get a price without filling out the form?',
@@ -96,7 +96,7 @@ const methodCards = [
   {
     label: 'Email',
     title: site.email,
-    body: 'Send your address, bedrooms and preferred date. We usually reply within the hour during business hours.',
+    body: 'Send your address, bedrooms and preferred date. We reply as soon as we can during business hours.',
     href: site.emailHref,
     cta: 'Send email',
   },
@@ -214,7 +214,7 @@ const methodCards = [
       <div class="ct-form-head">
         <h2 id="ct-form-h2" class="ct-form-h2">Tell us what you need.</h2>
         <p class="ct-form-sub">
-          Fill in the form and we&rsquo;ll reply within the hour, business hours. Prefer to talk?
+          Fill in the form and we&rsquo;ll reply as soon as we can during business hours. Prefer to talk?
           Call <a href={ctaPhone.href} class="ct-form-link">{ctaPhone.text}</a>.
         </p>
       </div>
@@ -303,7 +303,7 @@ const methodCards = [
         </label>
 
         <p id="ct-form-note" class="ct-form-note">
-          We&rsquo;ll reply within the hour during business hours. Prefer email? Write to us at
+          We&rsquo;ll reply as soon as we can during business hours. Prefer email? Write to us at
           <a href={site.emailHref} class="ct-form-link">{site.email}</a>. We use your details only to
           respond to this enquiry &mdash; see our
           <a href="/privacy-policies/" class="ct-form-link">privacy policy</a>.

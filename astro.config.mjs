@@ -86,6 +86,8 @@ export default defineConfig({
       filter: (page) => {
         // Always exclude utility / noindex pages.
         if (page.includes('/thank-you') || page.includes('/404')) return false;
+        // Pages that are noindex on purpose (the free PEARL guide).
+        if (page.endsWith('/pearl/')) return false;
 
         // The service×suburb matrix pages used to be filtered out here. The
         // route that generated them is gone (they 301 to the suburb page or

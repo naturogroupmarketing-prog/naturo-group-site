@@ -31,7 +31,7 @@ const prices = [
   {
     name: 'End-of-lease clean',
     price: startingPrices.endOfLease,
-    what: 'A full bond clean at handover, with a receipt for your property manager.',
+    what: 'A full bond clean at handover, with a receipt for your property manager. The starting price is for smaller homes.',
     notes: [],
     href: '/services/end-of-lease/',
     link: 'About end-of-lease cleaning',
@@ -64,7 +64,7 @@ const pricingFaqs = [
   },
   {
     q: 'How much is a deep clean or an end-of-lease clean?',
-    a: `A deep clean starts from ${startingPrices.deep} including GST and an end-of-lease clean starts from ${startingPrices.endOfLease} including GST.`,
+    a: `A deep clean starts from ${startingPrices.deep} including GST and an end-of-lease clean starts from ${startingPrices.endOfLease} including GST for smaller homes.`,
   },
   {
     q: 'How do I get a price for my home?',
@@ -102,7 +102,7 @@ const schema = [
 
 <Layout
   title="House Cleaning Prices"
-  description={`NATURO GROUP starting prices, all including GST: regular cleans from ${startingPrices.regular}, deep cleans from ${startingPrices.deep}, end-of-lease cleans from ${startingPrices.endOfLease}.`}
+  description={`NATURO GROUP starting prices, all including GST: regular cleans from ${startingPrices.regular}, deep cleans from ${startingPrices.deep}, end-of-lease cleans for smaller homes from ${startingPrices.endOfLease}.`}
   schema={schema}
 >
   <Hero

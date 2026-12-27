@@ -24,7 +24,7 @@ export const startingPrices = {
   endOfLease: money(startingPriceValues.endOfLease),
 };
 export const startingPriceLine =
-  `Our starting prices are the same in every area we service: a regular clean from ${startingPrices.regular} including GST for a 2-hour weekly or fortnightly visit, a deep clean from ${startingPrices.deep} including GST and an end-of-lease clean from ${startingPrices.endOfLease} including GST.`;
+  `Our starting prices are the same in every area we service: a regular clean from ${startingPrices.regular} including GST for a 2-hour weekly or fortnightly visit, a deep clean from ${startingPrices.deep} including GST and an end-of-lease clean from ${startingPrices.endOfLease} including GST for smaller homes.`;
 
 export const site = {
   name: 'Naturo Group',
@@ -59,7 +59,7 @@ export const site = {
     instagram: 'https://www.instagram.com/naturogroup/',
     youtube: 'https://www.youtube.com/@NGclean',
   },
-  copyright: '© 2026 NATURO GROUP PTY LTD ATF Hanelg Trust. All rights reserved.',
+  copyright: '© 2027 NATURO GROUP PTY LTD ATF Hanelg Trust. All rights reserved.',
 };
 
 export const ctaPrimary = { text: 'Get a Free Quote', href: site.bookingUrl };
@@ -346,7 +346,7 @@ export const pricingCards = [
     priceFrom: startingPriceValues.endOfLease,
     label: 'Starting from',
     bullets: [
-      'Full bond clean for landlords and tenants at handover.',
+      'Full bond clean at handover. Starting price is for smaller homes.',
       'Covers all agency inspection criteria',
       'Oven, walls, windows & window tracks',
       'Detailed receipt for your property manager',
@@ -513,7 +513,7 @@ export const features = [
   },
   {
     title: 'Fast and easy booking',
-    body: 'Book your house cleaning service online in 60 seconds. With our easy to use online booking system.',
+    body: 'Start your free quote online in about 60 seconds. We come back with a price and book a time that suits you.',
   },
 ];
 
@@ -609,7 +609,7 @@ export const faqs = [
   },
   {
     q: 'How easily can I book online?',
-    a: 'Booking online is quick and easy! Simply visit our website, choose your preferred service, select a date and time that works for you, and confirm your booking in just a few clicks. If you need assistance, our team is happy to help.',
+    a: 'Start with the free quote form, which takes about 60 seconds. Tell us about your home, the service you need and when it suits you. We come back with a price, and once you are happy with it we confirm your date and time. If you would rather talk it through, call 1300 876 472.',
   },
   {
     q: 'What forms of payment do you accept?',

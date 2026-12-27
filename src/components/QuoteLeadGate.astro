@@ -10,6 +10,7 @@
 // trusted to be the only one that works. No prices are shown — it's lead
 // capture.
 import { leadCapture } from '../data/site';
+import PanelIcon from './PanelIcon.astro';
 
 // PUBLIC_FUNNEL_BASE points a local dev server at a local AI Reception, so
 // testing the popup never writes into the production CRM. Unset, it falls back
@@ -50,7 +51,7 @@ const lc = {
         <h2 class="qlg-q" id="qlgHeading" tabindex="-1">What type of clean are you looking for?</h2>
         <div class="qlg-options" id="qlgServiceOptions">
           <button type="button" class="qlg-option" data-service="regular" data-label="Regular Home Cleaning">
-            <span class="qlg-option-icon" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 48 48" fill="none"><rect x="7" y="10" width="30" height="28" rx="3" stroke="currentColor" stroke-width="2"/><line x1="7" y1="18" x2="37" y2="18" stroke="currentColor" stroke-width="2"/><line x1="14" y1="6" x2="14" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="30" y1="6" x2="30" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M24 22l-5 8h4l-2 7 6-9h-4l1-6z" fill="currentColor"/></svg></span>
+            <span class="qlg-option-icon" aria-hidden="true"><PanelIcon name="home" size={34} stroke={2} /></span>
             <span class="qlg-option-text">
               <span class="qlg-option-title">Regular Home Cleaning</span>
               <span class="qlg-option-desc">Weekly, fortnightly or monthly</span>
@@ -58,7 +59,7 @@ const lc = {
             <span class="qlg-option-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
           </button>
           <button type="button" class="qlg-option" data-service="oneoff" data-label="Deep Clean">
-            <span class="qlg-option-icon" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 48 48" fill="none"><rect x="10" y="22" width="28" height="18" rx="4" stroke="currentColor" stroke-width="2"/><path d="M18 22v-7a6 6 0 0 1 12 0v7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="17" y1="29" x2="31" y2="29" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="17" y1="34" x2="31" y2="34" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="38" cy="10" r="3.5" fill="currentColor"/><circle cx="43" cy="17" r="2.2" fill="currentColor"/><circle cx="40" cy="5" r="1.8" fill="currentColor"/></svg></span>
+            <span class="qlg-option-icon" aria-hidden="true"><PanelIcon name="spray" size={34} stroke={2} /></span>
             <span class="qlg-option-text">
               <span class="qlg-option-title">Deep Clean</span>
               <span class="qlg-option-desc">One-off detailed clean</span>

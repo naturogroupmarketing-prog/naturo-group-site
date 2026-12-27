@@ -114,6 +114,9 @@ h2.lm-title,
 :is(h1, h2, h3):not([class*="ij-"]) :is(span, em, strong, b):not([class*="kicker"], [class*="eyebrow"]) {
   font-weight: 500 !important;
 }
+/* White on a photo looks heavier than black on cream, so the hero title is a
+   step lighter (owner's request, 27 Dec 2026). */
+h1:is(.hero-h1, .post-hero-h1):not([class*="ij-"]) { font-weight: 400 !important; }
 
 a {
   color: var(--color-navy);

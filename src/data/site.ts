@@ -560,8 +560,7 @@ export const founder = {
   name: 'Anna Biram',
   role: 'Managing Director',
   image: '/images/founder-retouched.webp',
-  imageAlt:
-    'Eco-friendly cleaning service by NATURO GROUP showcasing natural products and police-checked cleaners.',
+  imageAlt: 'Anna Biram, founder and Managing Director of NATURO GROUP',
   body: [
     'At NATURO GROUP, we deliver exceptional cleaning services in Victoria, New South Wales and Queensland, backed by a unique nursing background that drives our compassionate care.',
     'We take pride in supporting NDIS participants, Veterans Affairs, Workers Compensation, Insurance, and Aged Care recipients with tailored services that prioritise comfort and independence.',

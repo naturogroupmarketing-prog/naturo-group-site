@@ -8,10 +8,10 @@ const { body = founder.body } = Astro.props;
      with the portrait standing on its bottom edge. -->
 <section class="founder-section" aria-labelledby="founder-h2">
   <div class="founder-inner">
-    <h2 id="founder-h2" class="founder-h2">Transforming standards in&nbsp;the cleaning industry</h2>
+    <h2 id="founder-h2" class="founder-h2">Started by a former nurse. Run&nbsp;with&nbsp;care.</h2>
     <div class="founder-card">
       <div class="founder-content">
-        <p class="founder-eyebrow">Founded by a former nurse</p>
+        <p class="founder-eyebrow">Meet Anna, our founder</p>
         {body.map((p) => <p class="founder-body">{p}</p>)}
         <p class="founder-name">{founder.name}<span>{founder.role}</span></p>
         <div class="founder-ctas">
@@ -190,4 +190,6 @@ const { body = founder.body } = Astro.props;
   @media (max-width: 400px) {
     .founder-eyebrow { font-size: 22px; }
   }
+  /* Computers: the next section brings its own 100px, so keep this one short. */
+  @media (min-width: 1020px) { .founder-section { padding-bottom: 56px; } }
 </style>

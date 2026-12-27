@@ -302,6 +302,7 @@ export const nav = [
       { label: 'Veterans (DVA) Cleaning', href: '/services/veterans-cleaning/' },
     ],
   },
+  { label: 'Pricing', href: '/pricing/' },
   { label: 'Resource', href: '/resource/' },
   { label: 'Career', href: '/career/' },
   { label: 'Contact us', href: '/contact-us/' },

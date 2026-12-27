@@ -11,7 +11,7 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
   <div class="sixty-overlay"></div>
   <div class="container-site relative sixty-inner">
     <div class="sixty-content">
-      <h2 class="sixty-h2">You are 60 seconds <br class="sixty-h2-break" />away from a clean home</h2>
+      <h2 class="sixty-h2">Get your quote started <br class="sixty-h2-break" />in 60&nbsp;seconds</h2>
       <div class="sixty-ctas">
         <a href={ctaPrimary.href} data-quote-cta class="sixty-btn-primary">
           <span>{ctaPrimary.text}</span>
@@ -211,7 +211,7 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
     .sixty-content { display: flex; flex-direction: column; justify-content: space-between; width: 100%; max-width: none; }
   }
   @media (max-width: 640px) {
-    .sixty-section { min-height: calc(103vw + 118px); }
+    .sixty-section { min-height: calc(103vw + 118px); padding-bottom: 76px; /* foot gap as the hero's */ }
     .sixty-bg {
       aspect-ratio: 1160 / 1200;
       -webkit-mask-image: linear-gradient(transparent 0%, rgba(0, 0, 0, 0.35) 5%, #000 13%);

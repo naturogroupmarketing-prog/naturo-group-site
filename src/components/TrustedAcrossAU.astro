@@ -44,7 +44,7 @@ const {
       {paragraphs.map((p) => <p set:html={p} />)}
     </div>
   </div>
-  <div class="loc-grid">
+  {points.length > 0 && <div class="loc-grid">
     {points.map((p) => (
       <div class="loc-card">
         <h3 class="loc-card-title">{p.title}</h3>
@@ -52,7 +52,7 @@ const {
         <div class="loc-icon"><PanelIcon name={p.icon} /></div>
       </div>
     ))}
-  </div>
+  </div>}
 </section>
 
 <style>

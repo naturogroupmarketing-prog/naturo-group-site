@@ -16,7 +16,7 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
   <div class="experience-overlay"></div>
   <div class="container-site relative experience-inner">
     <div class="experience-content">
-      <h2 class="experience-h1">Experience<br />and Reliable</h2>
+      <h2 class="experience-h1">Experienced<br />and reliable</h2>
       <div class="experience-ctas">
         <a href={ctaPrimary.href} data-quote-cta class="experience-btn-primary">
           <span>{ctaPrimary.text}</span>
@@ -92,6 +92,11 @@ import { ctaPrimary, ctaPhone, site } from '../data/site';
     /* On phones the banner is narrower than the picture: nudge it so the
        cleaner stands in the clearer right-hand side, beside the headline. */
     .experience-bg-img { right: -30%; }
+  }
+  /* Phones: buttons 76px from the foot, the same spot as the hero's. */
+  @media (max-width: 640px) {
+    .experience-banner { align-items: flex-end; padding-bottom: 0; }
+    .experience-inner { padding-bottom: 76px; }
   }
   .experience-content {
     max-width: 605px;

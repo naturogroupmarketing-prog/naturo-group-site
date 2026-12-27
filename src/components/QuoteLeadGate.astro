@@ -45,21 +45,9 @@ const lc = {
       <div class="nl-hp" aria-hidden="true">
         <label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
       </div>
-      <!-- STEP 0 · intro -->
-      <section class="qlg-screen" data-step="intro">
-        <div class="qlg-intro">
-          <h2 class="qlg-heading" id="qlgHeading"><span class="qlg-wave" aria-hidden="true">👋</span> Hi, I'm Naturo.</h2>
-          <p class="qlg-lede">I'll help you organise the right clean in under 30&nbsp;seconds. Let's start with one quick question.</p>
-          <button type="button" class="qlg-btn qlg-btn-primary" id="qlgStart">
-            <span>Start My Free Quote</span>
-            <span class="qlg-btn-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
-          </button>
-        </div>
-      </section>
-
       <!-- STEP 1 · service -->
-      <section class="qlg-screen" data-step="service" hidden>
-        <h2 class="qlg-q" tabindex="-1">What type of clean are you looking for?</h2>
+      <section class="qlg-screen" data-step="service">
+        <h2 class="qlg-q" id="qlgHeading" tabindex="-1">What type of clean are you looking for?</h2>
         <div class="qlg-options" id="qlgServiceOptions">
           <button type="button" class="qlg-option" data-service="regular" data-label="Regular Home Cleaning">
             <span class="qlg-option-icon" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 48 48" fill="none"><rect x="7" y="10" width="30" height="28" rx="3" stroke="currentColor" stroke-width="2"/><line x1="7" y1="18" x2="37" y2="18" stroke="currentColor" stroke-width="2"/><line x1="14" y1="6" x2="14" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="30" y1="6" x2="30" y2="13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M24 22l-5 8h4l-2 7 6-9h-4l1-6z" fill="currentColor"/></svg></span>
@@ -354,7 +342,7 @@ const lc = {
     Array.prototype.forEach.call(form.querySelectorAll('.qlg-screen'), function (s) { screens[s.getAttribute('data-step')] = s; });
 
     // ---- State (persists across Back/Forward within the session) --------
-    const STEPS = ['intro', 'service', 'location', 'contact', 'notes', 'done'];
+    const STEPS = ['service', 'location', 'contact', 'notes', 'done'];
     const QNUM = { service: 1, location: 2, contact: 3, notes: 4 };
     const QTOTAL = 4;
     // The property keys are still here, always empty. The funnel, the CRM
@@ -391,8 +379,7 @@ const lc = {
       const el = screens[name];
       if (!el) return;
       let target = null;
-      if (name === 'intro') target = document.getElementById('qlgStart');
-      else if (name === 'service') target = el.querySelector('.qlg-option');
+      if (name === 'service') target = el.querySelector('.qlg-q'); // not an option: its outline looks like a choice already made
       else if (name === 'done') target = document.getElementById('qlgDone');
       else {
         // location / contact / notes lead with a text field. Focusing it on a
@@ -423,6 +410,8 @@ const lc = {
       const q = QNUM[name];
       if (q) {
         chrome.hidden = false;
+        // Nothing to go back to on the first question.
+        backBtn.style.visibility = stepIndex === 0 ? 'hidden' : '';
         progressLabel.textContent = 'Question ' + q + ' of ' + QTOTAL;
         progressFill.style.width = (q / QTOTAL * 100) + '%';
       } else {
@@ -1003,7 +992,6 @@ const lc = {
     });
 
     // ---- Buttons / navigation -------------------------------------------
-    document.getElementById('qlgStart').addEventListener('click', advance);
     backBtn.addEventListener('click', goBack);
     document.getElementById('qlgDone').addEventListener('click', function () { closeModal(); });
 
@@ -1024,7 +1012,7 @@ const lc = {
       overlay.setAttribute('aria-modal', 'true');
       overlay.removeAttribute('hidden');
       document.body.style.overflow = 'hidden';
-      showStep('intro', 'next');
+      showStep('service', 'next');
     }
     function closeModal() {
       overlay.setAttribute('hidden', '');
@@ -1188,8 +1176,6 @@ const lc = {
     color: #1d1d1f;
     margin: 0;
   }
-  .qlg-wave { display: inline-block; animation: qlg-wave 1.6s ease-in-out 2; transform-origin: 70% 70%; }
-  @keyframes qlg-wave { 0%,60%,100% { transform: rotate(0); } 15% { transform: rotate(16deg); } 30% { transform: rotate(-8deg); } 45% { transform: rotate(12deg); } }
   .qlg-lede { font-family: var(--font-sans); font-size: 15px; font-weight: 400; line-height: 1.6; color: #475569; margin: 0; }
   .qlg-q {
     font-family: var(--font-sans);
@@ -1202,7 +1188,7 @@ const lc = {
   }
   /* Heading is focused programmatically (a11y) on touch — no stray outline. */
   .qlg-q:focus { outline: none; }
-  .qlg-intro, .qlg-done { display: flex; flex-direction: column; gap: 18px; text-align: center; align-items: center; padding: 12px 4px; }
+  .qlg-done { display: flex; flex-direction: column; gap: 18px; text-align: center; align-items: center; padding: 12px 4px; }
 
   /* ============================ Buttons ============================== */
   .qlg-btn {

@@ -10,7 +10,6 @@ import IncludesChecklist from '../components/IncludesChecklist.astro';
 import FounderBlock from '../components/FounderBlock.astro';
 import Providers from '../components/Providers.astro';
 import FAQ from '../components/FAQ.astro';
-import BookCTA from '../components/BookCTA.astro';
 import TrustedAcrossAU from '../components/TrustedAcrossAU.astro';
 import SixtySecondsAway from '../components/SixtySecondsAway.astro';
 import Testimonials from '../components/Testimonials.astro';
@@ -82,17 +81,17 @@ const schema = [
 >
   <Hero />
   <PricingCards />
+  <Testimonials />
   <ExperienceBanner />
   <Features />
   <IntroCopy />
   <IncludesChecklist />
   <FounderBlock />
   <Providers />
-  <FAQ />
-  <BookCTA />
-  <TrustedAcrossAU />
   <SixtySecondsAway />
-  <Testimonials />
+  {/* No tiles here: police checks and the rest are in "Why choose" above. */}
+  <TrustedAcrossAU points={[]} />
+  <FAQ />
   <AppPromo />
   <FinalCTA />
 </Layout>

@@ -14,6 +14,7 @@
 <div class="ncc-banner" id="nccBanner" hidden role="region" aria-label="Cookie consent">
   <div class="ncc-inner">
     <div class="ncc-text">
+      <p class="ncc-short">We use cookies for analytics and ads. <a href="/cookies-data-policy/" class="ncc-link">Cookie policy</a></p>
       <p class="ncc-title">We use cookies to improve your experience.</p>
       <p class="ncc-body">
         Strictly necessary cookies are always on. With your consent, we also use analytics
@@ -162,4 +163,14 @@
     box-shadow: 0 4px 10px rgba(58, 93, 255, 0.30);
   }
   .ncc-btn--primary:hover { background: #2548f0; }
+  /* Phones: a slim bar along the foot, so it never covers the hero's buttons. */
+  .ncc-short { display: none; }
+  @media (max-width: 640px) {
+    .ncc-banner { left: 0; right: 0; bottom: 0; max-width: none; padding: 6px 12px calc(6px + env(safe-area-inset-bottom)); border-width: 1px 0 0; border-radius: 0; box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.12); }
+    .ncc-inner { grid-template-columns: 1fr auto; gap: 10px; }
+    .ncc-title, .ncc-body { display: none; }
+    .ncc-short { display: block; margin: 0; font-family: "Poppins", sans-serif; font-size: 12px; line-height: 1.35; color: rgb(71, 85, 105); }
+    .ncc-actions { gap: 6px; }
+    .ncc-btn { min-height: 44px; padding: 0 14px; white-space: nowrap; }
+  }
 </style>

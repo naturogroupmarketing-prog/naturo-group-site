@@ -183,7 +183,8 @@ const { body = founder.body } = Astro.props;
   @media (max-width: 700px) {
     .founder-card { grid-template-columns: 1fr; }
     .founder-content { padding: 36px 28px 0; }
-    .founder-media { padding-top: 28px; }
+    /* On a phone the portrait is a small rounded picture, not a full-width one. */
+    .founder-media { width: 180px; margin: 28px 0 36px 28px; border-radius: 20px; overflow: hidden; }
   }
   /* Keeps the panel heading on one line on a phone. */
   @media (max-width: 400px) {

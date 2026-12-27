@@ -26,6 +26,8 @@ interface Props {
   place?: PlacePhoto;
   /** null hides the second button. */
   secondary?: Button | null;
+  /** A shorter hero with this one picture, for pages people open for a fact. */
+  compact?: 'bookshelf' | 'welcome';
 }
 
 const {
@@ -36,6 +38,7 @@ const {
   secondary = { ...ctaPhone, icon: 'phone' },
   imageAlt,
   place,
+  compact,
 } = Astro.props;
 
 const buttons = [
@@ -44,7 +47,11 @@ const buttons = [
 ];
 const custom = Astro.slots.has('default');
 
-const slides = [
+const slides = compact ? [
+  compact === 'welcome'
+    ? { name: 'welcome', src: '/images/book-cleaner-kitchen.webp', hold: 0, label: 'cleaner in the kitchen' }
+    : { name: 'bookshelf', src: '/images/hero-cleaner-bookshelf.webp', hold: 0, label: 'cleaner at the bookshelf' },
+] : [
   { name: 'kitchen', src: '/images/hero-cleaner-kitchen.webp', hold: 8000, label: 'cleaner in the kitchen' },
   ...(place ? [{ name: 'place', src: place.src, hold: 7000, label: place.label }] : []),
   // The octopus clip lasts 6.6s; the next slide starts fading in at 6.3s, so
@@ -55,7 +62,7 @@ const slides = [
 ---
 
 {Astro.url.pathname !== '/' && !imageAlt && <link rel="preload" as="image" href={slides[0].src} fetchpriority="high" />}
-<section class="hero relative overflow-hidden">
+<section class:list={["hero relative overflow-hidden", { "is-compact": compact }]}>
   <div class="hero-slides absolute inset-0">
     {slides.map(({ name, src }, i) => (
       <div
@@ -109,16 +116,16 @@ const slides = [
               </a>
             ))}
           </div>
-          <div class="hero-partners">
+          {!compact && <div class="hero-partners">
             <p class="hero-partners-label">Partners &amp; Providers</p>
             <img src="/images/partners-composite.webp" alt="Partners and providers: NRMA, phsa, ipar, Allianz, QBE" class="hero-partners-img" width="300" height="156" loading="lazy" />
-          </div>
+          </div>}
         </Fragment>
       )}
     </div>
   </div>
 </section>
-<HeroDots holds={slides.map((s) => s.hold)} labels={slides.map((s) => s.label)} />
+{!compact && <HeroDots holds={slides.map((s) => s.hold)} labels={slides.map((s) => s.label)} />}
 
 <style>
   .hero {
@@ -142,17 +149,12 @@ const slides = [
     }
   }
   .hero-h1 {
-    /* Matched to NiCE's hero H1 (NiCE Gotham, 64px, medium, lh1.1, -1.5px).
-       Gotham is a paid font; Montserrat is the closest free equivalent.
-       NiCE's heading is medium weight (not bold) — Montserrat also renders
-       a touch heavier than Gotham, so 500 best matches the visual. */
-    font-family: "Montserrat", "Poppins", sans-serif;
+    /* The same typeface as every other heading on the site. */
+    font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", sans-serif;
     font-weight: 500;
-    /* NiCE renders Gotham at 64px; Montserrat is visually larger at the
-       same px, so 58px matches the apparent size. */
-    font-size: clamp(32px, 5vw, 58px);
-    line-height: 1.1;
-    letter-spacing: -0.023em;
+    font-size: clamp(36px, 5vw, 62px);
+    line-height: 1.08;
+    letter-spacing: -0.015em;
     margin: 0;
     /* Soft shadow keeps the headline readable where the tint is thinner. */
     text-shadow: 0 1px 18px rgba(15, 23, 36, 0.55);
@@ -179,7 +181,7 @@ const slides = [
     font-style: normal;
     font-size: clamp(15px, 1.6vw, 22px);
     line-height: 1.5;
-    color: #FEB91C;
+    color: #ffffff;
     margin-top: 16px;
     letter-spacing: 0.005em;
   }
@@ -390,6 +392,17 @@ const slides = [
   .hero-video.is-playing { opacity: 1; }
   @media (max-width: 640px) {
     .hero-video { object-position: 70% center; }
+  }
+
+  /* Shorter hero (Pricing, Contact): the page's own content shows sooner. */
+  .hero.is-compact .hero-inner { height: 440px; padding-block: 40px; }
+  .hero-slide.is-welcome { background-position: 80% 40%; }
+  .hero.is-compact .hero-h1 { font-size: clamp(36px, 4vw, 50px); }
+  /* A short, wide strip crops a lot off the picture: keep her head in it. */
+  @media (min-width: 641px) { .hero.is-compact .hero-slide.is-bookshelf { background-position: center 12%; } }
+  @media (max-width: 640px) {
+    .hero.is-compact .hero-inner { height: 480px; padding-bottom: 76px; }
+    .hero-slide.is-welcome { background-image: url(/images/book-cleaner-kitchen-phone.webp) !important; background-position: center 45%; }
   }
 
   .hero-partners {

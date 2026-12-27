@@ -407,7 +407,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'fresh, clean home',
       h2Post: 'in Bonny Hills?',
-      sub: 'Police-checked cleaners, eco-friendly products and easy online booking — your Bonny Hills clean is just 60 seconds away.',
+      sub: 'Police-checked cleaners, eco-friendly products and a free Bonny Hills quote you can start in 60 seconds.',
       trust: 'Trusted by Bonny Hills families, holiday homeowners and the Rainbow Beach community.',
     },
     seo: {
@@ -563,7 +563,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner, healthier home',
       h2Post: 'in North Haven?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — your North Haven clean is just 60 seconds away.',
+      sub: 'Eco-friendly products, police-checked cleaners and a free North Haven quote you can start in 60 seconds.',
       trust: 'Trusted by North Haven families, retirees and holiday homeowners on the Camden Haven.',
     },
     seo: {
@@ -875,7 +875,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'cleaner, healthier home',
       h2Post: 'in Sancrox?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — your Sancrox clean is just 60 seconds away.',
+      sub: 'Eco-friendly products, police-checked cleaners and a free Sancrox quote you can start in 60 seconds.',
       trust: 'Trusted by Sancrox families and semi-rural homeowners near Port Macquarie.',
     },
     seo: {
@@ -1499,7 +1499,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'spotless home',
       h2Post: 'in Lakewood?',
-      sub: 'Child-safe, eco-friendly products, police-checked cleaners and easy online booking — your Lakewood clean is just 60 seconds away.',
+      sub: 'Child-safe, eco-friendly products, police-checked cleaners and a free Lakewood quote you can start in 60 seconds.',
       trust: 'Trusted by Lakewood families and new-home owners near Port Macquarie.',
     },
     seo: {
@@ -1733,7 +1733,7 @@ export const suburbs: Suburb[] = [
       h2Pre: 'Ready for a',
       h2Highlight: 'premium clean',
       h2Post: 'at Lighthouse Beach?',
-      sub: 'Eco-friendly products, police-checked cleaners and easy online booking — your Lighthouse Beach clean is just 60 seconds away.',
+      sub: 'Eco-friendly products, police-checked cleaners and a free Lighthouse Beach quote you can start in 60 seconds.',
       trust: 'Trusted by Lighthouse Beach homeowners, holiday-let managers and Port Macquarie residents.',
     },
     seo: {

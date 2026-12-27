@@ -147,7 +147,7 @@ import { nav, site, ctaPrimary } from '../data/site';
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      font-family: "Helvetica", sans-serif;
+      font-family: "Poppins", "Helvetica", sans-serif;
       font-weight: 500;
       font-size: 15px;
       line-height: 1;
@@ -221,6 +221,13 @@ import { nav, site, ctaPrimary } from '../data/site';
       color: #ffffff;
     }
     .header-cta-short { display: none; }
+    .nav-link, .header-phone-btn { white-space: nowrap; }
+    .logo-img { flex-shrink: 0; max-width: none; }
+    /* Small laptops: six menu items, so tighten up and leave the number to the hero. */
+    @media (min-width: 1024px) and (max-width: 1199px) {
+      .nav-link { font-size: 15px; padding: 0 11px; }
+      .header-phone-btn { display: none; }
+    }
     /* Tight viewport: header has logo + CTA + hamburger fighting for 375px.
        Use the shorter label and trim padding so nothing wraps. */
     @media (max-width: 1023px) {

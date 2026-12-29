@@ -1,5 +1,4 @@
 ---
-import { geelongPhoto, portMacquariePhoto } from '../data/placePhotos';
 // Service, guide and landing pages: the shared hero with this page's words.
 import Hero from './Hero.astro';
 
@@ -12,11 +11,6 @@ interface Props {
 }
 
 const { eyebrow = '', heading, primaryCta } = Astro.props;
-const place = Astro.url.pathname.includes('geelong')
-  ? geelongPhoto
-  : Astro.url.pathname.includes('port-macquarie')
-  ? portMacquariePhoto
-  : undefined;
 ---
 
-<Hero kicker={eyebrow} heading={heading} primary={primaryCta} place={place} />
+<Hero kicker={eyebrow} heading={heading} primary={primaryCta} />

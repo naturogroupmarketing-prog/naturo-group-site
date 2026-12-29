@@ -1,5 +1,4 @@
 ---
-import type { PlacePhoto } from '../data/placePhotos';
 // The hero on every page: the home page's pictures, octopus reel, tint and
 // slide dots. Each page passes its own words; the defaults are the home page's.
 // Put something in the slot (as the guide articles do) to replace the heading,
@@ -22,8 +21,6 @@ interface Props {
   primary?: Button;
   /** Describes the first picture for search engines and screen readers. */
   imageAlt?: string;
-  /** An extra local picture, shown second (e.g. Eastern Beach for Geelong). */
-  place?: PlacePhoto;
   /** null hides the second button. */
   secondary?: Button | null;
   /** A shorter hero with this one picture, for pages people open for a fact. */
@@ -37,7 +34,6 @@ const {
   primary = { ...ctaPrimary, icon: 'arrow', quote: true },
   secondary = { ...ctaPhone, icon: 'phone' },
   imageAlt,
-  place,
   compact,
 } = Astro.props;
 
@@ -53,7 +49,6 @@ const slides = compact ? [
     : { name: 'bookshelf', src: '/images/hero-cleaner-bookshelf.webp', hold: 0, label: 'cleaner at the bookshelf' },
 ] : [
   { name: 'kitchen', src: '/images/hero-cleaner-kitchen.webp', hold: 8000, label: 'cleaner in the kitchen' },
-  ...(place ? [{ name: 'place', src: place.src, hold: 7000, label: place.label }] : []),
   // The octopus clip lasts 6.6s; the next slide starts fading in at 6.3s, so
   // the clip never sits frozen on its last frame.
   { name: 'octopus', src: '/images/hero-octopus.webp', hold: 6300, label: 'octopus' },
@@ -66,8 +61,8 @@ const slides = compact ? [
   <div class="hero-slides absolute inset-0">
     {slides.map(({ name, src }, i) => (
       <div
-        class={`hero-slide is-${name}${name === 'place' && Astro.props.tagline ? ' has-notice' : ''}`}
-        style={i === 0 && imageAlt ? undefined : `background-image: url(${src});${name === 'place' && place?.phoneX !== undefined ? ` --phone-x: ${place.phoneX}%;` : ''}`}
+        class={`hero-slide is-${name}`}
+        style={i === 0 && imageAlt ? undefined : `background-image: url(${src});`}
       >
         {i === 0 && imageAlt && (
           <img class="hero-img" src={src} alt={imageAlt} fetchpriority="high" decoding="async" />
@@ -313,27 +308,6 @@ const slides = compact ? [
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-  }
-  /* Local picture: keep its subject, on the right, in frame on phones. */
-  .hero-slide.is-place { background-position: 60% center; }
-  /* "Not in your area yet" pages: shade behind the longer yellow notice. */
-  @media (min-width: 641px) {
-    .hero-slide.has-notice::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to right, rgba(22, 32, 48, 0.5) 0%, rgba(22, 32, 48, 0.46) 40%, rgba(22, 32, 48, 0) 62%);
-    }
-  }
-  @media (max-width: 640px) {
-    .hero-slide.is-place { background-position: var(--phone-x, 76%) center; }
-    /* Shade behind the words: keeps the yellow line easy to read. */
-    .hero-slide.is-place::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to bottom, rgba(22, 32, 48, 0) 34%, rgba(22, 32, 48, 0.72) 56%, rgba(22, 32, 48, 0.78) 100%);
-    }
   }
   /* Slide 3, the bookshelf: keep the floor, her shoes and the cat in frame,
      with a little extra shade behind the text on this slide only (the gold
